@@ -16,6 +16,7 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 | `nordcraft-registry` | Packaging & distribution: dependency manifests, editor-saved exports as artifacts, compatibility fixtures, validation levels L1–L5, release/upgrade rules, two-repo model. |
 | `heroui-to-nordcraft` | HeroUI **v3 web** (free Apache-2.0 core) ports: version-pinned extraction across React + styles package + themes, Tailwind utility resolution, React Aria → Spark mapping, `--hui-*` token namespace. Pro/NextUI/v2/Native excluded. |
 | `design-source-to-nordcraft` | **Source-agnostic** porting methodology: profile any design source (licence, tokens, style system, behaviour base, API conventions), then run the invariant extract→map→generate→validate pipeline. Dedicated adapters above outrank it for their library; Arc profile included. |
+| `nordcraft-component-composition` | Recipe-driven fast composition mined from the SPARK CORE DEMO export: proven `so-*` wrapper chains (dialog/popover/select/tabs/toast/field/button…), provider composition, loading-overlay and context patterns — copy the chain, bind attrs, style at the recipe surface. |
 
 ## Workflow & templates
 
