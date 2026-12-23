@@ -102,6 +102,6 @@ Generate/author → paste or build in editor → test live → **copy editor-sav
 
 - An asset without a manifest, or a manifest claiming dependencies/levels that weren't checked.
 - A "production-verified" label below L5.
-- Pro/licensed source (or reconstructions of it) in a free registry — free/MIT items only, with notices preserved.
+- Pro/commercial-licensed source (or reconstructions of it) in an open registry — only items whose licence is verified approved-open-source **for that source** (affectUI free MIT; HeroUI Apache-2.0 core at the pinned revision; Arc per-item), with licence text/notices preserved and modifications marked.
 - Truncated or hand-edited clipboard payloads presented as editor-verified exports.
 - Silent breaking changes (renamed attributes, changed payloads, removed slots) without a major bump + migration note.
