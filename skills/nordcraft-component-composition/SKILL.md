@@ -14,6 +14,11 @@ description: >-
 
 Speed rule: **never design a component's anatomy from memory when a proven recipe exists.** The SPARK CORE DEMO export contains a complete, working wrapper layer (`so-*`, 145 components) over the `sparkcore` package (217 components: 152 public `sc-*` + private `_sc-*` engines). This skill turns that export into copy-adapt recipes. Full per-component dumps (nodes, packages, slots, attrs, events, classes, style keys, variant counts) are in `references/recipes.md` — read the relevant family there before building.
 
+## Architecture priority (read before copying any recipe)
+
+- **Canonical architecture: the SPARK CORE DEMO / Spark One export** (`recipes.md`) — package engines (`_sc-modal`, `_sc-popper`, `_sc-menu`), `so-*` wrapper chains, `app-provider` composition, theme/token structure. When recipes conflict, this source wins.
+- **Prototype only: the Rubies HeroUI RN export** (`rubies-recipes.md`) — a feature/flow prototype to *recreate properly* on the Spark One architecture (its stage/SPA-step shell, auth/keypad/chat flows, wallet views are product requirements, not architecture templates). Do not copy its structural anti-patterns: three coexisting bottom-sheet generations, duplicated Button attributes (`disabled`+`isDisabled`), native buttons drifting outside the atom layer, demo scaffolding mixed into app components. Extract the *behaviour/intent*, rebuild on the canonical chains.
+
 ## The 5-step fast composition method
 
 1. **Pick the recipe family** (index in `references/recipes.md`): overlays (dialog/alert/bottom-sheet/popover), menus (dropdown/context/menubar), selection (select/tabs/checkbox/switch/radio/toggle/slider), disclosure (accordion/collapsible), feedback (toast/tooltip/progress), display (avatar/badge/separator/spinner/skeleton), forms (`so-field` family), buttons (`so-button-*`).

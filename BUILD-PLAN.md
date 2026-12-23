@@ -2,6 +2,8 @@
 
 **Goal:** a production-grade, accessible, token-driven design system in Nordcraft, sourced from **affectUI Classic (free/MIT)** first, with **HeroUI v3** established as a second independent design language. Built by a three-agent loop with mistake-elimination gates at every step.
 
+**Architecture source priority:** the SPARK CORE DEMO (Spark One) export is the canonical architecture — `sparkcore` package engines + `so-*` wrapper patterns + `app-provider` composition. The Rubies HeroUI RN export is a *prototype*: mine it for features, flows, and product requirements, then recreate them cleanly on the Spark One architecture (one sheet generation, one Button root pattern, no alias sprawl). See `docs/rubies-heroui-architecture.md` §Anti-patterns.
+
 ## 0. Roles and the generation loop
 
 | Role | Owns | Never does |
