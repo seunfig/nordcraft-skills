@@ -17,12 +17,12 @@ Loop per batch: **Extract → Approve → Generate (DeepSeek) → Paste → Audi
 
 | Decision | Pin / rule |
 |---|---|
-| Spark Core | **v1.5.0** (docs 02.08.2025). Install in target project; verify installed package version in-editor before Tier-2 compounds |
+| Spark Core | **v1.5.0** (docs 02.08.2025). Target project currently has **1.4.4** installed (per in-editor study) — update the package to 1.5.0 before H04, or formally pin the build baseline to 1.4.4 and avoid 1.5.0-only behaviour (e.g. `sc-dropdown-scroll-area`, dialog pointerdown fix). Verify installed version via `sc-version` after any update |
 | HeroUI | **v3.2.9** release tag (2026-12-08); branch HEAD `a087f97` was the inspected revision. Record tag+SHA per extraction. v3 web only — never NextUI/v2/Native/Pro |
 | affectUI | Classic slugs only; registry snapshot date recorded per extraction; free/MIT verified per item via MCP |
 | Themes | Create **`Light` / `Dark`** variants in the target project before token paste (currently only `Default`); token `values` keys must match exactly. `Default` key inside values optional |
 | Licence policy | affectUI: verified free MIT · HeroUI: Apache-2.0 core at pinned revision (notices preserved, modifications marked) · Arc: per-item · Pro: excluded |
-| Typography | Geist Display + Inter Body (affectUI tokens) — **font must be loaded in the project** or tokens silently fall back; verify rendering in editor during Phase 0 |
+| Typography | **Rubies Display primary, Inter fallback** (project decision). Font files: `seunfig/rubies-display-font` (OFL-1.1), loaded via `@font-face` from jsDelivr static weights (300/400/500/600/700); Inter already configured via Google provider in the project as fallback. Font stack token: `'Rubies Display', Inter, sans-serif`. Verify actual rendering in editor during Phase 0 — a declared family that fails to load falls back silently |
 
 ## 2. Phase 0 — Inventory and foundations (no components yet)
 
@@ -86,3 +86,4 @@ Skills and templates are living documents: every paste failure, audit finding, o
 3. Geist loading mechanism in the target project (renders or falls back?).
 4. HeroUI spacing scale/breakpoint px conversions (verify config before canonical use).
 5. Spark `default-checked` on Switch (docs gap — Issues-panel verdict).
+6. HeroUI `--ease-out` is **undefined upstream** (only `--ease-out-quiet/cubic/quart/quint/expo/circ/fluid` variants exist in `themes/shared/theme.css` at v3.2.9) — define `--hui-ease-out: cubic-bezier(.22,1,.36,1)` in our token map as a documented deviation rather than reproducing an invalid-at-computed-time transition.
