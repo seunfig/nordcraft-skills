@@ -71,4 +71,5 @@ Demo pages compose via `example-container` → `showcase` (title + content) bloc
 ## References
 
 - `references/recipes.md` — extracted node-chain recipes for 52 demo components across all families (generate more from the export the same way for families not dumped). Source export: SPARK CORE DEMO project (`so-*` wrappers + `sparkcore` package of 217 components; package internals `_sc-modal`/`_sc-popper`/`_sc-menu` are engines — compose with public `sc-*` parts only).
+- `references/rubies-recipes.md` — recipes from the "Rubies x Hero UI app" export (96 components): page-root provider + stage machine, SPA-step navigation shell, formula-styled Spark Button, three sheet generations, auth/keypad/phone flows. Architecture analysis: `docs/rubies-heroui-architecture.md` in the skills repo.
 - Behaviour contracts: `spark-core-nordcraft` skill · Paste grammar: `nordcraft` skill · Governance: `nordcraft-design-system-governance` · Packaging: `nordcraft-registry`.
