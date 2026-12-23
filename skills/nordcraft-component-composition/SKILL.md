@@ -16,7 +16,7 @@ Speed rule: **never design a component's anatomy from memory when a proven recip
 
 ## Architecture priority (read before copying any recipe)
 
-- **Canonical architecture: the SPARK CORE DEMO / Spark One export** (`recipes.md`) — package engines (`_sc-modal`, `_sc-popper`, `_sc-menu`), `so-*` wrapper chains, `app-provider` composition, theme/token structure. When recipes conflict, this source wins.
+- **Canonical architecture: the SPARK CORE DEMO / Spark One export** (`recipes.md`) — package engines (`_sc-modal`, `_sc-popper`, `_sc-menu`), `so-*` wrapper chains, `app-provider` composition. When recipes conflict, this source wins. (Its theme/token *values* are demo-specific — do not copy its token scales, names, or fonts; token architecture follows `nordcraft-design-system-governance` + the chosen design source.)
 - **Prototype only: the Rubies HeroUI RN export** (`rubies-recipes.md`) — a feature/flow prototype to *recreate properly* on the Spark One architecture (its stage/SPA-step shell, auth/keypad/chat flows, wallet views are product requirements, not architecture templates). Do not copy its structural anti-patterns: three coexisting bottom-sheet generations, duplicated Button attributes (`disabled`+`isDisabled`), native buttons drifting outside the atom layer, demo scaffolding mixed into app components. Extract the *behaviour/intent*, rebuild on the canonical chains.
 
 ## The 5-step fast composition method
