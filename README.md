@@ -15,6 +15,7 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 | `nordcraft-design-system-governance` | Nordcraft-native governance: seven-layer architecture, three-tier tokens, canonical Light/Dark theme contract, naming, lifecycle statuses, semver/deprecation for paste-distributed assets. |
 | `nordcraft-registry` | Packaging & distribution: dependency manifests, editor-saved exports as artifacts, compatibility fixtures, validation levels L1–L5, release/upgrade rules, two-repo model. |
 | `heroui-to-nordcraft` | HeroUI **v3 web** (free Apache-2.0 core) ports: version-pinned extraction across React + styles package + themes, Tailwind utility resolution, React Aria → Spark mapping, `--hui-*` token namespace. Pro/NextUI/v2/Native excluded. |
+| `design-source-to-nordcraft` | **Source-agnostic** porting methodology: profile any design source (licence, tokens, style system, behaviour base, API conventions), then run the invariant extract→map→generate→validate pipeline. Dedicated adapters above outrank it for their library; Arc profile included. |
 
 ## Workflow & templates
 
