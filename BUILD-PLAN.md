@@ -87,3 +87,11 @@ Skills and templates are living documents: every paste failure, audit finding, o
 4. HeroUI spacing scale/breakpoint px conversions (verify config before canonical use).
 5. Spark `default-checked` on Switch (docs gap — Issues-panel verdict).
 6. HeroUI `--ease-out` is **undefined upstream** (only `--ease-out-quiet/cubic/quart/quint/expo/circ/fluid` variants exist in `themes/shared/theme.css` at v3.2.9) — define `--hui-ease-out: cubic-bezier(.22,1,.36,1)` in our token map as a documented deviation rather than reproducing an invalid-at-computed-time transition.
+
+## H01 audit outcomes (recorded Dec 2026)
+
+- **Spark baseline discrepancy:** target project `sc-version` displays 1.4.4, yet the package contains `sc-dropdown-scroll-area` (a 1.5.0 addition). Treat baseline as *1.5.0 content / 1.4.4 label* — verify 1.5.0 behaviours live in H04; do not block H02/H03 on the label. Package update to a clean 1.5.0 remains preferred if the editor offers it.
+- **`--ease-out` deviation APPROVED:** upstream defines only suffixed `--ease-out-*` variants; Button references bare `--ease-out`. Define `--hui-ease-out: cubic-bezier(.22,1,.36,1)` as a documented extension.
+- **Spacing/breakpoint:** `--spacing: 0.25rem` confirms quarter-rem conversions (Button sm 36→32, md 40→36, lg 44→40px). `md` = Tailwind default 48rem/768px (no HeroUI override found in inspected files) — provisional, recorded.
+- **Contrast measured from pinned OKLCH values** (computed, to be re-verified in editor): fg/bg 16.3:1 L / 19.8:1 D ✓ · muted/bg 4.43:1 L ⚠ (just under 4.5; 4.83:1 on white surface) · muted/bg dark 7.7:1 ✓ · accent fill + snow fg 3.59:1 ⚠ (passes 3:1 non-text/large, fails AA normal text — button labels need documented deviation or darker text token) · danger fill + snow fg 3.48:1 L / 4.35:1 D ⚠ · accent as text on Light bg 3.38:1 ⚠ (use `--hui-accent-soft-foreground` for link text) · border/bg 1.24:1 L / 1.39:1 D (decorative hairlines exempt; interactive boundaries must use stronger border tokens).
+- **Font delivery:** custom fonts in Nordcraft are page Head assets (page-scoped) per editor docs — Rubies Display `@font-face` (jsDelivr @93c6ab7, weights 300–700) must be added per page (or via a global style in the app provider, verified live), with a rendered specimen proving actual glyph rendering. Inter (Google provider) remains fallback.
