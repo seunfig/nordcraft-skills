@@ -38,11 +38,11 @@ button/
 └── CHANGELOG.md
 ```
 
-Registry root: `foundations/ patterns/ blocks/ examples/ manifests/ verification/ migrations/ releases/` plus `LICENSE` and `THIRD-PARTY-NOTICES` (preserve upstream MIT notices for adapted free source).
+Registry root: `foundations/ components/ patterns/ blocks/ examples/ manifests/ verification/ migrations/ releases/` plus `LICENSE` and `THIRD-PARTY-NOTICES` (preserve upstream MIT notices for adapted free source).
 
 ## Dependency manifest (`manifest.json`)
 
-Every released asset ships a manifest **separate from the payload** (payloads stay clean editor JSON):
+Every released asset ships a manifest **separate from the payload** (payloads stay clean editor JSON). The example below is **illustrative only — not a verified release** (note its L1 level):
 
 ```json
 {
@@ -59,13 +59,13 @@ Every released asset ships a manifest **separate from the payload** (payloads st
     "formulas": [], "actions": []
   },
   "install": {"order": "after foundations/tokens", "mode": "files", "destination": "components/affect-button"},
-  "verification": {"level": "L5", "editorBuild": "<record>", "date": "2026-12-23"},
+  "verification": {"level": "L1", "editorBuild": "not yet verified", "date": "2026-12-23"},
   "deviations": ["width-morph approximated with CSS transition (see extraction sheet)"],
   "supersedes": null
 }
 ```
 
-An individually valid paste whose dependencies are missing is a broken install — the manifest is what makes installation order and prerequisites explicit. Drafts/unverified assets live outside release directories and are labelled as such.
+An individually valid paste whose dependencies are missing is a broken install — the manifest is what makes installation order and prerequisites explicit. Drafts/unverified assets live outside release directories and are labelled as such. **Native vs Spark manifests differ**: a native asset sets `"behaviour": "native"` and drops the `packages`/`provider` requirements (its dependencies are tokens/formulas/actions only); a Spark-backed asset keeps them. Never ship a blended manifest that lists Spark requirements for a native component (or omits them for a Spark one).
 
 ## Validation levels (label honestly — only L5 is production-verified)
 
@@ -89,6 +89,10 @@ Clipboard envelopes are editor-observed, not a guaranteed public standard. Keep 
 - Each release: assets + manifests + changelog + token-change list + compatibility notes (editor builds tested, Spark package version tested).
 - **Upgrade semantics are empirical, not assumed:** before promising in-place upgrades, test what re-pasting over a customised installed component does (preserve consumer customisations vs overwrite). Until tested, instruct: review diff, paste into a copy, re-apply customisations. Deprecated items remain functional for at least one minor cycle.
 - Theme compatibility: distributed token pastes assume the canonical contract (`Light`/`Dark`, design-language namespace such as `--aui-*`). For projects with different theme names, ship a mapping guide (theme-name + token-alias mapping) rather than assuming structural identity.
+
+## Authoring precedence (paste vs native editor)
+
+Task-based, not ideological: when an agent has write access to the target editor project, **native authoring is preferred for iteration** (theme development, incremental corrections, live validation, screenshots); **paste JSON is preferred for distribution, review-before-install, cross-project reuse, and external-agent generation**. Both paths converge on the same registry rule: the released artifact is always the **editor-saved export**, verified at the claimed level. If both paths are available in one task, author natively, export, diff against any generated paste, and let the editor-saved version win.
 
 ## The golden loop (quality backbone)
 

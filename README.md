@@ -15,9 +15,13 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 | `nordcraft-design-system-governance` | Nordcraft-native governance: seven-layer architecture, three-tier tokens, canonical Light/Dark theme contract, naming, lifecycle statuses, semver/deprecation for paste-distributed assets. |
 | `nordcraft-registry` | Packaging & distribution: dependency manifests, editor-saved exports as artifacts, compatibility fixtures, validation levels L1–L5, release/upgrade rules, two-repo model. |
 
+## Workflow & templates
+
+**Start with [`WORKFLOW.md`](WORKFLOW.md)** — which skill/reference to load for each task (start a system, build native vs Spark components, audit, release, upgrade), plus the design-source options below. Canonical record shapes live in [`templates/`](templates/) (component manifest, verification report, release checklist, migration guide, source inventory).
+
 ## How the pieces fit
 
-- **affectUI / Arc** (external source, via their MCPs/registry) — *what to build, how it should look/behave*.
+- **affectUI / Arc / HeroUI** (external sources, via their MCPs/registry/docs) — *what to build, how it should look/behave*. HeroUI v3 (free OSS, React Aria + Tailwind Variants) is a third source option: its semantics map strongly onto Spark Core, its BEM CSS (`heroui-inc/heroui` `packages/styles`) is the visual recipe, and its Pro tier stays out of scope like affectUI/Arc Pro.
 - **`spark-core-nordcraft`** — *how interactive behaviour works* (headless primitives, accessibility, keyboard, focus).
 - **`nordcraft`** — *how to implement natively* (pasteable JSON, formulas, workflows, tokens, contexts).
 - **`docs/arc-to-nordcraft-plan.md`** — the study-to-JSON workflow: inventory → tokens → atoms → Spark compounds → composites → pages, with the golden-example verification loop (paste → test → copy saved component back → diff).

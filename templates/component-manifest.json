@@ -1,0 +1,29 @@
+{
+  "name": "affect-button",
+  "version": "0.1.0",
+  "category": "action",
+  "source": {
+    "library": "affectUI",
+    "style": "classic",
+    "slug": "button",
+    "licence": "MIT — verify per item and preserve upstream notice",
+    "referenceUrl": "https://www.affectui.com/components/button"
+  },
+  "behaviour": "spark-core",
+  "requires": {
+    "packages": [{"name": "sparkcore", "testedVersion": "1.5.0"}],
+    "provider": "sc-provider (via app-provider)",
+    "components": [],
+    "tokens": ["--aui-surface", "--aui-ink", "--aui-border", "--aui-danger"],
+    "formulas": [],
+    "actions": []
+  },
+  "install": {
+    "order": "after foundations/tokens and required components",
+    "mode": "files",
+    "destination": "components/affect-button"
+  },
+  "verification": {"level": "L1", "editorBuild": "not yet verified", "date": "2026-12-23"},
+  "deviations": [],
+  "supersedes": null
+}

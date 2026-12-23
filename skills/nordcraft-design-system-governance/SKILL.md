@@ -14,7 +14,7 @@ description: >-
 
 # Nordcraft Design System Governance
 
-This skill governs *structure and evolution* of a Nordcraft design system. It does not replace the implementation skills: `nordcraft` (paste grammar), `spark-core-nordcraft` (primitive behaviour), `affectui-to-nordcraft` (source ports), or `nordcraft-registry` (packaging/releases/verification levels). For org/process questions (ownership models, contribution by teams) also consult the generic `design-system-governance` skill.
+This skill governs *structure and evolution* of a Nordcraft design system. It does not replace the implementation skills: `nordcraft` (paste grammar), `spark-core-nordcraft` (primitive behaviour), `affectui-to-nordcraft` (source ports), or `nordcraft-registry` (packaging/releases/verification levels). For org/process questions (ownership models, contribution by teams) the generic `design-system-governance` skill is an *external, optional* reference — it is not part of this repository's skill set and nothing here depends on it.
 
 ## The three methodologies (keep them separate)
 
@@ -65,7 +65,7 @@ Attribute naming: preserve the source library's actual prop names (`variant`, `s
 - **Public vs internal:** consumers use public components (`affect-dialog`); Spark internals (`sc-*`, `_sc-*`) and internal helpers are never consumer-facing API. Wrapper complexity (context providers, controlled-sync) stays inside Tier-4 components.
 - **Native vs Spark is an architecture decision,** recorded per component in its extraction sheet (see `affectui-to-nordcraft`): Spark where its behaviour contracts serve the source API; native where the source is native and exact styling matters. Never expose Spark implementation details through a public API unless composition genuinely requires it.
 - **Composition over configuration by default:** slots for variable content, attributes for states/variants. Don't grow attribute surfaces to imitate React prop drilling.
-- **State ownership:** the primitive owns its state when uncontrolled; wrappers own state only when the public API is controlled. Never double-control (see `spark-core-nordcraft` wrapper warning).
+- **State ownership:** the primitive owns its state when uncontrolled; wrappers own state only when the public API is controlled. Never double-control (bind controlled props **or** mirror into wrapper variables — see `spark-core-nordcraft` wrapper warning). *Documented exception:* a self-managed uncontrolled wrapper may own internal state (its own variables, no controlled binding passed to the primitive) when the public API is deliberately uncontrolled — record the exception in the asset's extraction sheet.
 
 ## Asset lifecycle statuses
 
