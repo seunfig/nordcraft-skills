@@ -12,6 +12,8 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 | `spark-core-nordcraft` | Spark Core **v1.5.0** behavioural reference: all 25 primitives, controlled/uncontrolled attribute pairs, portal positioning, transition classes/events, `sc-provider`, `sc-button` contract, utilities (`sc-roving-focus`, `sc-swipe-handler`, `addListener`, `uuid`), changelog traps, and a clearly-labelled Rubies wrapper appendix (project conventions, not Spark Core API). |
 | `affectui-to-nordcraft` | Port **free, classic-style** affectUI components (affectui.com) into Nordcraft: MCP/registry source intake, extraction sheets, native-vs-Spark decisions, `--aui-*` token tiers, contrast pairs, motion recipes, A/B/C/D classification. Classic only — never `-clean` slugs; free/MIT only. Includes `references/` (extraction sheet + verified patterns). |
 | `nordcraft-design-system` | Nordcraft MCP `.nc` Diff DSL skill (theme-first design-system builds, `.nc` guardrails). Included as-is. |
+| `nordcraft-design-system-governance` | Nordcraft-native governance: seven-layer architecture, three-tier tokens, canonical Light/Dark theme contract, naming, lifecycle statuses, semver/deprecation for paste-distributed assets. |
+| `nordcraft-registry` | Packaging & distribution: dependency manifests, editor-saved exports as artifacts, compatibility fixtures, validation levels L1–L5, release/upgrade rules, two-repo model. |
 
 ## How the pieces fit
 
