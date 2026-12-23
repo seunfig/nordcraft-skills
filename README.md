@@ -1,0 +1,30 @@
+# nordcraft-skills
+
+Agent skills for building production-grade, accessible, token-driven design systems natively in **Nordcraft**, using **Spark Core** behaviours and **affectUI / Arc** as design sources.
+
+Connect this repository to your Nordcraft project agent (GitHub connection) so the in-editor agent can read and follow these skills. Each skill lives in `skills/<name>/SKILL.md` (open_skill-style layout); reference files sit next to their skill.
+
+## Skills
+
+| Skill (`skills/…`) | Role |
+|---|---|
+| `nordcraft` | Clipboard paste-JSON grammar: paste modes (files/nodes/sections/css-variables), formulas (apply-only, positional args, 98 `@toddle/*` formulas), workflows/actions, bare-vs-`{formula}` wrapping, contexts (subscription + provider-keyed reads), routes, APIs, truthiness, golden examples. Inner shapes verified against `nordcraftengine/nordcraft` core types; paste envelopes are editor-observed. |
+| `spark-core-nordcraft` | Spark Core **v1.5.0** behavioural reference: all 25 primitives, controlled/uncontrolled attribute pairs, portal positioning, transition classes/events, `sc-provider`, `sc-button` contract, utilities (`sc-roving-focus`, `sc-swipe-handler`, `addListener`, `uuid`), changelog traps, and a clearly-labelled Rubies wrapper appendix (project conventions, not Spark Core API). |
+| `affectui-to-nordcraft` | Port **free, classic-style** affectUI components (affectui.com) into Nordcraft: MCP/registry source intake, extraction sheets, native-vs-Spark decisions, `--aui-*` token tiers, contrast pairs, motion recipes, A/B/C/D classification. Classic only — never `-clean` slugs; free/MIT only. Includes `references/` (extraction sheet + verified patterns). |
+| `nordcraft-design-system` | Nordcraft MCP `.nc` Diff DSL skill (theme-first design-system builds, `.nc` guardrails). Included as-is. |
+
+## How the pieces fit
+
+- **affectUI / Arc** (external source, via their MCPs/registry) — *what to build, how it should look/behave*.
+- **`spark-core-nordcraft`** — *how interactive behaviour works* (headless primitives, accessibility, keyboard, focus).
+- **`nordcraft`** — *how to implement natively* (pasteable JSON, formulas, workflows, tokens, contexts).
+- **`docs/arc-to-nordcraft-plan.md`** — the study-to-JSON workflow: inventory → tokens → atoms → Spark compounds → composites → pages, with the golden-example verification loop (paste → test → copy saved component back → diff).
+
+## Ground rules (all skills agree)
+
+1. Editor-saved golden JSON outranks docs and skills when they conflict; re-copy from the editor when pastes fail.
+2. Tokens before components; dependencies before consumers.
+3. Named formulas via `type:"apply"` only; contexts need provider exposure **and** consumer subscription, read by provider key + formula key.
+4. Nordcraft truthiness: only `false`/`null`/`undefined` are falsy (`""`, `0`, `[]` are truthy).
+5. Spark event payloads are undocumented — inspect the installed component live, never guess payload keys.
+6. Project conventions (e.g. Rubies `so-*` wrappers) are labelled as such and are never presented as Spark Core / Nordcraft APIs.
