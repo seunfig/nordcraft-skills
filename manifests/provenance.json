@@ -210,6 +210,11 @@
       "bytes": 2254
     },
     {
+      "path": "examples/rubies/study-herov30-2026-12-25.md",
+      "sha256": "33f9ae579a6ca69ac80a616ebfb9e9bfa5b3d20f11858c5c7d77df55c43ced9a",
+      "bytes": 3864
+    },
+    {
       "path": "examples/rubies/two-chamber-fintech.md",
       "sha256": "330bd803cebad7df00d29b3f9d9bfba1454185259d4e316ca4031b358f6caa36",
       "bytes": 1431
