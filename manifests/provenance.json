@@ -110,6 +110,11 @@
       "bytes": 2703
     },
     {
+      "path": "benchmarks/results/01c-full-gate-scope-amendment-2026-12-25.md",
+      "sha256": "4c1f6a0ca58728fa374b1ba48f058c3b719be95c948618e9cdc2eda02bbb108d",
+      "bytes": 1460
+    },
+    {
       "path": "benchmarks/results/01c-spike-field-id-2026-12-25.md",
       "sha256": "9f6417d2aa4ea47999ca96dd5d8ce6d0ffeccfb172d5a336dbcd01a11600dfb7",
       "bytes": 3013
@@ -148,6 +153,11 @@
       "path": "examples/line/telegram-geometry.md",
       "sha256": "4a22dd7c24adb9560455ee859de47b6757462ebf7c1aef361793df02ca373090",
       "bytes": 1462
+    },
+    {
+      "path": "examples/medusa/study-2026-12-25.md",
+      "sha256": "5c536668c1c46532eb9cdebf35ade6fa8a290bcf41f805cd08c5b4ac1b66134f",
+      "bytes": 3275
     },
     {
       "path": "examples/profiles/arc.md",
