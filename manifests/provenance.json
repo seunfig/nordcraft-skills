@@ -205,6 +205,11 @@
       "bytes": 1379
     },
     {
+      "path": "examples/rubies/family-design-decisions-2026-12-25.md",
+      "sha256": "7ef52e3e68eaf932494cb6a0f0cc9d73ab2a2c16d8e3996982d9966d722b9dad",
+      "bytes": 2303
+    },
+    {
       "path": "examples/rubies/family-visual-build-study-2026-12-25.md",
       "sha256": "c631f3b1ebb4eb74a60c821a668226174ce9cb5299baf07839f97fecce333d00",
       "bytes": 6609
