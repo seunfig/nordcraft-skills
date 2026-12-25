@@ -61,9 +61,11 @@ Single source of truth for contracts: the official Spark Core docs (v1.5.0, 02.0
 - **Portals differ by family:** Dialog-family renders to the top layer; Popover/Select/Tooltip default `absolute` (only `fixed` escapes clipping). Choose deliberately — `references/portals.md`.
 - **Transitions hook documented classes** on Content (`.open`, `.open-transition`, `.closing`, `.close-transition`); Backdrop has no `.closing`. `references/transitions.md`.
 - **Scroll in the scroll-area part**, never the Content root. **`aria-labelled-by`/`-described-by`** wired via `uuid()`-generated ids on your own title/description elements. `references/scroll-areas.md`, `references/accessibility-ids.md`.
-- **Utilities:** Roving Focus, Swipe Handler, Visually Hidden, `addListener`, `uuid` — `references/utilities.md`. Keyboard behaviour is per-component; never re-implement it — `references/keyboard.md`.
+- **Utilities:** Roving Focus, Swipe Handler, Visually Hidden, `addListener`, `uuid` — `references/utilities.md` plus per-page official references in `references/utilities/` (provider, roving-focus, swipe-handler, version, visually-hidden, add-listener, uuid). Install/guides overview: `references/guides.md`. Keyboard behaviour is per-component; never re-implement it — `references/keyboard.md`.
 
 ## Primitives (one reference each)
+
+Each primitive file carries the baseline summary plus the **official v1.5.0 reference** fetched from sparkcoredocs.nordcraft.site (architecture tree, per-part attributes/events/classes, keyboard table). Oversized pages split into `<slug>-reference*.md` companions in the same folder — load tables only when wiring that part. Official docs remain the authority where this summary and the page disagree on detail; the installed package remains the authority on availability.
 
 Overlays: [dialog](references/primitives/dialog.md) · [alert-dialog](references/primitives/alert-dialog.md) · [bottom-sheet](references/primitives/bottom-sheet.md) · [popover](references/primitives/popover.md) · [tooltip](references/primitives/tooltip.md) · [toast](references/primitives/toast.md)
 Menus: [dropdown](references/primitives/dropdown.md) · [context-menu](references/primitives/context-menu.md) · [menubar](references/primitives/menubar.md)

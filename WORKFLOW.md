@@ -68,11 +68,16 @@ Adapter paths: `adapters/affectui/SKILL.md`, `adapters/heroui/SKILL.md`, `adapte
 - `patterns/fintech/SKILL.md` — money UI representation only; never claims transaction/settlement correctness.
 - `planning/decision-framing/SKILL.md` — upstream only (`workflows: []`): runs before a profile exists; builders consume its outputs (profile fields, model/flow decisions, sitemap), not the methodology.
 
+## 4c. Blank / new project path
+
+Blank/starter-only project: load `skills/greenfield-intake/SKILL.md` (verify blankness → interview → draft profile + master plan; `planning/decision-framing` outputs only for undecided lower-layer questions) → gate the **bootstrap pilot only** → `skills/project-bootstrap/SKILL.md` → normal batches. A real existing system is the audit path (§5), never a silent re-profile.
+
 ## 5. Routing table
 
 | Task | Load |
 |---|---|
 | Start / structure a design system | Governance + source intake + selected adapter |
+| Blank/new project (nothing exists yet) | Greenfield intake → draft profile + master plan → gate → project bootstrap pilot |
 | Foundations/tokens | Governance + source intake + adapter |
 | Native component | Governance + composition + adapter; branch skill per workflow |
 | Interactive primitive | + Spark contracts for the specific primitive |
@@ -83,8 +88,8 @@ Adapter paths: `adapters/affectui/SKILL.md`, `adapters/heroui/SKILL.md`, `adapte
 
 ## 6. The two workflows
 
-- **A — Clipboard JSON.** External generator produces payloads; the in-editor agent typically cannot print raw payloads, so roles are split: agent does extraction/audit/diff, generator emits JSON, user pastes and returns the editor-saved export. Editor-saved output wins on serialization; it does not by itself prove behaviour survived. Verify in diff order: envelope → structure → serialization → references → dependencies → public API → runtime semantics → styling.
-- **B — `.nc` via MCP.** Native authoring in the project on branch `start`. Load the current built-in file-type skill before editing each file type; this repo's guidance complements, never replaces, built-ins. Native validation ≠ runtime proof and ≠ distribution readiness.
+- **A — Clipboard JSON.** External generator emits payloads (in-editor agent typically cannot); user pastes and returns the editor-saved export. Editor-saved wins on serialization, not behaviour proof. Diff order: envelope → structure → serialization → references → dependencies → API → runtime → styling.
+- **B — `.nc` via MCP.** Native editing on branch `start`; load the built-in file-type skill before each file type (repo guidance complements, never replaces). Validation ≠ runtime proof ≠ distribution readiness.
 
 ## 7. Confirmation gate & re-approval
 
@@ -96,8 +101,8 @@ Re-approval is required for: profile/source change, workflow switch, added compo
 
 ## 8. Evidence discipline
 
-Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**. Claim L1–L5 levels only with their evidence path (`skills/nordcraft-verification/SKILL.md`, `templates/verification-report.md`). Screenshots are visual evidence, not interaction proof. Never state a payload key or part you have not observed.
+Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**; claim L1–L5 only with evidence (`skills/nordcraft-verification/SKILL.md`). Screenshots ≠ interaction proof. Never state unobserved payloads/parts.
 
 ## 9. Stop conditions
 
-No profile and none derivable → establish one first, invent nothing. Licence unknown → stop adaptation pending evidence. Required capability missing → report + handoff proposal. Installed Spark ≠ reference → compatibility decision required. Scope creep detected → re-gate. Anything under `examples/` is a stop-and-opt-in point, never a default.
+No profile → establish one, invent nothing. Licence unknown → stop. Missing capability → report + handoff. Spark ≠ reference → decision required. Scope creep → re-gate. `examples/` is opt-in only.

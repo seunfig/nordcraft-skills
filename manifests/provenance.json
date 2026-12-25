@@ -11,8 +11,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "acbb1b4883357ad3f40d7bb124a2dcf1d6d088051dd256a100d22e8e4f7e9722",
-      "bytes": 2964
+      "sha256": "8d12899ab09d889800e8905a0d972e4a2b951221e33e22559d047b910955d33e",
+      "bytes": 3686
     },
     {
       "path": "MIGRATION.md",
@@ -26,13 +26,13 @@
     },
     {
       "path": "VERSION",
-      "sha256": "4e56bf3224ce22dbc420c45139015269f74b70d0da7a86fbd40ef77c9a5be899",
+      "sha256": "90325c8f60537581cade7378c9dd5776f7fc918641cbc2929b4a60094ed07751",
       "bytes": 10
     },
     {
       "path": "WORKFLOW.md",
-      "sha256": "26e36362d52b6cb2b4c00f46c89bcfac6dd5653186152f3a9c8d90dd724490e6",
-      "bytes": 9274
+      "sha256": "21785b745e478bd4abf814957de1b82a94d4ba71fe6560b47e2199ecb3390722",
+      "bytes": 9361
     },
     {
       "path": "adapters/affectui/SKILL.md",
@@ -98,6 +98,11 @@
       "path": "benchmarks/03-native-spark.md",
       "sha256": "6c74544708507d8f88b83ce87a3c9156e19e5dd84719a084987f3d62bcbb3b8c",
       "bytes": 1720
+    },
+    {
+      "path": "benchmarks/05-blank-project.md",
+      "sha256": "75301d5ba53e1c3643cf9bcb86c3057eb8861ab41320338d4526fbebb701dd53",
+      "bytes": 2338
     },
     {
       "path": "benchmarks/results/.gitkeep",
@@ -435,6 +440,26 @@
       "bytes": 5116
     },
     {
+      "path": "skills/greenfield-intake/SKILL.md",
+      "sha256": "2e7b9b893ed88722e7c551619aca8e536d57caf0135eef5aea8f2c3a1cdd602c",
+      "bytes": 3314
+    },
+    {
+      "path": "skills/greenfield-intake/references/blank-project-checks.md",
+      "sha256": "30cf6cac4fcd058d082fdbd5b95fc00d728ec0845791834bcf725807b6e19e78",
+      "bytes": 1164
+    },
+    {
+      "path": "skills/greenfield-intake/references/intake-questions.md",
+      "sha256": "f5e3ba3e792c8f1ef22cd14c3a32a7dbaf45fbcafc7f0d47f424c6df5051654f",
+      "bytes": 2989
+    },
+    {
+      "path": "skills/greenfield-intake/references/master-plan.md",
+      "sha256": "7b05e36d9a39bf239f56ba7dd9ed04c4ac138216e762d88aa46fcf953ad938ff",
+      "bytes": 2104
+    },
+    {
       "path": "skills/nordcraft-clipboard/SKILL.md",
       "sha256": "fc03768f940c335daac2c8c6cfa1718adca3507a8c7797d5cebee6cc0e9f49e7",
       "bytes": 4522
@@ -635,9 +660,34 @@
       "bytes": 2615
     },
     {
+      "path": "skills/project-bootstrap/SKILL.md",
+      "sha256": "36838272843e6fe4f680921e461d994c1686e462ddb456ce9681e76ed45393ed",
+      "bytes": 3093
+    },
+    {
+      "path": "skills/project-bootstrap/references/bootstrap-sequence.md",
+      "sha256": "9c7eb4f24998729db41b3e5501c5eb9c6253611ea9c4c88c6276476da7d120b7",
+      "bytes": 1811
+    },
+    {
+      "path": "skills/project-bootstrap/references/pilot-component.md",
+      "sha256": "98c504de515aca76858e91965f4f45e0cf84cd712d09811cbfde988a30ea4bd7",
+      "bytes": 1480
+    },
+    {
+      "path": "skills/project-bootstrap/references/provider-setup.md",
+      "sha256": "32cc37c8afdbe840774d6ec19d4157ed494e10e123874647a1b2687f3342b66f",
+      "bytes": 1368
+    },
+    {
+      "path": "skills/project-bootstrap/references/showcase-docs.md",
+      "sha256": "8a2a2ea30abd99d0585a8910386716d722f3b8339218a1ebdeb6c8c5d5951d1d",
+      "bytes": 1004
+    },
+    {
       "path": "skills/spark-core-nordcraft/SKILL.md",
-      "sha256": "ead036485062f17aecd1501b8c32eef0e0a8cf154b1dc1da59dbf9a7efeab8ab",
-      "bytes": 5541
+      "sha256": "4e320005023fb4f9b5914e85f9ec42a74a9718efa9d799eb6c232d8d7aaec9d0",
+      "bytes": 6213
     },
     {
       "path": "skills/spark-core-nordcraft/references/accessibility-ids.md",
@@ -665,6 +715,11 @@
       "bytes": 649
     },
     {
+      "path": "skills/spark-core-nordcraft/references/guides.md",
+      "sha256": "657bd51c5037f854e8c6c7605f4eb13a8288d8ab035a20b9ea4a613a1b0e9723",
+      "bytes": 1791
+    },
+    {
       "path": "skills/spark-core-nordcraft/references/keyboard.md",
       "sha256": "7510387972f407fd69503eb742a1d3ae9cb262bc36124bd786510d7851b282ff",
       "bytes": 785
@@ -676,123 +731,178 @@
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/accordion.md",
-      "sha256": "99448cf4caed7c968db92049ac93fe7c885b4a6b955788ed730c0bae07bd7077",
-      "bytes": 558
+      "sha256": "549ef66c39e8946ae726e5570140127350fce817a2f56231a11f9e1c58aee1ce",
+      "bytes": 5298
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/alert-dialog.md",
-      "sha256": "fc36705a303ba232a1c3d4a588ad0e977065cd373a0a17a2c464e9336757f5bb",
-      "bytes": 369
+      "sha256": "1600cf22ca237d4962697af696b4e4585fcf28d19c94c610386bf7819c31440b",
+      "bytes": 4680
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/avatar.md",
-      "sha256": "c141ba535662a6c6038239f51e21ed72a1bb0fe3dfea8dd7c2cbfaa2717fc770",
-      "bytes": 402
+      "sha256": "90493781c299230f7950a06ba92915427aaa91dd4cfe54a7935c306444da59be",
+      "bytes": 2442
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/bottom-sheet.md",
-      "sha256": "bda91aa02c08afd7439fb8605d2f090dade897a0e7c8f9b2c514e411d84e94f4",
-      "bytes": 452
+      "sha256": "0df4afc8c8c6a89f34d0de5ef4f6f95f07f769fc8508315e0c3ba808d90f5437",
+      "bytes": 5652
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/button.md",
-      "sha256": "c00017f07f8088a0e7f7fa61bf7e46dc12667cfc2ab5e2aeebc704c6f928ca02",
-      "bytes": 336
+      "sha256": "b5804634a6e413053257e2d32d43006179b63e693cd71fcf3611bb53f6d104db",
+      "bytes": 2035
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/checkbox.md",
-      "sha256": "583414a0a080571626b60f4708c3dafe9a5a7bccfcd315289b76ef123e760bb8",
-      "bytes": 487
+      "sha256": "9906a9df39b6af51f97e09f4baba39668b008ee228d1dfa55e7d25a471477378",
+      "bytes": 3266
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/collapsible.md",
-      "sha256": "ff6982d7a6b925aec4e9ae116a5934d1b8ca07d47771be98a88f9c1627bff946",
-      "bytes": 391
+      "sha256": "12d0a59ee5de80fbb11d035837e066c75d2fa5325f7b8d477e8cf89f445462e8",
+      "bytes": 3243
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/context-menu-reference-a.md",
+      "sha256": "96e65cf66dbbd3092d436ced2f260c87a79eeabf1dbba3eac8f86c9c49b50e2f",
+      "bytes": 8286
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/context-menu-reference-b.md",
+      "sha256": "1fe69c865a43ac2c774167c64951ea7c3d87f54db4327b9cbc751690e80822ea",
+      "bytes": 7986
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/context-menu.md",
-      "sha256": "2315264bc7e21689f41e332cddc028b94513af77cbc2abd1c7c246ae28a966e2",
-      "bytes": 554
+      "sha256": "f0bd7f1a76cbb14a2f505978de0a18b81d994f0b7ee30c34a9d2cf0339f8200e",
+      "bytes": 1828
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/dialog.md",
-      "sha256": "38ee41a097a3d77dd23ec87e35b894d8934890376d7b7817244edea29eea14e4",
-      "bytes": 570
+      "sha256": "28640d3eba2141b5940c6e45f99d1ff505b4834840f66a7822c8114ce5d823de",
+      "bytes": 5508
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/dropdown-reference-a1.md",
+      "sha256": "50dbfdec18ca438e2e01d6bfbb5ee818a17333825145f4c850d0da0f16705ed9",
+      "bytes": 5255
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/dropdown-reference-a2.md",
+      "sha256": "2de745600acdeaa1df9cd055e05457bf36a2ed0e3daa2a9f6a2692076377a345",
+      "bytes": 4352
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/dropdown-reference-b.md",
+      "sha256": "ba12f70a0307bc80c3723967cfb52759a3a231effdf9d35259a68fff729b1ce2",
+      "bytes": 8144
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/dropdown.md",
-      "sha256": "277931333fc8866f8fe2336fa4f0efa93668ad70b2ea72ba1b0bd49282dacf6b",
-      "bytes": 391
+      "sha256": "a63185187dd440c0cd355bc4aac4fe8990f4e33c8f1d51df38b3b8009374cf6a",
+      "bytes": 1677
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/menubar-reference-a.md",
+      "sha256": "06e7671cd1cd37d349fa3548758130f5ead9f0ef3476403101b4996f65bc0eb0",
+      "bytes": 8480
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/menubar-reference-b.md",
+      "sha256": "7094e6451f17c86e062c9739b51caf29c99066af26d468bdd3f61a9b67e39fa1",
+      "bytes": 8223
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/menubar.md",
-      "sha256": "753916c6df41a39099c87d287799e1826453eebba4be808a704d818f960ba391",
-      "bytes": 474
+      "sha256": "f37a45d269ea594d635901b36e6aa43530d33269cd4f45afc9e285f20db8f973",
+      "bytes": 1699
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/popover-reference-a.md",
+      "sha256": "dd594619267e97a71fd78a98ca4e2e8f0c886f04707893c2e48430811834b6b0",
+      "bytes": 7395
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/popover-reference-b.md",
+      "sha256": "d4714dc716ae1f5f9af39b267f724c46662b36d45d889f0be5112115f0269a39",
+      "bytes": 1609
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/popover.md",
-      "sha256": "82146bd31c984fa9d02da8ced31f7c301d97a02a73e50603caf09fb57262f82d",
-      "bytes": 776
+      "sha256": "4b232f675aed63a4b58329cc1115fb9b74cdd70c455e96aab093f49662466063",
+      "bytes": 1545
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/progress-bar.md",
-      "sha256": "5d5c38ca94da0c5f2c7d78945f615e7f44cfb63e21092431dd0988fe8e8fdea0",
-      "bytes": 397
+      "sha256": "005024371a2cb2a348e6d12bf555876ea2f45eaf984d9122377f44a7a56a174d",
+      "bytes": 1771
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/radio-group.md",
-      "sha256": "75d7e07e2ca24efdcb0cbaff1478c0e6b7d6fff225df781fd06a28afa4d88927",
-      "bytes": 487
+      "sha256": "afaa861dfbc666a6f2e1bf205b3fe6b86a5186fdd1c969d3545703a521a5cf10",
+      "bytes": 4518
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/select-reference-a.md",
+      "sha256": "b6911819ba9d9cbd8710a543e1dc340ea04ab6aa79a9478413993501ecfc6541",
+      "bytes": 7129
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/select-reference-b.md",
+      "sha256": "3486dcae84b121125ed077fb8fa4ede8d02b0dfa3bc0e041dbdc614808ff7af1",
+      "bytes": 2557
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/select.md",
-      "sha256": "3ac1a553963ad615924df28e61e6c0b118436109df029c7bc582c727b47a5e46",
-      "bytes": 684
+      "sha256": "23a07536d434134882cf4f2b22cdbf81c12a19703e4edbad0dfb15c061c0adca",
+      "bytes": 1468
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/separator.md",
-      "sha256": "55c42f01a8f7d9755d06da76ae0aefe1d32f8b5233c3667f4a82a194593c684a",
-      "bytes": 372
+      "sha256": "d02ebdd9903be564a49d568b525f5ee9475bc606d32781ba4acd4ae9ddae6302",
+      "bytes": 1219
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/slider.md",
-      "sha256": "353e5bcedb3ea96406c85437f1b65447aa4ebe99d3960a3046c04b3797998d0d",
-      "bytes": 600
+      "sha256": "771ff4e0633414df29b45e89a8ac41362f7bcfb970696e723ac58429dbc6e15c",
+      "bytes": 4714
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/switch.md",
-      "sha256": "a2ab6fc64ab213ee2ed78f43780f47b8583624a48b321a0a4252fbd70e8c637e",
-      "bytes": 470
+      "sha256": "c07fdeae4e71c587bc28fab39f36531fa5b0c6b806df16e6ae3caf27ec0b7370",
+      "bytes": 2761
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/tabs.md",
-      "sha256": "844174c6a8a0650c0bee0ba06d8a24555ef0211a755b7c101841316b4c5e0174",
-      "bytes": 651
+      "sha256": "4ca8f3301c1f16d3e7ab410bd76c74cd4efb574c65440209c346aaae03a2534b",
+      "bytes": 4990
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/toast.md",
-      "sha256": "849a23a0a226454154db2a82184b0db05f54f34dd2991d715a4a6d58c25ecd95",
-      "bytes": 1941
+      "sha256": "b2a58e6b1b289ced6d3bfa06abf9d038e5ce6680bb965c6b7b30e362506b05f7",
+      "bytes": 7610
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/toggle-group.md",
-      "sha256": "c62359536bf68b7be27a875b5852628fd20841c32e2dc9f57b1e60ff00c4bb49",
-      "bytes": 460
+      "sha256": "289b38b6471bef9d2cfd8dce361663dac58187c0f95ef4fe58bef67ba9d5a85c",
+      "bytes": 4341
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/toggle.md",
-      "sha256": "72d36a3fa2cc3ff4a2c48682ffd94127d5a754fb70a3f820402db442f46612f6",
-      "bytes": 315
+      "sha256": "4e2ef2495636f2cafe2ef1ff6ccdaaf954b3c4049382ffdeb464e39a8c94c7a0",
+      "bytes": 2089
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/toolbar.md",
-      "sha256": "cc7133df26055ffefe02166a69308af608f55a1f4bf8b4ff428b27eba03252ca",
-      "bytes": 419
+      "sha256": "34e822a915338fbaa4891089fdad61a33cf9b14b9f24fa81aca93727f566b4c0",
+      "bytes": 2777
     },
     {
       "path": "skills/spark-core-nordcraft/references/primitives/tooltip.md",
-      "sha256": "0578517cc3ac20baaeaa195ac8836a49b2e6d60a03cdd33fc95e39dc7d12d714",
-      "bytes": 569
+      "sha256": "0fcffa7661abce78e1800b67501a37583576068beb0ea44c15d4b666443830fd",
+      "bytes": 7148
     },
     {
       "path": "skills/spark-core-nordcraft/references/provider.md",
@@ -808,6 +918,41 @@
       "path": "skills/spark-core-nordcraft/references/transitions.md",
       "sha256": "16aee45640f8fa42c69c2dfb57d1650d789c8f217d91a374b619f17c30445725",
       "bytes": 1544
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/add-listener.md",
+      "sha256": "e0206b2c0f778e2d2263072589f18211ca71350c12291217784733e2c94ec39c",
+      "bytes": 459
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/provider.md",
+      "sha256": "c6eaa27aac84fee78735bb06d8eec1b375baddc0aeb862648b00362227737bb7",
+      "bytes": 2341
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/roving-focus.md",
+      "sha256": "bf6e79960ef512a49961275806e6e154e03962347f0734159f87c2748943a7e9",
+      "bytes": 2728
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/swipe-handler.md",
+      "sha256": "7dff78e3c9daa74636729e789ba5f915238a4265abb69b4251dd20a409b685c3",
+      "bytes": 1928
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/uuid.md",
+      "sha256": "18f28211499bdc3010ac61ddc7cbe3419eaf97d93f08a3556a2b5539571e8b30",
+      "bytes": 836
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/version.md",
+      "sha256": "062a34a34c3d0256f622e2441cbb5c02a30d1cd8f84fab8ca8e01ebab0704747",
+      "bytes": 344
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities/visually-hidden.md",
+      "sha256": "01e049d4fbf47336430689fe9fff16d07d22585f2e3a1e9743dd6fa58b419808",
+      "bytes": 534
     },
     {
       "path": "skills/spark-core-nordcraft/references/utilities.md",

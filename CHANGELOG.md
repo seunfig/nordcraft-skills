@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased — toward v0.1.0
+## Unreleased — toward v0.1.0 / 0.3.0-dev (Phase 5)
+
+- **Phase 5 (blank-project capability, branch `phase5/blank-project`):** Spark primitive references enriched with the official v1.5.0 pages fetched 2026-12-25 from sparkcoredocs.nordcraft.site (architecture trees, per-part tables, events, classes, keyboard; oversized menu/select/popover tables split for size) plus official utility pages and guides index. New skills `greenfield-intake` (blank verification → user interview → draft profile + master plan → gate) and `project-bootstrap` (themes/fonts/tokens → Spark install-verify → provider → Button pilot ADR → showcase seed). WORKFLOW §4c documents the blank-project path. Benchmark 05 spec added (pending run in a fresh project).
 
 - **Baseline:** `v0.0.0-baseline` tags commit `d99346b` (the pre-refactor library, 9 skills).
 - **Phase 1 (neutral routing):** `WORKFLOW.md` rewritten as the single agent router — mandatory confirmation gate, capability preflight, authority table, profile/execution-agreement split, SHA pinning, descriptive behaviour classification. Added `templates/design-system-profile.md` and `templates/confirmation-gate.md`. Demoted `BUILD-PLAN.md`, `docs/arc-to-nordcraft-plan.md`, and `docs/rubies-heroui-architecture.md` to `examples/`. Fixed broken `nordcraft-json/SKILL.md` path → `skills/nordcraft/SKILL.md`. Added initial `manifests/provenance.json` inventory and `benchmarks/01-routing.md` spec.
