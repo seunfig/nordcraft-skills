@@ -80,6 +80,11 @@
       "bytes": 3509
     },
     {
+      "path": "adapters/heroui/references/rubies-field-pattern.md",
+      "sha256": "fac6c412ca2b359098b3e5d286872d36c7c69d821d88ba9dc635885d25658ac1",
+      "bytes": 1585
+    },
+    {
       "path": "adapters/heroui/references/verified-patterns.md",
       "sha256": "51c6954f105b46b2d2a521e9613d4a0a12ed728d57aaa70517b6fbff18ec9d8d",
       "bytes": 4238
@@ -193,6 +198,16 @@
       "path": "examples/profiles/figma.md",
       "sha256": "5cc95bc04ed8430d0a18b5748c1231e194c50f8a421f7339085f11711937d794",
       "bytes": 484
+    },
+    {
+      "path": "examples/profiles/rubies-herov30.md",
+      "sha256": "649edb65a8f2c79253a9607aa9af13547d229d6c91ccd9e45aa41a874903c0df",
+      "bytes": 1379
+    },
+    {
+      "path": "examples/rubies/plan-herov30-next-2026-12-25.md",
+      "sha256": "91ea1160da89516149f1bd20a38d3e786b0fddfcbae18268408baf81c45f7992",
+      "bytes": 3334
     },
     {
       "path": "examples/rubies/recipes/rubies-recipes.md",
@@ -621,8 +636,8 @@
     },
     {
       "path": "skills/nordcraft-verification/references/accessibility.md",
-      "sha256": "684646ef8dcc6577c61b6b71e7ef7dee3aeae293936771c521a6fc54df615ed1",
-      "bytes": 1272
+      "sha256": "867cd7b954de67687da532a465fda1043b3a0757365522e7336401939aeed83b",
+      "bytes": 1918
     },
     {
       "path": "skills/nordcraft-verification/references/audit-severity.md",
