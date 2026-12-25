@@ -205,6 +205,11 @@
       "bytes": 1379
     },
     {
+      "path": "examples/rubies/family-visual-build-study-2026-12-25.md",
+      "sha256": "c631f3b1ebb4eb74a60c821a668226174ce9cb5299baf07839f97fecce333d00",
+      "bytes": 6609
+    },
+    {
       "path": "examples/rubies/plan-herov30-next-2026-12-25.md",
       "sha256": "91ea1160da89516149f1bd20a38d3e786b0fddfcbae18268408baf81c45f7992",
       "bytes": 3334
