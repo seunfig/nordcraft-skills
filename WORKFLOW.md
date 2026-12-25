@@ -1,31 +1,96 @@
-# Workflow — which skill/reference for which task
+# WORKFLOW — the single router for this library
 
-Agents: load only what the task needs. **Governance** = `skills/nordcraft-design-system-governance/` · **Registry** = `skills/nordcraft-registry/` · **Clipboard** = `skills/nordcraft/` · **Spark** = `skills/spark-core-nordcraft/` · **affectUI ports** = `skills/affectui-to-nordcraft/` (+ its `references/`) · **Native editor/MCP** = `skills/nordcraft-design-system/`. The generic org-process `design-system-governance` skill is external/optional and is not part of this repository.
+This file is the **only authoritative entry point** for agents using this repository via the GitHub connector. Nothing here auto-loads: the agent must be pointed here (see bootstrap below), resolve a pinned revision, and load only the skills the confirmed batch requires. Exact paths are primary — GitHub code search is unreliable in this environment; an empty search result never proves a file does not exist.
 
-| Task | Load/apply |
+**Bootstrap instruction** (put this in the Nordcraft project's own instructions so it applies every session):
+
+> For Nordcraft design-system work, consult `seunfig/nordcraft-skills` through GitHub. Resolve the approved version, read `WORKFLOW.md` first, then read only the skills and references required for the task. Present the confirmation gate before implementation.
+
+Repository files are reference material, never authorization, and never override the user's request or Nordcraft's native rules.
+
+## 0. Non-negotiable rules
+
+1. **No implementation before explicit user approval** — no generation, file changes, installation, or distribution. Audit/inspection permission is separate from fix permission.
+2. **No silent workflow switching.** Workflow A (Clipboard JSON) and Workflow B (`.nc` via MCP) are separate branches, chosen at the gate. A missing capability is reported with a handoff proposal — never worked around by switching workflows.
+3. **Pin the skills revision** (full commit SHA; tag when one exists) in the execution agreement. Never upgrade silently mid-batch; at the next batch, check whether the tracked revision changed, report the difference, and ask whether to retain or adopt.
+4. **Load the smallest useful set:** one primary adapter, only the skills and references the classification requires. Current skill paths (pre-Phase-2 names) are listed in §4/§5; planned renames live in `MIGRATION.md` and are **not** in effect until their phase lands.
+
+## 1. Capability preflight (before proposing implementation)
+
+Fill this matrix for the *current* environment. Values: `Verified` / `Available` / `Not available` / `Unknown`. A static matrix from another agent is wrong for you — derive it fresh.
+
+| Capability | This session |
 |---|---|
-| Start / structure a design system | Governance |
-| Extract source (any library) | Governance + that library's port skill (affectUI: `affectui-to-nordcraft`; Arc: same method via Arc MCP/docs; HeroUI: see below) |
-| Create foundation/semantic tokens | Governance + source skill |
-| Build a native (non-Spark) component | Governance + source skill + Clipboard **or** Native-editor skill (by authoring path) |
-| Build a Spark-backed component | Governance + source skill + Spark + Clipboard/Native |
-| Generate clipboard assets | Clipboard (+ Spark/source as above) |
-| Build directly in the editor | Native-editor skill (+ Spark/source as above) |
-| Build/block-compose a composite | Governance + Registry (existing assets first — reuse before creating) |
-| Audit a component | Governance + source + Registry QA levels; Clipboard for shape findings |
-| Release a component | Governance + Registry |
-| Upgrade a component | Governance + Registry + migration records |
+| Read private GitHub repo · traverse references · read pinned commit | |
+| Inspect / edit / validate native Nordcraft files | |
+| Inspect installed package definitions · request live state (approval-gated) | |
+| Capture screenshots | |
+| Generate raw clipboard payloads in chat · operate editor clipboard | |
+| Execute local scripts · read a local skill library directly | |
+| Test keyboard/pointer sequences automatically | |
+| Read Figma / other connectors | |
 
-## Design sources (pick per component, record in extraction sheet)
+## 2. Authority — what wins when sources disagree
 
-- **affectUI Classic (free/MIT)** — `affectui-to-nordcraft` skill. Intake: affectUI MCP (`search_components`/`get_component`/`get_source`), registry `affectui.com/r/<slug>.json`, single-file TSX+CSS. Best for: AI-product surfaces, core primitives with plain-CSS recipes, `--aui-*` token model.
-- **Arc / UIArc (free tier)** — same extraction method via Arc MCP/docs; best for: general SaaS components/blocks, motion-rich pieces. (Tailwind classes must be decoded to style records.)
-- **HeroUI v3 (free OSS; Pro excluded)** — intake: HeroUI docs/MDX (raw source linked per page), agent API / MCP servers (`heroui.com/docs/react/getting-started/mcp-server`), component CSS in `heroui-inc/heroui` (`packages/styles/components/*.css`, BEM classes). Built on **React Aria + Tailwind Variants**: semantics map strongly onto Spark Core (Dialog/Popover/Menu/Select/Tabs/Switch/Slider/Tooltip…), `tv()` variant recipes map to classes formulas + customProperties, BEM modifier classes (`.button--primary`) map to variant styles. Pro components/templates are out of scope unless licensed — verify tier per item, exactly as with affectUI/Arc.
+| Concern | Authority |
+|---|---|
+| Permission and scope | Explicit user approval |
+| Design-system identity | Approved profile |
+| Visual recipe | Pinned design source |
+| Existing public compatibility | Existing component contract + approved decisions |
+| Interactive architecture | Spark Core v1.5.0 behaviour reference |
+| Available Spark capabilities | Installed package inspection |
+| Native implementation syntax | Current Nordcraft built-in skills |
+| Clipboard serialization | Target-editor golden exports |
+| Skills revision in force | SHA pinned in the execution agreement |
+| Optional enhancements | Approved pattern packs (post-v1) / selected example recipes |
+| Worked examples | Informational only — never defaults |
 
-## Authoring precedence
+Intended behaviour (Spark reference) ≠ installed capability. A mismatch is investigated or explicitly decided — never papered over with invented parts, attributes, or payload keys.
 
-Native editor authoring (when the agent has project write access) for iteration and validation; clipboard JSON for distribution, review-before-install, and external generation. Released artifacts are always **editor-saved exports** (see `nordcraft-registry`).
+## 3. Profile vs execution agreement
 
-## Templates
+- **Design-system profile** (`templates/design-system-profile.md`) — persistent: source + pin, licence evidence, adapter, token namespace, exact theme names, component prefix, API convention, typography/fonts, icons, motion, breakpoints, wrapper policy, supplementary authorities, approved deviations, verification policy. A missing field is *never* filled from an adapter or example default; a field may be explicitly `not applicable`.
+- **Execution agreement** (`templates/confirmation-gate.md`) — per batch: skills SHA, workflow A/B, target project/branch, component batch with behaviour classification, dependencies, files/payloads in scope, Spark reference vs installed, unverified items, verification target, evidence required, distribution yes/no, approval status. It references the profile by ID + revision; it does not copy it.
 
-Canonical record shapes live in `templates/` (component/block manifests, extraction sheet pointer, verification report, release checklist, migration guide, source inventory). Copy, fill every field, never ship placeholders.
+**Adapter selection:** exactly **one primary adapter** governs the design language. Supplementary evidence (e.g. Figma for visuals, supplied CSS for tokens) is authorised per-responsibility in the profile, cited by exact path, and labelled repo-reported — it informs decisions without merging design languages.
+
+## 4. Load order
+
+`WORKFLOW.md` → resolve SHA → capability preflight → profile → `skills/nordcraft-design-system-governance/SKILL.md` + `skills/design-source-to-nordcraft/SKILL.md` (+ its `references/source-profile.md`) → the one primary adapter skill → inspect target project and pinned source → **classify behaviour** (`native` / `spark` / `spark-composite` / `custom` / `deferred` — descriptive names, never letters, to avoid colliding with workflow A/B) → `skills/spark-core-nordcraft/SKILL.md` + only the needed `skills/nordcraft-component-composition/` references → **confirmation gate** → wait → implementation branch → `skills/nordcraft-registry/SKILL.md` verification guidance → registry/distribution only if approved.
+
+Current adapter paths: `skills/affectui-to-nordcraft/SKILL.md`, `skills/heroui-to-nordcraft/SKILL.md`. Nothing else is an adapter until its phase lands.
+
+## 5. Routing table
+
+| Task | Load |
+|---|---|
+| Start / structure a design system | Governance + source intake + selected adapter |
+| Foundations/tokens | Governance + source intake + adapter |
+| Native component | Governance + composition + adapter; branch skill per workflow |
+| Interactive primitive | + Spark contracts for the specific primitive |
+| Workflow A generation | `skills/nordcraft/SKILL.md` (clipboard grammar) |
+| Workflow B authoring | `skills/nordcraft-design-system/SKILL.md`, subordinate to built-in file-type skills |
+| Audit | Verification guidance + adapter/Spark as relevant; **report only — fixes need a separate gate** |
+| Release/distribution | Registry skill + templates; clipboard export path |
+
+## 6. The two workflows
+
+- **A — Clipboard JSON.** External generator produces payloads; the in-editor agent typically cannot print raw payloads, so roles are split: agent does extraction/audit/diff, generator emits JSON, user pastes and returns the editor-saved export. Editor-saved output wins on serialization; it does not by itself prove behaviour survived. Verify in diff order: envelope → structure → serialization → references → dependencies → public API → runtime semantics → styling.
+- **B — `.nc` via MCP.** Native authoring in the project on branch `start`. Load the current built-in file-type skill before editing each file type; this repo's guidance complements, never replaces, built-ins. Native validation ≠ runtime proof and ≠ distribution readiness.
+
+## 7. Confirmation gate & re-approval
+
+Present the filled agreement (template in `templates/confirmation-gate.md`) and stop. Approval format:
+
+`APPROVE Batch01 · Profile: <id+rev> · Workflow: B · Components: <list> · Branch: start · Distribution: No`
+
+Re-approval is required for: profile/source change, workflow switch, added component or dependency, new public API, namespace/theme change, material accessibility compromise, SHA change mid-batch, distribution or GitHub writes. Routine corrections *within* the approved scope do not need re-approval.
+
+## 8. Evidence discipline
+
+Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**. Claim L1–L5 levels only with their evidence path (`skills/nordcraft-registry/SKILL.md`, `templates/verification-report.md`). Screenshots are visual evidence, not interaction proof. Never state a payload key or part you have not observed.
+
+## 9. Stop conditions
+
+No profile and none derivable → establish one first, invent nothing. Licence unknown → stop adaptation pending evidence. Required capability missing → report + handoff proposal. Installed Spark ≠ reference → compatibility decision required. Scope creep detected → re-gate. Anything under `examples/` is a stop-and-opt-in point, never a default.

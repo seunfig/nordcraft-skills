@@ -1,6 +1,8 @@
 # nordcraft-skills
 
-Agent skills for building production-grade, accessible, token-driven design systems natively in **Nordcraft**, using **Spark Core** behaviours and **affectUI / Arc** as design sources.
+Agent skills for building production-grade, accessible, token-driven design systems natively in **Nordcraft**, using **Spark Core** behaviours and **any design system the user brings** (affectUI, HeroUI, Arc, custom CSS, or Figma-derived tokens) via a per-project design-system profile.
+
+> **Status:** restructuring toward a general, source-agnostic library (see `WORKFLOW.md` for the single router and `MIGRATION.md` for the phased path/rename map). Baseline tag `v0.0.0-baseline` preserves the pre-refactor library at `d99346b`. Skill renames in `MIGRATION.md` are **not** in effect until their phase lands — paths in the table below are the current ones.
 
 Connect this repository to your Nordcraft project agent (GitHub connection) so the in-editor agent can read and follow these skills. Each skill lives in `skills/<name>/SKILL.md` (open_skill-style layout); reference files sit next to their skill.
 
@@ -27,7 +29,7 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 - **affectUI / Arc / HeroUI** (external sources, via their MCPs/registry/docs) — *what to build, how it should look/behave*. HeroUI v3 (free OSS, React Aria + Tailwind Variants) is a third source option: its semantics map strongly onto Spark Core, its BEM CSS (`heroui-inc/heroui` `packages/styles`) is the visual recipe, and its Pro tier stays out of scope like affectUI/Arc Pro.
 - **`spark-core-nordcraft`** — *how interactive behaviour works* (headless primitives, accessibility, keyboard, focus).
 - **`nordcraft`** — *how to implement natively* (pasteable JSON, formulas, workflows, tokens, contexts).
-- **`docs/arc-to-nordcraft-plan.md`** — the study-to-JSON workflow: inventory → tokens → atoms → Spark compounds → composites → pages, with the golden-example verification loop (paste → test → copy saved component back → diff).
+- **`examples/build-plans/arc-to-nordcraft-plan.md`** — the study-to-JSON workflow: inventory → tokens → atoms → Spark compounds → composites → pages, with the golden-example verification loop (paste → test → copy saved component back → diff). Worked example, not a default.
 
 ## Ground rules (all skills agree)
 

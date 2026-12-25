@@ -24,7 +24,7 @@ This skill unifies **three layers** so any AI agent can build 100% canonical, bu
 | Workflow Context | Required Format | Tools / Skill to Use |
 | :--- | :--- | :--- |
 | **Reading or editing a Nordcraft project via MCP (`files_read`, `files_edit`)** | **NC Diff DSL (`.nc`)** wrapped in semantic XML tags: `<theme>`, `<component>`, `<page>`, `<formula>`, `<action>`, or `<route>` with `path` and a 1-line `message`. | Use this skill (`nordcraft-design-system`) + Nordcraft MCP `skill-component`, `skill-theme`, `skill-formula`, `skill-action`. **Never pass JSON to `files_edit`.** |
-| **Generating a snippet in chat for the user to `Cmd+V` into the Nordcraft UI** | **Nordcraft Clipboard JSON** (`{"type":"files","files":[...]}`, `{"type":"nodes",...}`, `{"type":"css-variables",...}`). | Use `nordcraft` (`nordcraft-json/SKILL.md`). **Never output `.nc` text for clipboard copy-paste.** |
+| **Generating a snippet in chat for the user to `Cmd+V` into the Nordcraft UI** | **Nordcraft Clipboard JSON** (`{"type":"files","files":[...]}`, `{"type":"nodes",...}`, `{"type":"css-variables",...}`). | Use `nordcraft` (`skills/nordcraft/SKILL.md`). **Never output `.nc` text for clipboard copy-paste.** |
 
 ---
 

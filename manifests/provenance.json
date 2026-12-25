@@ -1,0 +1,188 @@
+{
+  "baseline_tag": "v0.0.0-baseline",
+  "baseline_commit": "d99346b",
+  "recorded": "2026-12-25",
+  "note": "Initial inventory at Phase 0. Skills are the repository authors' own/maintained copies; external upstream sources (affectUI, HeroUI, Arc, Spark Core docs) are recorded per extraction sheet when used, not vendored here. Licence per item unverified at baseline \u2014 verify before redistribution.",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "e60f243529e266a4b6514545e3d07a24e079bb0449016801f3a27c84501f4f7e",
+      "bytes": 830
+    },
+    {
+      "path": "MIGRATION.md",
+      "sha256": "2570e964304aa54b049e23d8a5ec4aaeccf36daeb363dbbc7ca835c5c14e3d56",
+      "bytes": 1731
+    },
+    {
+      "path": "README.md",
+      "sha256": "a829fe3bd034e457153fd7b3c87d5647911a9733b54390aa8a9e645e336b33b9",
+      "bytes": 5630
+    },
+    {
+      "path": "VERSION",
+      "sha256": "c2ef39e09593cca70be98a0fb0ab435b53e2eb3c3d4e812cd7d43794eafa7728",
+      "bytes": 10
+    },
+    {
+      "path": "WORKFLOW.md",
+      "sha256": "5437414bfa2191a3c276d729d09a8d1e20cf13547cced1d24252855729cc1452",
+      "bytes": 8587
+    },
+    {
+      "path": "examples/rubies/rubies-heroui-architecture.md",
+      "sha256": "14095143f9c8d8af846a48c7f163a9e058b260be26009d1c063ad26da014de7a",
+      "bytes": 6459
+    },
+    {
+      "path": "examples/build-plans/affectui-heroui-v1.md",
+      "sha256": "64463af7e59179423e3212e2e77c356c9febb0b9cdf36a94af71481999670121",
+      "bytes": 16666
+    },
+    {
+      "path": "examples/build-plans/arc-to-nordcraft-plan.md",
+      "sha256": "a6cb6bf230084e183063aed945ac593032bf7817295ab484a00494e912afacb5",
+      "bytes": 12148
+    },
+    {
+      "path": "benchmarks/01-routing.md",
+      "sha256": "843a32d3202d656ef0498dbcfe6fd167bae68df8d0db8c72438d41c344df7b4e",
+      "bytes": 2109
+    },
+    {
+      "path": "scripts/check_paths.py",
+      "sha256": "20ce51fb14e491ae9d80a8f981bae5f0d911a04464486ddfe83bda525aa1643e",
+      "bytes": 1653
+    },
+    {
+      "path": "templates/architecture-decision.md",
+      "sha256": "29f4cd1af85b57bf438a2a11cc6a8691de752530de28767fff00376bae555981",
+      "bytes": 895
+    },
+    {
+      "path": "templates/component-manifest.json",
+      "sha256": "d925c8744d68f16aecf97b30dd1fb76197c18bdeebc4bdc472be35d58c5f7445",
+      "bytes": 895
+    },
+    {
+      "path": "templates/confirmation-gate.md",
+      "sha256": "4bccd8415a2efbd6d5d30f47c5d1934e207221e225b4d39e61a2f386486927f0",
+      "bytes": 1977
+    },
+    {
+      "path": "templates/design-system-profile.md",
+      "sha256": "58324fa7ae4b1ceed696683f5049b5d0886f2d324185c8df96bdca5ee3caad92",
+      "bytes": 2031
+    },
+    {
+      "path": "templates/extraction-sheet.md",
+      "sha256": "486a923616981576102b89efd5a30f991ed948edc6ecc52da64330dc5d2d69e4",
+      "bytes": 2034
+    },
+    {
+      "path": "templates/migration-guide.md",
+      "sha256": "56842c684200aa88ad79ee153e25977cee2e1240f9e85962fbe7678d4d2f84a0",
+      "bytes": 791
+    },
+    {
+      "path": "templates/release-checklist.md",
+      "sha256": "627617b8611add77b87c4329a3ba6e6fd2034d91a17225ef6cd821fc71873092",
+      "bytes": 1263
+    },
+    {
+      "path": "templates/source-inventory.md",
+      "sha256": "c99ef8b3b941f41297721e5387537d3b7185771380443c302bc3a2782bbd402a",
+      "bytes": 841
+    },
+    {
+      "path": "templates/verification-report.md",
+      "sha256": "03b315bbef23ff0cfbae8ab3977259e375772c31aa8dcc398f4b57aad09701cc",
+      "bytes": 1314
+    },
+    {
+      "path": "skills/heroui-to-nordcraft/SKILL.md",
+      "sha256": "971fe2df14af3abca0784603560ba47f6b503c7a2c7c7e7ab90b91ce0eef103d",
+      "bytes": 10754
+    },
+    {
+      "path": "skills/heroui-to-nordcraft/references/extraction-sheet.md",
+      "sha256": "46f3c77c1f0acf084ad965f7a2df27c0741b95726c8f3bf484c603f87ad11a42",
+      "bytes": 3605
+    },
+    {
+      "path": "skills/heroui-to-nordcraft/references/react-aria-to-spark.md",
+      "sha256": "203627311f55560a685f7a2f905eddbb5c6713742e179c9986ade390f535fca4",
+      "bytes": 3509
+    },
+    {
+      "path": "skills/heroui-to-nordcraft/references/verified-patterns.md",
+      "sha256": "51c6954f105b46b2d2a521e9613d4a0a12ed728d57aaa70517b6fbff18ec9d8d",
+      "bytes": 4238
+    },
+    {
+      "path": "skills/nordcraft-design-system-governance/SKILL.md",
+      "sha256": "7be4b0c099bc1e2fc30b372cc9473d786e4dbc712a4d4851884bc7fed8fa6977",
+      "bytes": 11087
+    },
+    {
+      "path": "skills/design-source-to-nordcraft/SKILL.md",
+      "sha256": "8ecb0c49c84b69ad3fa93e2f7a7b40a9228db73267f78f453159ded0366e2295",
+      "bytes": 6966
+    },
+    {
+      "path": "skills/design-source-to-nordcraft/references/source-profile.md",
+      "sha256": "7d529d4fc6a28c298ecd5959b0ea0fc9209d5d3f0c2ec4be77bbc8d0dea33f83",
+      "bytes": 5116
+    },
+    {
+      "path": "skills/nordcraft-registry/SKILL.md",
+      "sha256": "546b43834a06df47fc9f7c66a562ffdc7000b6564c75b4718ff0b7753209fed4",
+      "bytes": 8456
+    },
+    {
+      "path": "skills/nordcraft/SKILL.md",
+      "sha256": "0598e1ed0157756f6bc563e36cdafc28adab60d439f4547321b47f20460e392e",
+      "bytes": 66577
+    },
+    {
+      "path": "skills/nordcraft-component-composition/SKILL.md",
+      "sha256": "f4d418de5e1dbde8426ec37acb9a73246bc8f62f51d0c3850049cbf9e952cbdb",
+      "bytes": 10958
+    },
+    {
+      "path": "skills/nordcraft-component-composition/references/recipes.md",
+      "sha256": "838fdad0fa19d47158dc0bc3c2a27ce99a569a6aacd39c04011ff72d4d0c5c60",
+      "bytes": 44556
+    },
+    {
+      "path": "skills/nordcraft-component-composition/references/rubies-recipes.md",
+      "sha256": "323c835e25ae8c491ca0dba7838f2d6652b2011f18c343cfa562d0451ce1cbfc",
+      "bytes": 62189
+    },
+    {
+      "path": "skills/spark-core-nordcraft/SKILL.md",
+      "sha256": "b4e4c06f3abf309c727b5e3e91f407ab0ba2cf20bec75514dd5632f2ba371800",
+      "bytes": 30104
+    },
+    {
+      "path": "skills/affectui-to-nordcraft/SKILL.md",
+      "sha256": "418f65168c93096bfa1e7fae8023bbd26392bc9ceb741b26ba093a6b1bf761ae",
+      "bytes": 16401
+    },
+    {
+      "path": "skills/affectui-to-nordcraft/references/affectui-verified-patterns.md",
+      "sha256": "15820660c613039103f0ebc5e445efa98196bb4c4c7e60670aecf89489063912",
+      "bytes": 6732
+    },
+    {
+      "path": "skills/affectui-to-nordcraft/references/extraction-sheet.md",
+      "sha256": "10c5dadedf3552d681fd1f210f972c4a30374b68d9960b1a11087931d8d66b8f",
+      "bytes": 3533
+    },
+    {
+      "path": "skills/nordcraft-design-system/SKILL.md",
+      "sha256": "1aad77779d2f73d06935a185201bd393c6f135b51751371f36f87ad8701d75ee",
+      "bytes": 28678
+    }
+  ]
+}
