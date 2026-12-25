@@ -83,7 +83,7 @@ Blank/starter-only project: load `skills/greenfield-intake/SKILL.md` (verify bla
 | Interactive primitive | + Spark contracts for the specific primitive |
 | Workflow A generation | `skills/nordcraft-clipboard/SKILL.md` (clipboard grammar) |
 | Workflow B authoring | `skills/nordcraft-native/SKILL.md`, subordinate to built-in file-type skills |
-| Audit | `skills/nordcraft-verification/SKILL.md` + adapter/Spark as relevant; **report only — fixes need a separate gate** |
+| Audit / optimise existing system | `skills/existing-system-audit/SKILL.md` (inventory → alignment → gated optimisation batches) + verification; **report only — fixes need separate gates** |
 | Release/distribution | Registry skill + templates; clipboard export path |
 
 ## 6. The two workflows

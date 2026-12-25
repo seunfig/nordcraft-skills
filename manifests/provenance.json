@@ -11,8 +11,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "8d12899ab09d889800e8905a0d972e4a2b951221e33e22559d047b910955d33e",
-      "bytes": 3686
+      "sha256": "eb369687847eb7a4960fa36e9699d8d0205b428eef1fb0887e47e8b0a01c99d7",
+      "bytes": 3691
     },
     {
       "path": "MIGRATION.md",
@@ -31,8 +31,8 @@
     },
     {
       "path": "WORKFLOW.md",
-      "sha256": "21785b745e478bd4abf814957de1b82a94d4ba71fe6560b47e2199ecb3390722",
-      "bytes": 9361
+      "sha256": "cbe2c18979ce161dd1f5b58e3d2c9c309593a6eb61c1c5ef8e41ace1be26c91b",
+      "bytes": 9430
     },
     {
       "path": "adapters/affectui/SKILL.md",
@@ -105,6 +105,11 @@
       "bytes": 2338
     },
     {
+      "path": "benchmarks/06-existing-system-audit.md",
+      "sha256": "cb0de80522a954173c919266680d9a4d0a14ed6ead28b9c3b7c9034b526e6975",
+      "bytes": 1938
+    },
+    {
       "path": "benchmarks/results/.gitkeep",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0
@@ -163,6 +168,11 @@
       "path": "examples/medusa/study-2026-12-25.md",
       "sha256": "5c536668c1c46532eb9cdebf35ade6fa8a290bcf41f805cd08c5b4ac1b66134f",
       "bytes": 3275
+    },
+    {
+      "path": "examples/official-docs/study-2026-12-25.md",
+      "sha256": "a9f994ceb0953dffffb85c70525a48fec66071af74f1d32430aa0513fa6dd185",
+      "bytes": 3934
     },
     {
       "path": "examples/profiles/arc.md",
@@ -440,6 +450,31 @@
       "bytes": 5116
     },
     {
+      "path": "skills/existing-system-audit/SKILL.md",
+      "sha256": "a7de1b7fb7d4da313a80c07020966f1c1adc7767f5de9897c0634fe04f80b344",
+      "bytes": 3710
+    },
+    {
+      "path": "skills/existing-system-audit/references/architecture-inventory.md",
+      "sha256": "aee7880857360f9ce07094e4607f04aa6450351340cb831b3fc5494ec0947c7a",
+      "bytes": 1885
+    },
+    {
+      "path": "skills/existing-system-audit/references/optimisation-batches.md",
+      "sha256": "f258fe5bfbd656707a9fd42dd796a5987da0f06b7e66279f2f2d4d5cd354f66b",
+      "bytes": 1790
+    },
+    {
+      "path": "skills/existing-system-audit/references/preservation-rules.md",
+      "sha256": "66de849553fbd4cbd70643c6c9f8be09ce3746c0182df503130bacfdff8c32fa",
+      "bytes": 1676
+    },
+    {
+      "path": "skills/existing-system-audit/references/spark-alignment.md",
+      "sha256": "55876ba41ea535c82ca58aa5d2d5876a654b3aa9c6430ddcc049abf662fb65c5",
+      "bytes": 2183
+    },
+    {
       "path": "skills/greenfield-intake/SKILL.md",
       "sha256": "2e7b9b893ed88722e7c551619aca8e536d57caf0135eef5aea8f2c3a1cdd602c",
       "bytes": 3314
@@ -696,8 +731,8 @@
     },
     {
       "path": "skills/spark-core-nordcraft/references/button-bridge.md",
-      "sha256": "ef1d3ee82964c905fdb64b82289a269618acc11336a9e732ce39249875be2957",
-      "bytes": 1409
+      "sha256": "b429c008d582d8c0ed709b5d9bd049fbfb63d7c1551479ab16f094171e4699f2",
+      "bytes": 2829
     },
     {
       "path": "skills/spark-core-nordcraft/references/common-mistakes.md",
@@ -956,8 +991,8 @@
     },
     {
       "path": "skills/spark-core-nordcraft/references/utilities.md",
-      "sha256": "19cb7fc9e8c4237701c23693be9e6ac8246becf5ae78a19a7b4949117fcd6f5f",
-      "bytes": 3530
+      "sha256": "f1ad2c39c9163b4e5f90c42ae153b8bd94c60a7f921d3a2f66b86fc3ec5dffca",
+      "bytes": 4192
     },
     {
       "path": "skills/spark-core-nordcraft/references/version-traps.md",

@@ -46,3 +46,14 @@
   **unverified** — do not generalise the JSON shape from the editor label without a
   golden export diff (Benchmark 02 path).
 
+
+### Form 2 — package-qualified `uuid` (official production pattern)
+
+The Nordcraft Documentation project's `dialog-content` generates
+`titleId`/`descriptionId` with the fully qualified reference:
+`{"name": "uuid", "type": "function", "package": "sparkcore", "arguments": []}`.
+That `"package": "sparkcore"` qualifier is exactly what SHIFT's invalid copies
+were missing. Evidence class: shipped production code (static); live-prove in
+your target project/pin before batch use (spike discipline). Both forms —
+built-in `Id` direct and package-qualified `uuid` — are legitimate; the bare
+unqualified `uuid` name is not a proven form in any observed project.

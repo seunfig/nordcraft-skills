@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — toward v0.1.0 / 0.3.0-dev (Phase 5)
+## Unreleased — toward v0.1.0 / 0.3.0-dev (Phases 5–6)
 
 - **Phase 5 (blank-project capability, branch `phase5/blank-project`):** Spark primitive references enriched with the official v1.5.0 pages fetched 2026-12-25 from sparkcoredocs.nordcraft.site (architecture trees, per-part tables, events, classes, keyboard; oversized menu/select/popover tables split for size) plus official utility pages and guides index. New skills `greenfield-intake` (blank verification → user interview → draft profile + master plan → gate) and `project-bootstrap` (themes/fonts/tokens → Spark install-verify → provider → Button pilot ADR → showcase seed). WORKFLOW §4c documents the blank-project path. Benchmark 05 spec added (pending run in a fresh project).
 
