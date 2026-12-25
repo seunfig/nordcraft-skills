@@ -105,3 +105,15 @@ Demo pages compose via `example-container` → `showcase` (title + content) bloc
 - `examples/spark-one/recipes/recipes.md` — extracted node-chain recipes for 52 demo components across all families (generate more from the export the same way for families not dumped). Source export: SPARK CORE DEMO project (`so-*` wrappers + `sparkcore` package of 217 components; package internals `_sc-modal`/`_sc-popper`/`_sc-menu` are engines — compose with public `sc-*` parts only).
 - `examples/rubies/recipes/rubies-recipes.md` — recipes from the "Rubies x Hero UI app" export (96 components): page-root provider + stage machine, SPA-step navigation shell, formula-styled Spark Button, three sheet generations, auth/keypad/phone flows. Architecture analysis: `examples/rubies/rubies-heroui-architecture.md` in the skills repo.
 - Behaviour contracts: `spark-core-nordcraft` skill · Paste grammar: `nordcraft-clipboard` skill (Workflow A) · Governance: `nordcraft-governance` · Packaging: `nordcraft-registry`.
+
+## Field-identity patterns (evidenced across three studied projects)
+
+| Pattern | Identity from | Distribution | Choose when |
+|---|---|---|---|
+| Provider-generated | Generated variable (`Id`) inside provider | Context (exposed formulas) | Callers cannot supply identity; accept subscription-integrity duties + dedupe discipline (SHIFT `so-field` lesson) |
+| Explicit attributes | Caller passes `id`/`for` to each part | Props | Simple leaf fields, few call sites (portfolio `medusa-*`) |
+| Explicit + context | Caller passes `field-id` once to root | Single exposed `controlId` formula | **Recommended default for new field systems** (rubiesherov30 `rubies-field-root`): deterministic, SSR-stable, one contract surface |
+
+Never mix mechanisms for the same association (an input must not have both a
+generated id and a drilled id from competing sources). Evidence:
+`examples/rubies/study-herov30-2026-12-25.md`, `examples/medusa/study-2026-12-25.md`.
