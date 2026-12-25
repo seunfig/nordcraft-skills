@@ -21,16 +21,21 @@ def frontmatter(path):
 def main():
     failures = []
     skills = {}
-    for path in sorted(ROOT.glob("skills/*/SKILL.md")) + sorted(ROOT.glob("adapters/*/SKILL.md")):
+    for path in sorted(ROOT.glob("skills/*/SKILL.md")) + sorted(ROOT.glob("adapters/*/SKILL.md")) + sorted(ROOT.glob("patterns/*/SKILL.md")) + sorted(ROOT.glob("planning/*/SKILL.md")):
         rel = path.relative_to(ROOT).as_posix()
         skills[rel] = path
     graph = {}
     for rel, path in skills.items():
         fm = frontmatter(path)
         m = re.search(r"^workflows:\s*\[(.*?)\]", fm, re.M)
-        vals = [v.strip() for v in m.group(1).split(",")] if m else []
-        if not vals or any(v not in ("A", "B") for v in vals):
-            failures.append(f"BAD WORKFLOWS {vals}  {rel}")
+        vals = [v.strip() for v in m.group(1).split(",") if v.strip()] if m else []
+        kind_m = re.search(r"^kind:\s*(\S+)", fm, re.M)
+        is_planning = bool(kind_m and kind_m.group(1) == "planning")
+        if vals:
+            if any(v not in ("A", "B") for v in vals):
+                failures.append(f"BAD WORKFLOWS {vals}  {rel}")
+        elif not is_planning:
+            failures.append(f"BAD WORKFLOWS {vals}  {rel} (empty allowed only for kind: planning)")
         refs = re.findall(r"(skills|adapters|examples)/[A-Za-z0-9_./<>-]+", fm)
         cited = re.findall(r"(?:skills|adapters|examples)/[A-Za-z0-9_./<>-]+", fm)
         for c in cited:

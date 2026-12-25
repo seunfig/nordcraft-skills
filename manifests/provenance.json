@@ -11,13 +11,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "35461bed6884d7eb44c597e7f5bf2ecb95905d966281ceee4af45b27ab617142",
-      "bytes": 2306
+      "sha256": "acbb1b4883357ad3f40d7bb124a2dcf1d6d088051dd256a100d22e8e4f7e9722",
+      "bytes": 2964
     },
     {
       "path": "MIGRATION.md",
-      "sha256": "c2bc6ed612dce9b94fda8cb4b10db8b974b7386d6d69218b62ce9b8a021ca131",
-      "bytes": 1747
+      "sha256": "c532425e450b6b3c0badd66b2b6dea206ce027c419e4068f009c7245859628bf",
+      "bytes": 1741
     },
     {
       "path": "README.md",
@@ -26,13 +26,13 @@
     },
     {
       "path": "VERSION",
-      "sha256": "5c9c112fc83af1a2f8c196a676c8f81d1a28aab1ffe9bacd0e8265a150e2e20e",
-      "bytes": 11
+      "sha256": "4e56bf3224ce22dbc420c45139015269f74b70d0da7a86fbd40ef77c9a5be899",
+      "bytes": 10
     },
     {
       "path": "WORKFLOW.md",
-      "sha256": "c0ead49621f906dd2f5f9d799c9d421561309322c9353c035b914d9a4fe27403",
-      "bytes": 8634
+      "sha256": "26e36362d52b6cb2b4c00f46c89bcfac6dd5653186152f3a9c8d90dd724490e6",
+      "bytes": 9274
     },
     {
       "path": "adapters/affectui/SKILL.md",
@@ -180,6 +180,191 @@
       "bytes": 717
     },
     {
+      "path": "patterns/fintech/SKILL.md",
+      "sha256": "57ec910c8e87090b9fb7bb352d6860bc37552285b51eb3a31ddaea09f7e37d3a",
+      "bytes": 1856
+    },
+    {
+      "path": "patterns/fintech/references/amount-formatting.md",
+      "sha256": "733013b60dfc0b789ac3b52ee71b5bdf43e0fbd281d3be4ce2e45ce25d201ccd",
+      "bytes": 1093
+    },
+    {
+      "path": "patterns/fintech/references/confirmations.md",
+      "sha256": "f4a20fa0ba78e91183a8cdb762d14c2b72ceed01db933b20e66a54c3a1133e27",
+      "bytes": 864
+    },
+    {
+      "path": "patterns/fintech/references/error-recovery.md",
+      "sha256": "45be4ea18ff8cded3af32662f8e1a421cbdfe272e4d27d27f259c5e49aefbc2a",
+      "bytes": 1012
+    },
+    {
+      "path": "patterns/fintech/references/keypad.md",
+      "sha256": "9c3262c2230c60308353135b84c4f5b436534f225ab3bd9b8d7089622fa61281",
+      "bytes": 1154
+    },
+    {
+      "path": "patterns/fintech/references/money-input.md",
+      "sha256": "83197a1f69f0d8116fb1826bf2e15bd1ac2b573b2e3f222d5077380b859f1762",
+      "bytes": 820
+    },
+    {
+      "path": "patterns/fintech/references/pending-and-retry.md",
+      "sha256": "b705dc00f650e18196b34208195955481cbbab8ebb04307c97ba4766a74edb95",
+      "bytes": 1031
+    },
+    {
+      "path": "patterns/fintech/references/receipts.md",
+      "sha256": "ea26c65c2f6431fe878f65d788cab92dd3fd587ee620b79be88b08bdecb1c1cd",
+      "bytes": 769
+    },
+    {
+      "path": "patterns/fintech/references/sensitive-data-display.md",
+      "sha256": "a3347017d0b3400461ee580e904e86eafc54b6208b3148a6d6445035d79e0de2",
+      "bytes": 1018
+    },
+    {
+      "path": "patterns/fintech/references/transaction-states.md",
+      "sha256": "0e8b96ea72973b3046ce7df85fcdda46d246e8a8b355f33a7dea28fbc335c3dd",
+      "bytes": 1187
+    },
+    {
+      "path": "patterns/mobile-app-shell/SKILL.md",
+      "sha256": "258a35eaac2fc6ee0231815c4370a3a984c394be8c781ba596987dde5553ca42",
+      "bytes": 1576
+    },
+    {
+      "path": "patterns/mobile-app-shell/references/keyboard-and-inputs.md",
+      "sha256": "f958587cdf94e8668511809f2f1de9f34fc289fa77599c7062a7ad437775ae28",
+      "bytes": 1199
+    },
+    {
+      "path": "patterns/mobile-app-shell/references/navigation-shell.md",
+      "sha256": "4f66fa0353f55b29e8fb1dba52b4e3df9333f6490db88ba832619e97937ff884",
+      "bytes": 1248
+    },
+    {
+      "path": "patterns/mobile-app-shell/references/responsive-adaptation.md",
+      "sha256": "d170c40b465f13cd406349b13eea4d9286a8df8de30ac9f6baabc7a4a8b08191",
+      "bytes": 926
+    },
+    {
+      "path": "patterns/mobile-app-shell/references/scroll-ownership.md",
+      "sha256": "0eccbbc4e6736abfbb625035bf71586768af34d09932b38ff7dcfe0ec9d8ce4b",
+      "bytes": 1133
+    },
+    {
+      "path": "patterns/mobile-app-shell/references/touch-targets.md",
+      "sha256": "d93ae0800b94844651ec102faefa45dbeb9bc2c531babed5bca3f5b69738ca4c",
+      "bytes": 1130
+    },
+    {
+      "path": "patterns/mobile-app-shell/references/viewport-safe-areas.md",
+      "sha256": "a85d02e0f7098d371ea4b541fd5327c3e9a6b7eb86d64fbc25de19352c226a1d",
+      "bytes": 1031
+    },
+    {
+      "path": "patterns/motion-interaction/SKILL.md",
+      "sha256": "4bbac69e51171864d6fd81b6a8eca7acc4d7f90107d8afe92dc90af3bcd6654b",
+      "bytes": 2104
+    },
+    {
+      "path": "patterns/motion-interaction/references/audit.md",
+      "sha256": "d5a5960f2bd14057e7283ba3c79a0118d353b73c34ceb85199f703ee51f4517f",
+      "bytes": 1415
+    },
+    {
+      "path": "patterns/motion-interaction/references/decision-gate.md",
+      "sha256": "5650a115ee6a82a8b5058d54ca926e1ca2e2f9fef08930cdac36d6d372d954cc",
+      "bytes": 1500
+    },
+    {
+      "path": "patterns/motion-interaction/references/duration-and-easing.md",
+      "sha256": "59da4a76f724c53580519dc70212e20cacf73a14ad879d5c3437e72b9cd1320d",
+      "bytes": 1343
+    },
+    {
+      "path": "patterns/motion-interaction/references/enter-and-exit.md",
+      "sha256": "d018375970e67b01b3c905a6ceb77f0728f4f9eb09396f6b0d448e139115a805",
+      "bytes": 1127
+    },
+    {
+      "path": "patterns/motion-interaction/references/gestures-and-swipe.md",
+      "sha256": "c79671f89706ce1ab2b304bb186a760bfab68afe8e04a99a33a7a8def247cc5f",
+      "bytes": 1777
+    },
+    {
+      "path": "patterns/motion-interaction/references/interaction-feedback.md",
+      "sha256": "8af17b5e72112546fec746ae30a4544e8ddf77c8db853578cf4c1d62b0ccc5b5",
+      "bytes": 1285
+    },
+    {
+      "path": "patterns/motion-interaction/references/performance.md",
+      "sha256": "bf97fce0061d9b6b0cb18362a21209353b006c7710fe08f169d841fae6c6c41f",
+      "bytes": 1214
+    },
+    {
+      "path": "patterns/motion-interaction/references/reduced-motion.md",
+      "sha256": "2a92a26f51ac82922216f0ed79e60b870437f1e4419a7d9abe53765977d9e641",
+      "bytes": 1002
+    },
+    {
+      "path": "patterns/motion-interaction/references/spark-transitions.md",
+      "sha256": "5e3b4f418df33303d46bfb3f49bfd4b6755e37b538df124381d0fc2db086bed6",
+      "bytes": 1550
+    },
+    {
+      "path": "planning/decision-framing/SKILL.md",
+      "sha256": "955aacc5139ff21b3a38cb5a6499099287aea51282f7bdd42afa0d09f94da829",
+      "bytes": 3127
+    },
+    {
+      "path": "planning/decision-framing/references/conceptual-model.md",
+      "sha256": "86af7e630b0378072b4d4b02346a6374d6a596731c8a644fb0f1fb79800ae2e0",
+      "bytes": 1362
+    },
+    {
+      "path": "planning/decision-framing/references/domain-vocabulary.md",
+      "sha256": "93eca3fafc0ea40756961491206fce9121f4268a8fffcdd24a8dcc8689e76673",
+      "bytes": 950
+    },
+    {
+      "path": "planning/decision-framing/references/interaction-flow.md",
+      "sha256": "0fa0b4b69bed68737846299faed8bdc6e6d02e24ee94c08a4edfebb8a0bf5106",
+      "bytes": 1175
+    },
+    {
+      "path": "planning/decision-framing/references/observed-behaviour.md",
+      "sha256": "5f4b1e600494b26a647fadfcfde6e6d51bfdc39912c8ec089520d9a3f64b24be",
+      "bytes": 896
+    },
+    {
+      "path": "planning/decision-framing/references/orient.md",
+      "sha256": "f3e88f461ed908f4bcd41359e3de647198c3d4f13aede82aa0eb1acf2a8cd479",
+      "bytes": 823
+    },
+    {
+      "path": "planning/decision-framing/references/product-strategy.md",
+      "sha256": "7160dacb6cd5318bf09eb02d34e5202373df47851c3ba19060f76243e01a9b99",
+      "bytes": 796
+    },
+    {
+      "path": "planning/decision-framing/references/site-structure.md",
+      "sha256": "0f03e7c119ccd920e638d0d5251487f47e4af969222b81dd618f90b686b11169",
+      "bytes": 1256
+    },
+    {
+      "path": "planning/decision-framing/references/surface.md",
+      "sha256": "5a67eca24e8ae30b3acce8837523e924bb84ee59c6ba9c60389b8b2b7eddc493",
+      "bytes": 968
+    },
+    {
+      "path": "planning/decision-framing/references/user-needs.md",
+      "sha256": "b2be35c71548b1cc6f5f5b6d54606f241a36fb3b5930299ec48e6bed460fcc96",
+      "bytes": 788
+    },
+    {
       "path": "scripts/check_fixtures.py",
       "sha256": "f9a7702896399bfafbdafe4f68a81da45d8ea650089eae8b3827203b997c0214",
       "bytes": 1116
@@ -201,13 +386,13 @@
     },
     {
       "path": "scripts/check_routing.py",
-      "sha256": "85a3f82da5f7cc9e13f3c7afcecf1b6220fc9bb7f715ba5ffcce537c93308e5a",
-      "bytes": 2304
+      "sha256": "102dbf4437c390bde7138f9789fbed5070342c43007adaf34c3a9270b69d06b2",
+      "bytes": 2671
     },
     {
       "path": "scripts/check_skills.py",
-      "sha256": "c56e1456170f9c2cf3e5387c1970c1446906e7fd5eeac5173727d23f5f13318b",
-      "bytes": 1934
+      "sha256": "aa148c2c77d44e3484db163d101940a771af469283723c855a6655aaf1c6537e",
+      "bytes": 2150
     },
     {
       "path": "scripts/regen_provenance.py",
@@ -653,6 +838,198 @@
       "path": "templates/verification-report.md",
       "sha256": "6e62adca5c4b2a43ed25a30c7e3d54fc5a848956efc7adcef78d95ad558333ec",
       "bytes": 1470
+    }
+  ],
+  "external_sources": [
+    {
+      "source": "emil-design-eng",
+      "location": "~/.config/opencode/skills/emil-design-eng/SKILL.md",
+      "sha256": "965cc3108047a1f68e504977ae7816c66115b202a32e7509c0b8305314839c54",
+      "bytes": 27509,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/motion-interaction",
+      "review_status": "pending"
+    },
+    {
+      "source": "apple-design",
+      "location": "~/.config/opencode/skills/apple-design/SKILL.md",
+      "sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+      "bytes": 23036,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/motion-interaction + patterns/mobile-app-shell",
+      "review_status": "pending"
+    },
+    {
+      "source": "animate",
+      "location": "~/.config/opencode/skills/animate/SKILL.md",
+      "sha256": "39138996033e0dbe53e73217514116eaeca774bae84a0687c80d445a4e0cc3a6",
+      "bytes": 11910,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/motion-interaction",
+      "review_status": "pending"
+    },
+    {
+      "source": "gestures",
+      "location": "~/.config/opencode/skills/gestures/SKILL.md",
+      "sha256": "0835dddc0ce4f4257fdc707ec137d75810f0bdbd8d4eaf69d1de55bfbbf260c2",
+      "bytes": 8632,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/motion-interaction",
+      "review_status": "pending"
+    },
+    {
+      "source": "choreograph",
+      "location": "~/.config/opencode/skills/choreograph/SKILL.md",
+      "sha256": "815c7d889230bafc72c03bb0769087aeede310130e8795c7949b3e3a1684e464",
+      "bytes": 15958,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/motion-interaction",
+      "review_status": "pending"
+    },
+    {
+      "source": "animation-principles",
+      "location": "~/.config/opencode/skills/animation-principles/SKILL.md",
+      "sha256": "124067f00b84ee7ab936d117af36c1ce2d1df66b1ab3f92134fdc64dd47e74e0",
+      "bytes": 1969,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/motion-interaction",
+      "review_status": "pending"
+    },
+    {
+      "source": "mobile-native",
+      "location": "~/.config/opencode/skills/mobile-native/SKILL.md",
+      "sha256": "888b7651d66d66dbac4e72b7c554638eb19bd971d686d6cbdf030a5ef3788f55",
+      "bytes": 16838,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/mobile-app-shell",
+      "review_status": "pending"
+    },
+    {
+      "source": "platform-conventions",
+      "location": "~/.config/opencode/skills/platform-conventions/SKILL.md",
+      "sha256": "fc88ea94890e2b03e3bd579cb954418c0e02f048c1c275aa27a997b8cbac976f",
+      "bytes": 6631,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/mobile-app-shell",
+      "review_status": "pending"
+    },
+    {
+      "source": "touch-target-design",
+      "location": "~/.config/opencode/skills/touch-target-design/SKILL.md",
+      "sha256": "bf0fb1e11ec621e766995fd5fd53ed4f64b1d593378467a0e8ac096964939335",
+      "bytes": 3009,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "patterns/mobile-app-shell",
+      "review_status": "pending"
+    },
+    {
+      "source": "information-architecture",
+      "location": "~/.config/opencode/skills/information-architecture/SKILL.md",
+      "sha256": "219217bf6426b9baa4e13fff4113457c9fd11b784d7aaa3a947e7cdef22bc345",
+      "bytes": 3373,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-intro",
+      "location": "~/.config/opencode/skills/layers-intro/SKILL.md",
+      "sha256": "724549b81bc52ae1e791bcf088d9f22b67d7dfcab95dc68462827774fbb04707",
+      "bytes": 9462,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-orient",
+      "location": "~/.config/opencode/skills/layers-orient/SKILL.md",
+      "sha256": "cdd02877ee65eb0d9f17e9772b7541d231346eac2af403835abcda455205639e",
+      "bytes": 4934,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-domain",
+      "location": "~/.config/opencode/skills/layers-domain/SKILL.md",
+      "sha256": "f50fc58c122e8d09a41877826dff789b75af01af2790a5c641f1d898a5374298",
+      "bytes": 4669,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-user-needs",
+      "location": "~/.config/opencode/skills/layers-user-needs/SKILL.md",
+      "sha256": "05b7bd8e224a9b8a4bf65a242732d04968460706eb6f34d7b1d0ab32ec19b5d2",
+      "bytes": 4594,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-observed-behaviour",
+      "location": "~/.config/opencode/skills/layers-observed-behaviour/SKILL.md",
+      "sha256": "7f8b2692940fd371e450eb76594414feac05ef3f991c46c5d2ea1ff588a7b740",
+      "bytes": 4399,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-product-strategy",
+      "location": "~/.config/opencode/skills/layers-product-strategy/SKILL.md",
+      "sha256": "b60639535e110379d4fed0c5e3894d9e05a2183dd3aa410677d1f787f86a4571",
+      "bytes": 5039,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-conceptual-model",
+      "location": "~/.config/opencode/skills/layers-conceptual-model/SKILL.md",
+      "sha256": "11af2274a1c64ed2bc9c668c6c47ed842b6e56c2e18ed41dd4a59609af153926",
+      "bytes": 7567,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-interaction-flow",
+      "location": "~/.config/opencode/skills/layers-interaction-flow/SKILL.md",
+      "sha256": "a1ee7fa4d3bdea7060a74fbd3d35e97b307b00be4f830072cb8e3e1820e43149",
+      "bytes": 4800,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
+    },
+    {
+      "source": "layers-surface",
+      "location": "~/.config/opencode/skills/layers-surface/SKILL.md",
+      "sha256": "2ffa29c0466b0cbc7e345fcb88b6e47df36267f501dad0def7197aec2f110eff",
+      "bytes": 5669,
+      "licence": "unknown \u2014 manifest-only reference; values paraphrased, no verbatim text imported",
+      "disposition": "distilled",
+      "destination": "planning/decision-framing",
+      "review_status": "pending"
     }
   ]
 }

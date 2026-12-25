@@ -61,6 +61,13 @@ Intended behaviour (Spark reference) ≠ installed capability. A mismatch is inv
 
 Adapter paths: `adapters/affectui/SKILL.md`, `adapters/heroui/SKILL.md`, `adapters/arc/SKILL.md`, `adapters/custom-css/SKILL.md`, `adapters/figma/SKILL.md` (maturity per each skill's frontmatter `status`).
 
+## 4b. Optional packs (profile opt-in only — never default-loaded)
+
+- `patterns/motion-interaction/SKILL.md` — motion values; the pinned source's motion contract wins unless the profile authorises enhancement.
+- `patterns/mobile-app-shell/SKILL.md` — mobile shell behaviour; all dimensions/values from the profile.
+- `patterns/fintech/SKILL.md` — money UI representation only; never claims transaction/settlement correctness.
+- `planning/decision-framing/SKILL.md` — upstream only (`workflows: []`): runs before a profile exists; builders consume its outputs (profile fields, model/flow decisions, sitemap), not the methodology.
+
 ## 5. Routing table
 
 | Task | Load |

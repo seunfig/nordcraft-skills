@@ -22,7 +22,7 @@ def words(p: Path) -> int:
 
 def main() -> int:
     failures = []
-    skills = sorted((ROOT / "skills").glob("*/SKILL.md")) + sorted((ROOT / "adapters").glob("*/SKILL.md"))
+    skills = sorted((ROOT / "skills").glob("*/SKILL.md")) + sorted((ROOT / "adapters").glob("*/SKILL.md")) + sorted((ROOT / "patterns").glob("*/SKILL.md")) + sorted((ROOT / "planning").glob("*/SKILL.md"))
     for skill in skills:
         text = skill.read_text(encoding="utf-8")
         rel = skill.relative_to(ROOT)
@@ -36,7 +36,7 @@ def main() -> int:
         n = words(skill)
         if n > SKILL_MAX:
             failures.append(f"OVERSIZE SKILL ({n} > {SKILL_MAX} words)  {rel}")
-    refs = sorted((ROOT / "skills").glob("*/references/**/*.md")) + sorted((ROOT / "adapters").glob("*/references/**/*.md"))
+    refs = sorted((ROOT / "skills").glob("*/references/**/*.md")) + sorted((ROOT / "adapters").glob("*/references/**/*.md")) + sorted((ROOT / "patterns").glob("*/references/**/*.md")) + sorted((ROOT / "planning").glob("*/references/**/*.md"))
     for ref in refs:
         n = words(ref)
         if n > REF_MAX:

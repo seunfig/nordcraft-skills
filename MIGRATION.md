@@ -1,7 +1,7 @@
 # Migration Map — baseline → target layout
 
 Baseline: tag `v0.0.0-baseline` at `d99346b` (9 skills, pre-refactor).
-Phase 2 and Phase 3 rows have landed (renames/splits effective; `WORKFLOW.md` updated). Phase 4 rows (patterns/planning) take effect only when that phase lands.
+Phase 2 and Phase 3 rows have landed (renames/splits effective; `WORKFLOW.md` updated). Phase 4 rows are implemented on branch `phase4/patterns-planning`.
 
 | Current (baseline) | Target | Phase |
 |---|---|---|
