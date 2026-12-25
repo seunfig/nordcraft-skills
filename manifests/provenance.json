@@ -110,6 +110,11 @@
       "bytes": 2703
     },
     {
+      "path": "benchmarks/results/01c-diagnostic-blocked-2026-12-25.md",
+      "sha256": "a4e929702787daec99d4ad8c4f72d1231ee8c13fe86f980fe75b67e16c414b5f",
+      "bytes": 1977
+    },
+    {
       "path": "benchmarks/results/01c-full-blocked-dialog-2026-12-25.md",
       "sha256": "1ec08e1e8931dcebf0aa4ac3283d486a068894f0dcbe59344db99598c0abb2fb",
       "bytes": 2840
