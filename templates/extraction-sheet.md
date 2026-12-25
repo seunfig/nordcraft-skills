@@ -3,9 +3,9 @@
 Copy per component. Mark unavailable evidence `not available` — never guess.
 
 ## Identity, version, licence
-- Source library / slug (classic/base slug only; never `-clean` variants):
+- Source library / slug / edition-variant (adapter-specific restrictions from the selected adapter only):
 - Tier verified: free/open-source (evidence + date):
-- Licence at pinned revision: (affectUI free MIT / HeroUI Apache-2.0 / Arc per-item — quote evidence):
+- Licence at pinned revision: <verified licence + evidence location>:
 - Version pin: package version · commit SHA/tag · docs version:
 - Source files read (component + CSS/theme/utils):
 
@@ -26,7 +26,7 @@ Copy per component. Mark unavailable evidence `not available` — never guess.
 
 ## Tokens and contrast
 - Token delta (one batch paste): · Reused: · Fill/foreground pairs: · Border/page + thumb/track pairs:
-- Light/Dark ratios (measured vs estimated labelled): · Deliberate deviations + why:
+- Contrast ratios per profile theme (measured vs estimated labelled): · Deliberate deviations + why:
 
 ## Motion and states
 | State/trigger | Change | Duration/easing | Reduced-motion | Approximation |

@@ -1,0 +1,26 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Path integrity (router-facing files)
+        run: python3 scripts/check_paths.py
+      - name: Skill frontmatter + sizes
+        run: python3 scripts/check_skills.py
+      - name: Routing metadata (workflows, refs, cycles)
+        run: python3 scripts/check_routing.py
+      - name: Provenance hashes
+        run: python3 scripts/check_provenance.py
+      - name: Neutrality warnings (non-blocking)
+        run: python3 scripts/check_neutrality.py
+      - name: Fixture validity
+        run: python3 scripts/check_fixtures.py

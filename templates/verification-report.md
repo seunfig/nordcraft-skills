@@ -6,8 +6,8 @@
 - Date / verifier:
 
 ## Structural (L1)
-- [ ] Valid JSON, correct paste mode/envelope for the target panel
-- [ ] Parse check + static validator run (command + result):
+- [ ] Workflow A: valid JSON, correct paste mode/envelope · Workflow B: accepted native file structure, `files_validate` clean (delete inapplicable)
+- [ ] Parse/validation check run (command + result):
 
 ## Semantic (L2)
 - [ ] All formula references resolve (`apply` keys exist)
@@ -16,14 +16,14 @@
 - [ ] Dependencies in manifest all present in target project
 
 ## Editor (L3)
-- [ ] Paste accepted without repair; component saves; golden copy-back diffed (attach diff summary):
+- [ ] Workflow A: paste accepted without repair; component saves; golden copy-back diffed · Workflow B: edits saved, files reread and validated (attach diff summary):
 
 ## Runtime (L4)
 - [ ] Live checks: keyboard / focus / Esc / Tab-trap / controlled state / event payloads (list each with result):
 - [ ] Issues panel clear for this asset:
 
 ## Design (L5)
-- [ ] Visual fidelity vs source (screenshots light/dark/narrow attached):
+- [ ] Visual fidelity vs source (screenshots per profile theme + narrow/wide attached):
 - [ ] Contrast pairs measured (list pairs + ratios):
 - [ ] Reduced motion verified:
 - [ ] Responsive breakpoints verified:

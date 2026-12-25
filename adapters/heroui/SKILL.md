@@ -1,5 +1,5 @@
 ---
-name: heroui-to-nordcraft
+name: heroui
 description: >-
   Port FREE, open-source HeroUI v3 (web) components into Nordcraft from official version-pinned
   sources: HeroUI docs/MDX, the heroui-inc/heroui GitHub repo (React implementation +
@@ -11,6 +11,9 @@ description: >-
   React component alone — the CSS/styling package is half the recipe.
 status: candidate
 workflows: [A, B]
+kind: adapter
+authority: design-source-adapter
+compatibility: {heroui: "v3 web; pin release per extraction (v3.2.9 studied)"}
 ---
 
 # HeroUI to Nordcraft (v3 web, open-source core)

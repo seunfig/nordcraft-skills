@@ -54,7 +54,7 @@ Speed rule: **never design a component's anatomy from memory when a proven recip
 4. **Style at the recipe's surface** — layout/sizing styles on instance roots; transition/state styles as `variants` on the exact node the primitive emits classes on (backdrop variants ≠ content variants; content wrappers in the demo carry the open/close-transition variant sets). Tokenize values (`var(--token, fallback)`), dynamic values via `customProperties`.
 5. **Verify with the recipe checklist** (§Verification) — then paste/build, run the golden loop (copy saved version back, diff).
 
-## Core patterns (the reusable shapes)
+## Core patterns (example wrapper shapes — apply only when the profile selects a wrapper convention; otherwise translate the intent to the approved native/spark classification)
 
 ### Thin pass-through wrapper (most `so-*` roots)
 Root = single `sc-*` component instance; wrapper attrs/events are the primitive's, forwarded bare. Slots: named (`trigger`, `content`) exactly as in the recipe; consumer children target them via their own `slot` property. No wrapper state when the primitive owns it (`so-dialog`, `so-select`, `so-separator` have zero variables). Add wrapper state only for wrapper-owned concerns (see Field).

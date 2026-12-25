@@ -1,5 +1,5 @@
 ---
-name: affectui-to-nordcraft
+name: affectui
 description: >-
   Port FREE, CLASSIC-style affectUI (affectui.com) components into Nordcraft using Arc-style
   source extraction: affectUI MCP (search/list/get_component/get_source), the shadcn registry
@@ -12,6 +12,9 @@ description: >-
   Serialization grammar lives in the `nordcraft` skill; primitive behaviour in `spark-core-nordcraft`.
 status: candidate
 workflows: [A, B]
+kind: adapter
+authority: design-source-adapter
+compatibility: {affectui: "classic free tier; pin registry snapshot per extraction"}
 ---
 
 # affectUI to Nordcraft (classic, free tier)

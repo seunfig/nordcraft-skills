@@ -6,7 +6,7 @@
 - [ ] Verification report at claimed level (L5 for production-verified label)
 - [ ] CHANGELOG entry (BREAKING: prefix + migration notes if major)
 - [ ] Token changes listed (added/renamed/removed; theme-name assumptions stated)
-- [ ] Licence/source notices preserved (upstream MIT attribution where applicable)
+- [ ] Licence/source notices preserved per the profile's verified licence evidence
 - [ ] Compatibility noted: editor build(s) tested, Spark package version tested
 - [ ] Upgrade behaviour tested (re-paste over customised install) or explicitly marked untested
 

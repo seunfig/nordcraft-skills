@@ -1,29 +1,43 @@
 {
-  "name": "affect-button",
+  "name": "<prefix>-<slug>",
   "version": "0.1.0",
   "category": "action",
   "source": {
-    "library": "affectUI",
-    "style": "classic",
-    "slug": "button",
-    "licence": "MIT — verify per item and preserve upstream notice",
-    "referenceUrl": "https://www.affectui.com/components/button"
+    "library": "<library>",
+    "style": "<variant/edition per profile>",
+    "slug": "<slug>",
+    "licence": "<verified licence + evidence location>",
+    "referenceUrl": "<pinned source URL>"
   },
   "behaviour": "spark-core",
   "requires": {
-    "packages": [{"name": "sparkcore", "testedVersion": "1.5.0"}],
+    "packages": [
+      {
+        "name": "sparkcore",
+        "testedVersion": "1.5.0"
+      }
+    ],
     "provider": "sc-provider (via app-provider)",
     "components": [],
-    "tokens": ["--aui-surface", "--aui-ink", "--aui-border", "--aui-danger"],
+    "tokens": [
+      "<namespace>-surface",
+      "<namespace>-ink / text",
+      "<namespace>-border",
+      "<namespace>-danger"
+    ],
     "formulas": [],
     "actions": []
   },
   "install": {
     "order": "after foundations/tokens and required components",
     "mode": "files",
-    "destination": "components/affect-button"
+    "destination": "components/<prefix>-<slug>"
   },
-  "verification": {"level": "L1", "editorBuild": "not yet verified", "date": "2026-12-23"},
+  "verification": {
+    "level": "L1",
+    "editorBuild": "not yet verified",
+    "date": "2026-12-23"
+  },
   "deviations": [],
   "supersedes": null
 }

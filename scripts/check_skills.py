@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Check core skill files for frontmatter presence and size ceilings.
 
-Scope: skills/*/SKILL.md (max 2200 words incl. frontmatter allowance) and
-skills/*/references/**/*.md (max 1500 words). Examples under examples/ are
+Scope: skills/*/SKILL.md + adapters/*/SKILL.md (max 2200 words) and
+skills/*/references/**/*.md + adapters/*/references/**/*.md (max 1500 words). Examples under examples/ are
 archives and exempt. Word counts are a proxy — the binding constraint is
 the observed ~10k-token first-read truncation, which these ceilings stay
 well under.
@@ -22,7 +22,7 @@ def words(p: Path) -> int:
 
 def main() -> int:
     failures = []
-    skills = sorted((ROOT / "skills").glob("*/SKILL.md"))
+    skills = sorted((ROOT / "skills").glob("*/SKILL.md")) + sorted((ROOT / "adapters").glob("*/SKILL.md"))
     for skill in skills:
         text = skill.read_text(encoding="utf-8")
         rel = skill.relative_to(ROOT)
@@ -36,7 +36,7 @@ def main() -> int:
         n = words(skill)
         if n > SKILL_MAX:
             failures.append(f"OVERSIZE SKILL ({n} > {SKILL_MAX} words)  {rel}")
-    refs = sorted((ROOT / "skills").glob("*/references/**/*.md"))
+    refs = sorted((ROOT / "skills").glob("*/references/**/*.md")) + sorted((ROOT / "adapters").glob("*/references/**/*.md"))
     for ref in refs:
         n = words(ref)
         if n > REF_MAX:

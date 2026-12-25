@@ -59,7 +59,7 @@ Intended behaviour (Spark reference) ≠ installed capability. A mismatch is inv
 
 `WORKFLOW.md` → resolve SHA → capability preflight → profile → `skills/nordcraft-governance/SKILL.md` + `skills/design-source-to-nordcraft/SKILL.md` (+ its `references/source-profile.md`) → the one primary adapter skill → inspect target project and pinned source → **classify behaviour** (`native` / `spark` / `spark-composite` / `custom` / `deferred` — descriptive names, never letters, to avoid colliding with workflow A/B) → `skills/spark-core-nordcraft/SKILL.md` + only the needed `skills/nordcraft-component-composition/` references → **confirmation gate** → wait → implementation branch → `skills/nordcraft-verification/SKILL.md` → registry/distribution only if approved.
 
-Current adapter paths: `skills/affectui-to-nordcraft/SKILL.md`, `skills/heroui-to-nordcraft/SKILL.md`. Nothing else is an adapter until its phase lands.
+Adapter paths: `adapters/affectui/SKILL.md`, `adapters/heroui/SKILL.md`, `adapters/arc/SKILL.md`, `adapters/custom-css/SKILL.md`, `adapters/figma/SKILL.md` (maturity per each skill's frontmatter `status`).
 
 ## 5. Routing table
 

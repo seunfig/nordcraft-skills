@@ -5,7 +5,7 @@
 |---|---|---|
 | Attribute renamed | `isDisabled` | `disabled` |
 | Event payload | Spark object | bare boolean |
-| Token renamed/removed | `--aui-border` | `--aui-border-strong` |
+| Token renamed/removed | `<namespace>-border` | `<namespace>-border-strong` |
 | Slot removed/renamed | … | … |
 
 ## Steps
