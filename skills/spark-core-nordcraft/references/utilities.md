@@ -49,15 +49,18 @@
   **Workflow A caution:** a branch *export* is not a clipboard *paste* payload —
   paste-form still needs a golden diff (Benchmark 02 path) before generalising.
 
-### Mounting-context caveat found in 01C-FULL (2026-12-25)
+### Mounting-context rule (confirmed in 01C-DIAGNOSTIC, 2026-12-25)
 
 Applying the identical proven `Id` initializer to `so-dialog-content`
-(`titleId`/`descriptionId`) removed both validation warnings but the live
-values still read `null` in the editor snapshot — the batch stopped as
-designed. Leading hypothesis (unverified): portal-mounted dialog content is
-only evaluated when mounted/open, unlike an always-mounted field provider, so
-an unmounted snapshot cannot prove or disprove runtime generation. Rule:
-**verify ID variables in a mounted instance of the actual composition**
-(open dialog, mounted field) before claiming success or failure of a form.
-Full record: `benchmarks/results/01c-full-blocked-dialog-2026-12-25.md`.
+(`titleId`/`descriptionId`) removed both validation warnings, but editor
+snapshots showed `null` — until a mounted-open browser inspection showed
+distinct generated IDs (`_id_231_`/`_id_232_`) exactly matching the panel's
+`aria-labelledby`/`aria-describedby` and the title/description elements' IDs.
+**Confirmed:** portal-mounted content evaluates only when mounted/open,
+unlike an always-mounted field provider, so an unmounted snapshot proves
+nothing about generation. Rule: **verify ID variables in a mounted instance
+of the actual composition** (open dialog, mounted field) before claiming
+success or failure of a form. Records:
+`benchmarks/results/01c-full-blocked-dialog-2026-12-25.md`,
+`benchmarks/results/01c-diagnostic-passed-2026-12-25.md`.
 

@@ -115,6 +115,11 @@
       "bytes": 1977
     },
     {
+      "path": "benchmarks/results/01c-diagnostic-passed-2026-12-25.md",
+      "sha256": "1e36735bc55b3091c3b8f27802f2b10adc01825e7b9b1b6163d8952d3fc2fda8",
+      "bytes": 2041
+    },
+    {
       "path": "benchmarks/results/01c-full-blocked-dialog-2026-12-25.md",
       "sha256": "1ec08e1e8931dcebf0aa4ac3283d486a068894f0dcbe59344db99598c0abb2fb",
       "bytes": 2840
@@ -821,8 +826,8 @@
     },
     {
       "path": "skills/spark-core-nordcraft/references/utilities.md",
-      "sha256": "1c617ae1d5c54e98b53b85724a4517a3525cd29edd40b4cb3431c9f94eac2db8",
-      "bytes": 4519
+      "sha256": "152555a583a254880dcf8cde6aee520da6ff5e1977c18d040e34053f377d485a",
+      "bytes": 4687
     },
     {
       "path": "skills/spark-core-nordcraft/references/version-traps.md",
