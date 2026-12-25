@@ -42,7 +42,22 @@
   Stability across same-instance re-renders is documented intent ("consistent
   identifier") but was **not** empirically demonstrated in the spike — include a
   same-instance stability check in verification.
-- **Workflow A caution:** the clipboard/export serialization of this reference is
-  **unverified** — do not generalise the JSON shape from the editor label without a
-  golden export diff (Benchmark 02 path).
+- **Serialization (observed in editor-saved branch export, 2026-12-25):**
+  `{"type": "function", "name": "@toddle/Id", "arguments": [], "display_name": "Id"}`
+  — the editor label `Id` serializes as `@toddle/Id` (observed identically in
+  `so-field.inputId` and `so-dialog-content.titleId`/`descriptionId`).
+  **Workflow A caution:** a branch *export* is not a clipboard *paste* payload —
+  paste-form still needs a golden diff (Benchmark 02 path) before generalising.
+
+### Mounting-context caveat found in 01C-FULL (2026-12-25)
+
+Applying the identical proven `Id` initializer to `so-dialog-content`
+(`titleId`/`descriptionId`) removed both validation warnings but the live
+values still read `null` in the editor snapshot — the batch stopped as
+designed. Leading hypothesis (unverified): portal-mounted dialog content is
+only evaluated when mounted/open, unlike an always-mounted field provider, so
+an unmounted snapshot cannot prove or disprove runtime generation. Rule:
+**verify ID variables in a mounted instance of the actual composition**
+(open dialog, mounted field) before claiming success or failure of a form.
+Full record: `benchmarks/results/01c-full-blocked-dialog-2026-12-25.md`.
 
