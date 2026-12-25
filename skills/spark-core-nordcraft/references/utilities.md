@@ -19,4 +19,30 @@
   event `onTrigger`. This is the *documented* escape hatch for events Spark Core doesn't expose.
 - **Formula `uuid`**: nanoid-style **20-digit** unique ID. Canonical use: generate ids for
   `aria-labelled-by`/`aria-described-by` targets (§8). For more control the docs point to the nanoid package.
+  **See the verified-pattern caution below before referencing it from project code.**
+
+## Verified pattern — generating an ID in a variable initializer (2026-12-25)
+
+> Evidence: Benchmark spike 01C-SPIKE, SHIFT DESIGN SYSTEM, Workflow B (native editor).
+> Record: `benchmarks/results/01c-spike-field-id-2026-12-25.md`, skills SHA
+> `5e18e213d4e5e30181c60dbbc635a9a6a97e6393`. Editor build not recorded — re-verify
+> when the editor changes.
+
+- **Do not** initialise an ID variable with a bare unqualified `uuid` function call
+  (`{"name": "uuid", "type": "function", "arguments": []}`). Verified failure: the
+  `sparkcore` package exports a `uuid` formula (wrapping built-in `@toddle/Id`), but
+  that name does **not** resolve as an unqualified project-level reference — live
+  value was `null` and validation reported an unknown global UUID formula.
+- **Proven form (native editor):** set the variable's initial value *directly* to the
+  built-in standard-library formula **`Id`** (capital I, lowercase d), zero arguments,
+  Formula type/source = built-in standard library. No project wrapper formula and no
+  package qualification. Result in the spike: warning removed, live variable and both
+  exposed ID formulas resolved to the same generated string (`_id_<digits>_` pattern).
+- **Store it once** in the variable initializer; do not call the ID formula per-render.
+  Stability across same-instance re-renders is documented intent ("consistent
+  identifier") but was **not** empirically demonstrated in the spike — include a
+  same-instance stability check in verification.
+- **Workflow A caution:** the clipboard/export serialization of this reference is
+  **unverified** — do not generalise the JSON shape from the editor label without a
+  golden export diff (Benchmark 02 path).
 

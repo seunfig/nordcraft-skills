@@ -110,6 +110,11 @@
       "bytes": 2703
     },
     {
+      "path": "benchmarks/results/01c-spike-field-id-2026-12-25.md",
+      "sha256": "9f6417d2aa4ea47999ca96dd5d8ce6d0ffeccfb172d5a336dbcd01a11600dfb7",
+      "bytes": 3013
+    },
+    {
       "path": "benchmarks/results/audit-shift-design-system-2026-12-25.md",
       "sha256": "4bb9a1f2bf13045a757812a0e6e1b32094e423f497dd5a90f3e75f164a70cfe6",
       "bytes": 3289
@@ -796,8 +801,8 @@
     },
     {
       "path": "skills/spark-core-nordcraft/references/utilities.md",
-      "sha256": "07e93aaf2294ea58125ca6b3fc61640df7aa05dea7b0f08c7da172f7428600e3",
-      "bytes": 1734
+      "sha256": "19cb7fc9e8c4237701c23693be9e6ac8246becf5ae78a19a7b4949117fcd6f5f",
+      "bytes": 3530
     },
     {
       "path": "skills/spark-core-nordcraft/references/version-traps.md",
