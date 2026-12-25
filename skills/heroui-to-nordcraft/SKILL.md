@@ -9,13 +9,15 @@ description: >-
   never NextUI-era, v2, Native, or Pro resources. Licence is Apache-2.0 for the core repo
   (verify per pinned revision); preserve notices and mark modifications. Never port from the
   React component alone — the CSS/styling package is half the recipe.
+status: candidate
+workflows: [A, B]
 ---
 
 # HeroUI to Nordcraft (v3 web, open-source core)
 
 Rebuild HeroUI's layers natively in Nordcraft: `--hui-*` theme tokens (from HeroUI theme definitions), behaviour via Spark Core or native HTML (React Aria contracts observed, not assumed), and components styled from HeroUI's CSS recipes. **Independent design language**: HeroUI assets (`hero-*`, `--hui-*`) never merge visually or API-wise with affectUI (`affect-*`, `--aui-*`) assets — shared infrastructure (governance, registry, QA), separate design decisions.
 
-Companions in this environment: `nordcraft` (paste grammar), `spark-core-nordcraft` (primitive behaviour), `nordcraft-design-system-governance` (layers/tokens/versioning), `nordcraft-registry` (manifests/L1–L5). This skill owns HeroUI-specific extraction and mapping only.
+Companions in this environment: `nordcraft` (paste grammar), `spark-core-nordcraft` (primitive behaviour), `nordcraft-governance` (layers/tokens/versioning), `nordcraft-registry` (manifests/L1–L5). This skill owns HeroUI-specific extraction and mapping only.
 
 ## Identity, version pinning, licensing (before anything else)
 

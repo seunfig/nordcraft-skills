@@ -57,7 +57,7 @@ Intended behaviour (Spark reference) ≠ installed capability. A mismatch is inv
 
 ## 4. Load order
 
-`WORKFLOW.md` → resolve SHA → capability preflight → profile → `skills/nordcraft-design-system-governance/SKILL.md` + `skills/design-source-to-nordcraft/SKILL.md` (+ its `references/source-profile.md`) → the one primary adapter skill → inspect target project and pinned source → **classify behaviour** (`native` / `spark` / `spark-composite` / `custom` / `deferred` — descriptive names, never letters, to avoid colliding with workflow A/B) → `skills/spark-core-nordcraft/SKILL.md` + only the needed `skills/nordcraft-component-composition/` references → **confirmation gate** → wait → implementation branch → `skills/nordcraft-registry/SKILL.md` verification guidance → registry/distribution only if approved.
+`WORKFLOW.md` → resolve SHA → capability preflight → profile → `skills/nordcraft-governance/SKILL.md` + `skills/design-source-to-nordcraft/SKILL.md` (+ its `references/source-profile.md`) → the one primary adapter skill → inspect target project and pinned source → **classify behaviour** (`native` / `spark` / `spark-composite` / `custom` / `deferred` — descriptive names, never letters, to avoid colliding with workflow A/B) → `skills/spark-core-nordcraft/SKILL.md` + only the needed `skills/nordcraft-component-composition/` references → **confirmation gate** → wait → implementation branch → `skills/nordcraft-verification/SKILL.md` → registry/distribution only if approved.
 
 Current adapter paths: `skills/affectui-to-nordcraft/SKILL.md`, `skills/heroui-to-nordcraft/SKILL.md`. Nothing else is an adapter until its phase lands.
 
@@ -69,9 +69,9 @@ Current adapter paths: `skills/affectui-to-nordcraft/SKILL.md`, `skills/heroui-t
 | Foundations/tokens | Governance + source intake + adapter |
 | Native component | Governance + composition + adapter; branch skill per workflow |
 | Interactive primitive | + Spark contracts for the specific primitive |
-| Workflow A generation | `skills/nordcraft/SKILL.md` (clipboard grammar) |
-| Workflow B authoring | `skills/nordcraft-design-system/SKILL.md`, subordinate to built-in file-type skills |
-| Audit | Verification guidance + adapter/Spark as relevant; **report only — fixes need a separate gate** |
+| Workflow A generation | `skills/nordcraft-clipboard/SKILL.md` (clipboard grammar) |
+| Workflow B authoring | `skills/nordcraft-native/SKILL.md`, subordinate to built-in file-type skills |
+| Audit | `skills/nordcraft-verification/SKILL.md` + adapter/Spark as relevant; **report only — fixes need a separate gate** |
 | Release/distribution | Registry skill + templates; clipboard export path |
 
 ## 6. The two workflows
@@ -89,7 +89,7 @@ Re-approval is required for: profile/source change, workflow switch, added compo
 
 ## 8. Evidence discipline
 
-Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**. Claim L1–L5 levels only with their evidence path (`skills/nordcraft-registry/SKILL.md`, `templates/verification-report.md`). Screenshots are visual evidence, not interaction proof. Never state a payload key or part you have not observed.
+Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**. Claim L1–L5 levels only with their evidence path (`skills/nordcraft-verification/SKILL.md`, `templates/verification-report.md`). Screenshots are visual evidence, not interaction proof. Never state a payload key or part you have not observed.
 
 ## 9. Stop conditions
 

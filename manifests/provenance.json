@@ -6,18 +6,18 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "e60f243529e266a4b6514545e3d07a24e079bb0449016801f3a27c84501f4f7e",
-      "bytes": 830
+      "sha256": "39bb245150c7c6404ec9a15b92300b0ab8b6fcfae3271872713971e623611ddd",
+      "bytes": 1641
     },
     {
       "path": "MIGRATION.md",
-      "sha256": "2570e964304aa54b049e23d8a5ec4aaeccf36daeb363dbbc7ca835c5c14e3d56",
-      "bytes": 1731
+      "sha256": "c80cbc1c6718554477e21672ba54cf8fa923c785090739f661c04b84e25bd62d",
+      "bytes": 1718
     },
     {
       "path": "README.md",
-      "sha256": "a829fe3bd034e457153fd7b3c87d5647911a9733b54390aa8a9e645e336b33b9",
-      "bytes": 5630
+      "sha256": "cbe8e0aaec47ef4c838f644197cdaff67fe8d6ed5d4b1180e522480924fb89a0",
+      "bytes": 5827
     },
     {
       "path": "VERSION",
@@ -26,13 +26,53 @@
     },
     {
       "path": "WORKFLOW.md",
-      "sha256": "5437414bfa2191a3c276d729d09a8d1e20cf13547cced1d24252855729cc1452",
-      "bytes": 8587
+      "sha256": "3f7c21a0df16d368c8e2e7cfa801bbe07e550b47b67710a3f593136e53a0b798",
+      "bytes": 8581
+    },
+    {
+      "path": "examples/spark-one/recipes/recipes.md",
+      "sha256": "838fdad0fa19d47158dc0bc3c2a27ce99a569a6aacd39c04011ff72d4d0c5c60",
+      "bytes": 44556
     },
     {
       "path": "examples/rubies/rubies-heroui-architecture.md",
       "sha256": "14095143f9c8d8af846a48c7f163a9e058b260be26009d1c063ad26da014de7a",
       "bytes": 6459
+    },
+    {
+      "path": "examples/rubies/spark-wrapper-conventions.md",
+      "sha256": "7f118bef7bc00c2791457c9b7123800f8546af25fd01e37478b51bf3d821f756",
+      "bytes": 2254
+    },
+    {
+      "path": "examples/rubies/two-chamber-fintech.md",
+      "sha256": "330bd803cebad7df00d29b3f9d9bfba1454185259d4e316ca4031b358f6caa36",
+      "bytes": 1431
+    },
+    {
+      "path": "examples/rubies/recipes/rubies-recipes.md",
+      "sha256": "323c835e25ae8c491ca0dba7838f2d6652b2011f18c343cfa562d0451ce1cbfc",
+      "bytes": 62189
+    },
+    {
+      "path": "examples/line/blueprints.md",
+      "sha256": "ea43c2a30e77ef63048ac6761fc70f2aa476ee92cdaf1cc46457e0667b3852fa",
+      "bytes": 4801
+    },
+    {
+      "path": "examples/line/ldsm-inventory-steps.md",
+      "sha256": "376224e3cf40d36b05ef1eaa3c9a2c0ee9f4325c29207c3dd06ec110954ff423",
+      "bytes": 843
+    },
+    {
+      "path": "examples/line/liff-views.md",
+      "sha256": "9adc17749d74863b31a032268c298cdacb51ce06891829250efe0051fa589be7",
+      "bytes": 1990
+    },
+    {
+      "path": "examples/line/telegram-geometry.md",
+      "sha256": "4a22dd7c24adb9560455ee859de47b6757462ebf7c1aef361793df02ca373090",
+      "bytes": 1462
     },
     {
       "path": "examples/build-plans/affectui-heroui-v1.md",
@@ -50,9 +90,29 @@
       "bytes": 2109
     },
     {
+      "path": "benchmarks/02-clipboard.md",
+      "sha256": "f5957dff34a35a66baeeaf790963230416909d84dcb3ebca812cc7ffccdf485d",
+      "bytes": 1414
+    },
+    {
+      "path": "benchmarks/03-native-spark.md",
+      "sha256": "6c74544708507d8f88b83ce87a3c9156e19e5dd84719a084987f3d62bcbb3b8c",
+      "bytes": 1720
+    },
+    {
+      "path": "benchmarks/results/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
       "path": "scripts/check_paths.py",
-      "sha256": "20ce51fb14e491ae9d80a8f981bae5f0d911a04464486ddfe83bda525aa1643e",
-      "bytes": 1653
+      "sha256": "a176c439486c43aa470bfb37508059fdaeb955b4bb7967f384164705eead5f21",
+      "bytes": 1714
+    },
+    {
+      "path": "scripts/check_skills.py",
+      "sha256": "785ad5fd91775d3dd8d6c9f6cfbbe2641473562848bc2f0218dcd5f578e78ee4",
+      "bytes": 1800
     },
     {
       "path": "templates/architecture-decision.md",
@@ -101,8 +161,8 @@
     },
     {
       "path": "skills/heroui-to-nordcraft/SKILL.md",
-      "sha256": "971fe2df14af3abca0784603560ba47f6b503c7a2c7c7e7ab90b91ce0eef103d",
-      "bytes": 10754
+      "sha256": "fc94f744ab91c55ab1f684a4972dda77d2854da0e751e9fb4ce43e865a5ce714",
+      "bytes": 10776
     },
     {
       "path": "skills/heroui-to-nordcraft/references/extraction-sheet.md",
@@ -120,14 +180,9 @@
       "bytes": 4238
     },
     {
-      "path": "skills/nordcraft-design-system-governance/SKILL.md",
-      "sha256": "7be4b0c099bc1e2fc30b372cc9473d786e4dbc712a4d4851884bc7fed8fa6977",
-      "bytes": 11087
-    },
-    {
       "path": "skills/design-source-to-nordcraft/SKILL.md",
-      "sha256": "8ecb0c49c84b69ad3fa93e2f7a7b40a9228db73267f78f453159ded0366e2295",
-      "bytes": 6966
+      "sha256": "c9b90c0a38809c162fcc6c1075aa5e59bcf5e4ef7dff3175019ea9ba2f879271",
+      "bytes": 6997
     },
     {
       "path": "skills/design-source-to-nordcraft/references/source-profile.md",
@@ -135,39 +190,394 @@
       "bytes": 5116
     },
     {
-      "path": "skills/nordcraft-registry/SKILL.md",
-      "sha256": "546b43834a06df47fc9f7c66a562ffdc7000b6564c75b4718ff0b7753209fed4",
-      "bytes": 8456
+      "path": "skills/nordcraft-verification/SKILL.md",
+      "sha256": "340bbfae78bb30a3b42803008b5cd68554032fa878c0b7efc69bcf87cf13c327",
+      "bytes": 2888
     },
     {
-      "path": "skills/nordcraft/SKILL.md",
-      "sha256": "0598e1ed0157756f6bc563e36cdafc28adab60d439f4547321b47f20460e392e",
-      "bytes": 66577
+      "path": "skills/nordcraft-verification/references/accessibility.md",
+      "sha256": "684646ef8dcc6577c61b6b71e7ef7dee3aeae293936771c521a6fc54df615ed1",
+      "bytes": 1272
+    },
+    {
+      "path": "skills/nordcraft-verification/references/audit-severity.md",
+      "sha256": "c257d19989d16cc8a6692bb27d133f3af5ae76845e3848446e8abe6dfc52360d",
+      "bytes": 807
+    },
+    {
+      "path": "skills/nordcraft-verification/references/clipboard-checks.md",
+      "sha256": "42db8d7e439cd6e301dc02dacf9238c896f8ff37b51050d203e9cf97d96e4af1",
+      "bytes": 1194
+    },
+    {
+      "path": "skills/nordcraft-verification/references/levels.md",
+      "sha256": "7b5c7f2e83321553bef26839bd39ffd1ad00a2f3df4d2a7c648a4011c3a13886",
+      "bytes": 926
+    },
+    {
+      "path": "skills/nordcraft-verification/references/native-checks.md",
+      "sha256": "12b41cbe4ec4f727efe8088d413c575f1dcd0848e7855aa3e8be1338d5f7dbd8",
+      "bytes": 917
+    },
+    {
+      "path": "skills/nordcraft-verification/references/runtime-checks.md",
+      "sha256": "441743bff836d046d4c1bf5de32363a5ebb7bb38f945af6c2207df8fba151a61",
+      "bytes": 1303
+    },
+    {
+      "path": "skills/nordcraft-verification/references/visual-fidelity.md",
+      "sha256": "825d659bc062008bc057d6607571217c3a7c1b579b17e82a3798545feeaec3af",
+      "bytes": 961
+    },
+    {
+      "path": "skills/nordcraft-verification/references/worst-case-data.md",
+      "sha256": "101f348ae407754000c56b80dc0b7dea5bac94e7fdb18259b35445312ca06082",
+      "bytes": 2615
+    },
+    {
+      "path": "skills/nordcraft-clipboard/SKILL.md",
+      "sha256": "fc03768f940c335daac2c8c6cfa1718adca3507a8c7797d5cebee6cc0e9f49e7",
+      "bytes": 4522
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/animations-pages.md",
+      "sha256": "f76e92c9e2b64f9fa1e2a16292d8c8a07aa6ffb518a3455628d5a8a836b7f9b3",
+      "bytes": 4537
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/apis-lifecycle.md",
+      "sha256": "fe69bf35866e47ee3027fcacf5632e4e3d7cbeb1af0a9038ff0a39b68017e873",
+      "bytes": 5206
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/component-meta-themes.md",
+      "sha256": "88b614555498ed752300d45a52927eb837aa85bdf2f91d587983a7f882955744",
+      "bytes": 4125
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/contexts.md",
+      "sha256": "012efd03a46671a3a40240a79b80b53f0a13e4b5d5f5dd309755e2fc95383f1c",
+      "bytes": 2354
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/formula-catalogue-list-a.md",
+      "sha256": "1aa88159c5a57c832fed31ea45730654a34ed99cb098ac85a667f4b931841c80",
+      "bytes": 5700
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/formula-catalogue-list-b.md",
+      "sha256": "3101dc296a392c86c5937dea608aa706dc92f55e558bc38b816623399456b26c",
+      "bytes": 4738
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/formula-catalogue-notes.md",
+      "sha256": "b944451917cb8bf8899a1f66befe6f79d75187d38c4dbef2e0e1d0ec604777b1",
+      "bytes": 2708
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/formula-expressions.md",
+      "sha256": "babbb17b67f416c4e189cbf63f42c51102bff28a96aa2a4aea1a81cd4a41d34f",
+      "bytes": 8654
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/formulas.md",
+      "sha256": "57613de8c04d5df6bf28b4e455b2c31edfdc994629587f83f3c0d0af72772026",
+      "bytes": 1350
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/golden-examples.md",
+      "sha256": "645d76e182d34c0e48c9867152b02910478ba41b895ded22c0e89d76f9c58369",
+      "bytes": 5121
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/gotchas-generation.md",
+      "sha256": "7cd4005235e4711001c025191555b75cd8131555ed5b5d45544cad97fac52b07",
+      "bytes": 3825
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/node-reference.md",
+      "sha256": "b1fbffb00111e97bae5f4a46a0088808950f458fd505d7d7f179edd0225f105b",
+      "bytes": 5369
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/paste-modes.md",
+      "sha256": "6172174265eeb7d646a49a9c35f101466fe26ca0ce4120d712774c4299f026ec",
+      "bytes": 2706
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/resources.md",
+      "sha256": "dc5d41ca756fee1d831504a75749f291fd0d16527e05d82ded0bf9f3a7331b3f",
+      "bytes": 730
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/shape-table.md",
+      "sha256": "0a9aef2adec234481ba7fa43b25a41cdc721837b121f9c62d33d64dab8a50623",
+      "bytes": 1384
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/variables-attributes.md",
+      "sha256": "b8ee25530b57f83de04e1d50b25f81c61fe6a7a6ac8c22716084142af6b32535",
+      "bytes": 1534
+    },
+    {
+      "path": "skills/nordcraft-clipboard/references/workflows-actions.md",
+      "sha256": "454349c74a91800a2e51b44243e32751822618c346330cb1a174dbff0d20555e",
+      "bytes": 7986
+    },
+    {
+      "path": "skills/nordcraft-registry/SKILL.md",
+      "sha256": "3d977ada60a95cb5f99d2bf23d64f78a89220f301a3c86ad7e3a79461405f534",
+      "bytes": 7656
+    },
+    {
+      "path": "skills/nordcraft-native/SKILL.md",
+      "sha256": "ab0128d7890ac0fe97caab33b51097ee4c6dae5142a05568a58987149f62b25a",
+      "bytes": 3391
+    },
+    {
+      "path": "skills/nordcraft-native/references/guardrails.md",
+      "sha256": "5aa8774480fb85dbed57a62f1bb302f30f9d3dcda4bad87aabd56645e62002d1",
+      "bytes": 9339
+    },
+    {
+      "path": "skills/nordcraft-native/references/pipeline.md",
+      "sha256": "43045ef02aff6d119dcbeeea792d4fb68d4c8c2168d14115f1d1d97ba4739941",
+      "bytes": 1977
+    },
+    {
+      "path": "skills/nordcraft-native/references/workflow.md",
+      "sha256": "5eab8a716d0c06170ca977758dcc5cbb7b38d8484bb3be72223966bd8883fc05",
+      "bytes": 5793
+    },
+    {
+      "path": "skills/nordcraft-governance/SKILL.md",
+      "sha256": "a85474f86ffba3ddf6eadefc66d35e30895bda39fba8b800f6a26020ca1e3864",
+      "bytes": 3228
+    },
+    {
+      "path": "skills/nordcraft-governance/references/architecture.md",
+      "sha256": "8fa811cb5f7210cff948b05c49ab63a214051d8992a35e17c901ebcdcfd29298",
+      "bytes": 2017
+    },
+    {
+      "path": "skills/nordcraft-governance/references/boundaries-lifecycle.md",
+      "sha256": "0ccb75ea0625fbb6c013b4ac5e58c1a7c6665a72d3f57b26b9614190336cf6a2",
+      "bytes": 1955
+    },
+    {
+      "path": "skills/nordcraft-governance/references/multi-source-gates.md",
+      "sha256": "3ee453cf08df425c74d72d9ae3438469a3180a0b4d451e94ef483fde345837d7",
+      "bytes": 1923
+    },
+    {
+      "path": "skills/nordcraft-governance/references/naming.md",
+      "sha256": "352a4debeed9eae0bbac3f868c3d0a5984512b76351d5142a1121bbfcac1005b",
+      "bytes": 1316
+    },
+    {
+      "path": "skills/nordcraft-governance/references/token-architecture.md",
+      "sha256": "49109f9a7db9e2554195c41f69bf78a81f18848a48f4a14896f9ab9ad6c6690f",
+      "bytes": 2022
+    },
+    {
+      "path": "skills/nordcraft-governance/references/versioning-decisions.md",
+      "sha256": "5019480dfd7ae39869dc36d1ace181534b0464d1a6b70d49908a8f1a465662b6",
+      "bytes": 1476
     },
     {
       "path": "skills/nordcraft-component-composition/SKILL.md",
-      "sha256": "f4d418de5e1dbde8426ec37acb9a73246bc8f62f51d0c3850049cbf9e952cbdb",
-      "bytes": 10958
-    },
-    {
-      "path": "skills/nordcraft-component-composition/references/recipes.md",
-      "sha256": "838fdad0fa19d47158dc0bc3c2a27ce99a569a6aacd39c04011ff72d4d0c5c60",
-      "bytes": 44556
-    },
-    {
-      "path": "skills/nordcraft-component-composition/references/rubies-recipes.md",
-      "sha256": "323c835e25ae8c491ca0dba7838f2d6652b2011f18c343cfa562d0451ce1cbfc",
-      "bytes": 62189
+      "sha256": "7b9b35488de8046295f67148b87484408aec3d87f76bd0049d396791abf4a803",
+      "bytes": 11375
     },
     {
       "path": "skills/spark-core-nordcraft/SKILL.md",
-      "sha256": "b4e4c06f3abf309c727b5e3e91f407ab0ba2cf20bec75514dd5632f2ba371800",
-      "bytes": 30104
+      "sha256": "ead036485062f17aecd1501b8c32eef0e0a8cf154b1dc1da59dbf9a7efeab8ab",
+      "bytes": 5541
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/accessibility-ids.md",
+      "sha256": "2437c6fb3f092bd9241052967ca5bac495a13359fde5d8e18512778f91fc42f1",
+      "bytes": 726
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/button-bridge.md",
+      "sha256": "ef1d3ee82964c905fdb64b82289a269618acc11336a9e732ce39249875be2957",
+      "bytes": 1409
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/common-mistakes.md",
+      "sha256": "7a6f0310e490a7726ecbc82ad37b4227ed1c6737c7d53458ec84ff0f5bfa5820",
+      "bytes": 1507
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/controlled-state.md",
+      "sha256": "2e68ec3e8f1038c7fef0ed6a0ea22829a95348983606a295909e4681415887f1",
+      "bytes": 2276
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/doc-map.md",
+      "sha256": "59981e495fc523aaafff5aaf71257f6546334a2b9ab11df7890718ca179a1541",
+      "bytes": 649
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/keyboard.md",
+      "sha256": "7510387972f407fd69503eb742a1d3ae9cb262bc36124bd786510d7851b282ff",
+      "bytes": 785
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/portals.md",
+      "sha256": "ff16770b86f336ae8d652ce20716d5a0add694b05d670933967b9da49d9944ac",
+      "bytes": 2020
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/provider.md",
+      "sha256": "7d14b5497492fef286a893d5d23f7daff7cfa00a2d003910e177a17b61ae6053",
+      "bytes": 1380
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/scroll-areas.md",
+      "sha256": "fac4de41d5be8958cdce2465cc26e7247da1d17c2a98fe826c39b4e75c72f0d0",
+      "bytes": 917
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/transitions.md",
+      "sha256": "16aee45640f8fa42c69c2dfb57d1650d789c8f217d91a374b619f17c30445725",
+      "bytes": 1544
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/utilities.md",
+      "sha256": "07e93aaf2294ea58125ca6b3fc61640df7aa05dea7b0f08c7da172f7428600e3",
+      "bytes": 1734
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/version-traps.md",
+      "sha256": "47bb05f8538d495f5fe65cc7aa4da5f38d703f8430ca37d2d8ff1f7c52cbefb7",
+      "bytes": 1129
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/accordion.md",
+      "sha256": "99448cf4caed7c968db92049ac93fe7c885b4a6b955788ed730c0bae07bd7077",
+      "bytes": 558
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/alert-dialog.md",
+      "sha256": "fc36705a303ba232a1c3d4a588ad0e977065cd373a0a17a2c464e9336757f5bb",
+      "bytes": 369
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/avatar.md",
+      "sha256": "c141ba535662a6c6038239f51e21ed72a1bb0fe3dfea8dd7c2cbfaa2717fc770",
+      "bytes": 402
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/bottom-sheet.md",
+      "sha256": "bda91aa02c08afd7439fb8605d2f090dade897a0e7c8f9b2c514e411d84e94f4",
+      "bytes": 452
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/button.md",
+      "sha256": "c00017f07f8088a0e7f7fa61bf7e46dc12667cfc2ab5e2aeebc704c6f928ca02",
+      "bytes": 336
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/checkbox.md",
+      "sha256": "583414a0a080571626b60f4708c3dafe9a5a7bccfcd315289b76ef123e760bb8",
+      "bytes": 487
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/collapsible.md",
+      "sha256": "ff6982d7a6b925aec4e9ae116a5934d1b8ca07d47771be98a88f9c1627bff946",
+      "bytes": 391
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/context-menu.md",
+      "sha256": "2315264bc7e21689f41e332cddc028b94513af77cbc2abd1c7c246ae28a966e2",
+      "bytes": 554
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/dialog.md",
+      "sha256": "38ee41a097a3d77dd23ec87e35b894d8934890376d7b7817244edea29eea14e4",
+      "bytes": 570
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/dropdown.md",
+      "sha256": "277931333fc8866f8fe2336fa4f0efa93668ad70b2ea72ba1b0bd49282dacf6b",
+      "bytes": 391
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/menubar.md",
+      "sha256": "753916c6df41a39099c87d287799e1826453eebba4be808a704d818f960ba391",
+      "bytes": 474
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/popover.md",
+      "sha256": "82146bd31c984fa9d02da8ced31f7c301d97a02a73e50603caf09fb57262f82d",
+      "bytes": 776
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/progress-bar.md",
+      "sha256": "5d5c38ca94da0c5f2c7d78945f615e7f44cfb63e21092431dd0988fe8e8fdea0",
+      "bytes": 397
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/radio-group.md",
+      "sha256": "75d7e07e2ca24efdcb0cbaff1478c0e6b7d6fff225df781fd06a28afa4d88927",
+      "bytes": 487
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/select.md",
+      "sha256": "3ac1a553963ad615924df28e61e6c0b118436109df029c7bc582c727b47a5e46",
+      "bytes": 684
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/separator.md",
+      "sha256": "55c42f01a8f7d9755d06da76ae0aefe1d32f8b5233c3667f4a82a194593c684a",
+      "bytes": 372
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/slider.md",
+      "sha256": "353e5bcedb3ea96406c85437f1b65447aa4ebe99d3960a3046c04b3797998d0d",
+      "bytes": 600
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/switch.md",
+      "sha256": "a2ab6fc64ab213ee2ed78f43780f47b8583624a48b321a0a4252fbd70e8c637e",
+      "bytes": 470
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/tabs.md",
+      "sha256": "844174c6a8a0650c0bee0ba06d8a24555ef0211a755b7c101841316b4c5e0174",
+      "bytes": 651
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/toast.md",
+      "sha256": "849a23a0a226454154db2a82184b0db05f54f34dd2991d715a4a6d58c25ecd95",
+      "bytes": 1941
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/toggle-group.md",
+      "sha256": "c62359536bf68b7be27a875b5852628fd20841c32e2dc9f57b1e60ff00c4bb49",
+      "bytes": 460
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/toggle.md",
+      "sha256": "72d36a3fa2cc3ff4a2c48682ffd94127d5a754fb70a3f820402db442f46612f6",
+      "bytes": 315
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/toolbar.md",
+      "sha256": "cc7133df26055ffefe02166a69308af608f55a1f4bf8b4ff428b27eba03252ca",
+      "bytes": 419
+    },
+    {
+      "path": "skills/spark-core-nordcraft/references/primitives/tooltip.md",
+      "sha256": "0578517cc3ac20baaeaa195ac8836a49b2e6d60a03cdd33fc95e39dc7d12d714",
+      "bytes": 569
     },
     {
       "path": "skills/affectui-to-nordcraft/SKILL.md",
-      "sha256": "418f65168c93096bfa1e7fae8023bbd26392bc9ceb741b26ba093a6b1bf761ae",
-      "bytes": 16401
+      "sha256": "e962e2513758a78988251ae9c5d7f531a5da0f3ff05507dc78b2d7c3070306b7",
+      "bytes": 16437
     },
     {
       "path": "skills/affectui-to-nordcraft/references/affectui-verified-patterns.md",
@@ -178,11 +588,6 @@
       "path": "skills/affectui-to-nordcraft/references/extraction-sheet.md",
       "sha256": "10c5dadedf3552d681fd1f210f972c4a30374b68d9960b1a11087931d8d66b8f",
       "bytes": 3533
-    },
-    {
-      "path": "skills/nordcraft-design-system/SKILL.md",
-      "sha256": "1aad77779d2f73d06935a185201bd393c6f135b51751371f36f87ad8701d75ee",
-      "bytes": 28678
     }
   ]
 }

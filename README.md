@@ -10,11 +10,12 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 
 | Skill (`skills/…`) | Role |
 |---|---|
-| `nordcraft` | Clipboard paste-JSON grammar: paste modes (files/nodes/sections/css-variables), formulas (apply-only, positional args, 98 `@toddle/*` formulas), workflows/actions, bare-vs-`{formula}` wrapping, contexts (subscription + provider-keyed reads), routes, APIs, truthiness, golden examples. Inner shapes verified against `nordcraftengine/nordcraft` core types; paste envelopes are editor-observed. |
+| `nordcraft-clipboard` | Clipboard paste-JSON grammar (Workflow A): paste modes (files/nodes/sections/css-variables), formulas (apply-only, positional args, 98 `@toddle/*` formulas), workflows/actions, bare-vs-`{formula}` wrapping, contexts (subscription + provider-keyed reads), routes, APIs, truthiness, golden examples. Inner shapes verified against `nordcraftengine/nordcraft` core types; paste envelopes are editor-observed. |
 | `spark-core-nordcraft` | Spark Core **v1.5.0** behavioural reference: all 25 primitives, controlled/uncontrolled attribute pairs, portal positioning, transition classes/events, `sc-provider`, `sc-button` contract, utilities (`sc-roving-focus`, `sc-swipe-handler`, `addListener`, `uuid`), changelog traps, and a clearly-labelled Rubies wrapper appendix (project conventions, not Spark Core API). |
 | `affectui-to-nordcraft` | Port **free, classic-style** affectUI components (affectui.com) into Nordcraft: MCP/registry source intake, extraction sheets, native-vs-Spark decisions, `--aui-*` token tiers, contrast pairs, motion recipes, A/B/C/D classification. Classic only — never `-clean` slugs; free/MIT only. Includes `references/` (extraction sheet + verified patterns). |
-| `nordcraft-design-system` | Nordcraft MCP `.nc` Diff DSL skill (theme-first design-system builds, `.nc` guardrails). Included as-is. |
-| `nordcraft-design-system-governance` | Nordcraft-native governance: seven-layer architecture, three-tier tokens, canonical Light/Dark theme contract, naming, lifecycle statuses, semver/deprecation for paste-distributed assets. |
+| `nordcraft-native` | Nordcraft MCP `.nc` Diff DSL skill (Workflow B; subordinate to Nordcraft built-in file-type skills). |
+| `nordcraft-governance` | Nordcraft-native governance: seven-layer architecture, three-tier tokens, profile-derived theme contract, naming, lifecycle statuses, semver/deprecation for paste-distributed assets. |
+| `nordcraft-verification` | Verification levels L1–L5 with separate Workflow A/B evidence paths, runtime/a11y/visual checks, audit severity, worst-case data. |
 | `nordcraft-registry` | Packaging & distribution: dependency manifests, editor-saved exports as artifacts, compatibility fixtures, validation levels L1–L5, release/upgrade rules, two-repo model. |
 | `heroui-to-nordcraft` | HeroUI **v3 web** (free Apache-2.0 core) ports: version-pinned extraction across React + styles package + themes, Tailwind utility resolution, React Aria → Spark mapping, `--hui-*` token namespace. Pro/NextUI/v2/Native excluded. |
 | `design-source-to-nordcraft` | **Source-agnostic** porting methodology: profile any design source (licence, tokens, style system, behaviour base, API conventions), then run the invariant extract→map→generate→validate pipeline. Dedicated adapters above outrank it for their library; Arc profile included. |
@@ -28,7 +29,7 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 
 - **affectUI / Arc / HeroUI** (external sources, via their MCPs/registry/docs) — *what to build, how it should look/behave*. HeroUI v3 (free OSS, React Aria + Tailwind Variants) is a third source option: its semantics map strongly onto Spark Core, its BEM CSS (`heroui-inc/heroui` `packages/styles`) is the visual recipe, and its Pro tier stays out of scope like affectUI/Arc Pro.
 - **`spark-core-nordcraft`** — *how interactive behaviour works* (headless primitives, accessibility, keyboard, focus).
-- **`nordcraft`** — *how to implement natively* (pasteable JSON, formulas, workflows, tokens, contexts).
+- **`nordcraft-clipboard`** (Workflow A) / **`nordcraft-native`** (Workflow B) — *how to implement*, selected per batch at the confirmation gate.
 - **`examples/build-plans/arc-to-nordcraft-plan.md`** — the study-to-JSON workflow: inventory → tokens → atoms → Spark compounds → composites → pages, with the golden-example verification loop (paste → test → copy saved component back → diff). Worked example, not a default.
 
 ## Ground rules (all skills agree)

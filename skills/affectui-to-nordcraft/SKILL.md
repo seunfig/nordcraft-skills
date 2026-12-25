@@ -10,6 +10,8 @@ description: >-
   slugs or clean-style source. Free/MIT items only; if an item is Pro, report it and stop.
   Never copy React/TSX directly or treat general UI conventions as affectUI ground truth.
   Serialization grammar lives in the `nordcraft` skill; primitive behaviour in `spark-core-nordcraft`.
+status: candidate
+workflows: [A, B]
 ---
 
 # affectUI to Nordcraft (classic, free tier)

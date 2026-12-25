@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCAN = [
     "WORKFLOW.md",
     "README.md",
-    "CHANGELOG.md",
+    # CHANGELOG.md excluded: historical entries legitimately cite retired paths.
     "templates/design-system-profile.md",
     "templates/confirmation-gate.md",
     "benchmarks/01-routing.md",

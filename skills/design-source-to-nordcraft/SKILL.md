@@ -9,6 +9,8 @@ description: >-
   unnamed, or not affectUI/HeroUI — or when asked to support a new design source. Dedicated
   adapter skills, when they exist, outrank this skill for their library: affectUI →
   `affectui-to-nordcraft`, HeroUI → `heroui-to-nordcraft`.
+status: candidate
+workflows: [A, B]
 ---
 
 # Design Source → Nordcraft (source-agnostic methodology)
@@ -43,7 +45,7 @@ Complete `references/source-profile.md` for the source. Minimum profile:
 4. **Resolve utilities and tokens** — Tailwind utilities → px via the source's actual spacing/breakpoint config (verify, don't assume quarter-rem); CSS variables → token map (source name → project namespace, documented); shared utilities (`status-*`, mixins) → expanded definitions. Relationships (hover = X-hover, pressed = hover-bg) are the contract — preserve them even when names are re-namespaced.
 5. **Map behaviour** — decide native vs Spark Core per component from *observable behaviour* (overlay/focus/keyboard/selection/form/collection), using the `spark-core-nordcraft` decision procedure. Record gaps honestly (no Spark equivalent → custom composition; behaviour approximated → documented).
 6. **Map the public API** — source prop names preserved as Nordcraft attributes; source callbacks → Nordcraft events with the *source's payload shape* emitted at the wrapper boundary; unknown enum values fall back exactly as the source does.
-7. **Assign tokens** — three tiers per `nordcraft-design-system-governance`: foundations from source values, semantics under the source's namespace (adapted only by documented prefix mapping, e.g. generic `--accent` → `--hui-accent` to avoid collisions), component internals scoped to the component. Contrast-check every role pair in Light/Dark (text 4.5:1, large/non-text/focus/thumb-track 3:1); deliberate deviations recorded with ratios.
+7. **Assign tokens** — three tiers per `nordcraft-governance`: foundations from source values, semantics under the source's namespace (adapted only by documented prefix mapping, e.g. generic `--accent` → `--hui-accent` to avoid collisions), component internals scoped to the component. Contrast-check every role pair in every profile theme (text 4.5:1, large/non-text/focus/thumb-track 3:1); deliberate deviations recorded with ratios.
 8. **Generate** — via `nordcraft` (paste grammar) + `spark-core-nordcraft` (anatomy): tokens first, dependencies in order, correct paste mode per asset (css-variables / files / nodes / sections), shape-table discipline, golden loop after paste.
 9. **Validate** — L1–L5 per `nordcraft-registry`; live payload/focus/keyboard checks flagged as checks, never asserted statically; copy editor-saved version back and diff.
 

@@ -1,8 +1,7 @@
 # Migration Map — baseline → target layout
 
 Baseline: tag `v0.0.0-baseline` at `d99346b` (9 skills, pre-refactor).
-Paths in the "Target" column take effect only when their phase lands; until
-then the "Current" paths in `WORKFLOW.md` §4/§5 are authoritative.
+Phase 2 rows have landed (renames/splits effective; `WORKFLOW.md` updated). Remaining rows take effect only when their phase lands.
 
 | Current (baseline) | Target | Phase |
 |---|---|---|
