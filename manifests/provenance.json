@@ -210,6 +210,11 @@
       "bytes": 3334
     },
     {
+      "path": "examples/rubies/product-architecture-study-2026-12-25.md",
+      "sha256": "9456978c110766167846d489c352e5322f65bc03669a75b3a74f046484c2574a",
+      "bytes": 6562
+    },
+    {
       "path": "examples/rubies/recipes/rubies-recipes.md",
       "sha256": "323c835e25ae8c491ca0dba7838f2d6652b2011f18c343cfa562d0451ce1cbfc",
       "bytes": 62189
