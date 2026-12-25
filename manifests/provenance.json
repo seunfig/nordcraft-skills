@@ -105,6 +105,11 @@
       "bytes": 0
     },
     {
+      "path": "benchmarks/results/01a-badge-checkpoint-2026-12-25.md",
+      "sha256": "f6a86e18ebab6e600c845bddf07acabeb7c9440401ffcbe28e8af3af4c83730b",
+      "bytes": 2703
+    },
+    {
       "path": "benchmarks/results/audit-shift-design-system-2026-12-25.md",
       "sha256": "4bb9a1f2bf13045a757812a0e6e1b32094e423f497dd5a90f3e75f164a70cfe6",
       "bytes": 3289
