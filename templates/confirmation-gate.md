@@ -23,15 +23,18 @@
 - Automated interaction testing:
 - Other connectors (Figma etc.):
 - **Gap & handoff proposal** (if the chosen workflow needs a missing capability):
+- Platform documentation access for capability verification (per `skills/nordcraft-docs/SKILL.md`):
 
 ## Workflow & batch
 
 - Workflow: A — Clipboard JSON / B — `.nc` via MCP (delete one)
+- Implementation mode: Faithful port / Design-system adaptation / Original implementation (one primary mode; the concept study is `skills/component-concept-analysis/SKILL.md` — record per-component differences in the extraction sheet)
+- Mode rationale / clarification resolved (source contract vs profile, rights evidence, or original brief):
 - Distribution included: Yes / No
 
-| Component | Behaviour (native/spark/spark-composite/custom/deferred) | Dependencies | Decision/reason |
-|---|---|---|---|
-| | | | |
+| Component | Behaviour (native/spark/spark-composite/custom/deferred) | State owner per value | Dependencies | Decision/reason |
+|---|---|---|---|---|
+| | | | | |
 
 - Spark: reference version vs installed version (verified how):
 - Files/payloads to create:
