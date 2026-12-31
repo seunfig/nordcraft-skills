@@ -1,48 +1,52 @@
 #!/usr/bin/env python3
-"""Check that repo-relative paths cited in router-facing files exist.
-
-Scans Markdown for tokens starting with skills/, adapters/, templates/,
-examples/, benchmarks/, manifests/, scripts/, patterns/, planning/ and
-reports any that do not resolve. Run from the repo root:
-
-    python3 scripts/check_paths.py
-
-Exits 1 on any missing path. MIGRATION.md is excluded: it intentionally
-cites future target paths that do not exist yet.
-"""
+"""Check active engineering documents, not historical or generated output records."""
 import re
-import sys
-from pathlib import Path
+from urllib.parse import unquote
+from skill_metadata import ROOT, PACKS, FOLDERS, resolve
 
-ROOT = Path(__file__).resolve().parent.parent
-SCAN = [
-    "WORKFLOW.md",
-    "README.md",
-    # CHANGELOG.md excluded: historical entries legitimately cite retired paths.
-    "templates/design-system-profile.md",
-    "templates/confirmation-gate.md",
-    "benchmarks/01-routing.md",
-]
-PREFIXES = ("skills/", "adapters/", "templates/", "examples/", "benchmarks/",
-            "manifests/", "scripts/", "patterns/", "planning/")
-PATTERN = re.compile(r"(?:skills|adapters|templates|examples|benchmarks|manifests|scripts|patterns|planning)/[A-Za-z0-9_./<>\-]+")
+REQUIRED = ('WORKFLOW.md', 'README.md', 'templates/design-system-profile.md',
+            'templates/confirmation-gate.md', 'benchmarks/01-routing.md',
+            'benchmarks/02-clipboard.md', 'benchmarks/03-native-spark.md',
+            'benchmarks/04-gauge.md', 'benchmarks/05-panel-slider.md')
+TOKEN = re.compile(r'(?<![\w/.-])(?:' + '|'.join(FOLDERS) + r')/[\w./<>-]+')
+LINK = re.compile(r'\]\(([^\s)]+)(?:\s+"[^"]*")?\)')
+LOCAL = re.compile(r'`(references/[\w./-]+\.md)`')
 
-def main() -> int:
-    missing = []
-    for rel in SCAN:
-        path = ROOT / rel
-        if not path.exists():
+
+def check(root):
+    docs = {root / name for name in REQUIRED}
+    for folder in (*PACKS, 'templates', 'benchmarks', 'lessons', 'fixtures'):
+        docs.update((root / folder).rglob('*.md'))
+    errors = []
+    for doc in sorted(docs):
+        rel = doc.relative_to(root).as_posix()
+        if rel.startswith('benchmarks/results/'):
             continue
-        for hit in PATTERN.findall(path.read_text(encoding="utf-8")):
-            hit = hit.rstrip(".,;:)>`")
-            if "<" in hit:  # templated path such as fixtures/<build>/ — skip
-                continue
-            if not (ROOT / hit).exists():
-                missing.append((rel, hit))
-    for rel, hit in missing:
-        print(f"MISSING  {rel}  ->  {hit}")
-    print(f"checked {len(SCAN)} files, {len(missing)} missing")
-    return 1 if missing else 0
+        if not doc.is_file():
+            errors.append(f'Missing mandatory input {rel}')
+            continue
+        for line_no, line in enumerate(doc.read_text(encoding='utf-8').splitlines(), 1):
+            paths = {m.rstrip('.,') for m in TOKEN.findall(line)}
+            if doc.name == 'SKILL.md':
+                paths.update(LOCAL.findall(line))
+            for link in LINK.findall(line):
+                if not re.match(r'^(?:[\w+.-]+:|/|#)', link):
+                    paths.add(unquote(link.split('?', 1)[0]))
+            for ref in sorted(paths):
+                if '<' in ref or ref.endswith(('/', '-')) and ref + '*' in line:
+                    continue
+                try:
+                    path = resolve(root, doc, ref)
+                    if not path.exists():
+                        raise ValueError(f'Missing {ref}')
+                except ValueError as exc:
+                    errors.append(f'{rel}:{line_no}: {exc}')
+    print(f'active documentation: {len(errors)} failures')
+    return errors
 
-if __name__ == "__main__":
-    sys.exit(main())
+
+if __name__ == '__main__':
+    errors = check(ROOT)
+    for error in errors:
+        print(error)
+    raise SystemExit(int(bool(errors)))

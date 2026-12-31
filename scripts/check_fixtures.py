@@ -1,32 +1,50 @@
 #!/usr/bin/env python3
-"""Validate clipboard fixtures: every fixtures/**/*.json must parse, and
-each fixture directory carrying a manifest.json must declare an editor
-build. Run: python3 scripts/check_fixtures.py
-"""
+"""Fixture structural integrity and inventory; not a runtime benchmark runner."""
+import argparse
 import json
-import sys
+import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-FIXTURES = ROOT / "fixtures"
+ROOT = Path(__file__).resolve().parents[1]
 
-def main():
-    failures = []
-    files = sorted(FIXTURES.rglob("*.json")) if FIXTURES.exists() else []
-    for f in files:
+
+def check(root, require=False):
+    base = root / 'fixtures'
+    files = sorted(base.rglob('*.json'))
+    errors, builds, exports = [], set(), []
+    for path in files:
         try:
-            data = json.loads(f.read_text(encoding="utf-8"))
-        except Exception as exc:
-            failures.append(f"INVALID JSON {f.relative_to(ROOT)}: {exc}")
+            data = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError as exc:
+            errors.append(f'Invalid JSON {path.relative_to(root)}: {exc}')
             continue
-        if f.name == "manifest.json":
-            meta = data if isinstance(data, dict) else {}
-            if not (meta.get("editorBuild") or meta.get("editor_build")):
-                failures.append(f"MISSING editorBuild in {f.relative_to(ROOT)}")
-    for f in failures:
-        print(f)
-    print(f"fixtures: {len(files)} json file(s), {len(failures)} failures")
-    return 1 if failures else 0
+        if path.name == 'manifest.json':
+            build = (data.get('editorBuild') or data.get('editor_build')) if isinstance(data, dict) else None
+            if not isinstance(build, (str, int)) or isinstance(build, bool) or not build or not str(build).strip():
+                errors.append(f'Missing editorBuild in {path.relative_to(root)}')
+            else:
+                builds.add(path.parent)
+        elif path.is_relative_to(base / 'clipboard'):
+            exports.append(path)
+    for path in exports:
+        if path.parent not in builds:
+            errors.append(f'Missing valid sibling manifest for {path.relative_to(root)}')
+    if require and not exports:
+        errors.append('Required clipboard exports missing')
+    state = 'FAILED' if errors else 'PRESENT' if exports else 'NOT EVALUATED'
+    report = (f'Clipboard fixtures (02): {state}; {len(exports)} export(s), {len(files)} JSON file(s). '
+              'Benchmark execution: NOT RUN by this job. Inventory is not runtime evidence.')
+    return report, errors
 
-if __name__ == "__main__":
-    sys.exit(main())
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--require-clipboard', action='store_true', help='Fail on empty clipboard inventory')
+    report, errors = check(ROOT, parser.parse_args().require_clipboard)
+    print(report)
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+            print(report, file=summary)
+    for error in errors:
+        print(error)
+    raise SystemExit(int(bool(errors)))

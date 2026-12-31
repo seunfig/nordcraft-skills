@@ -1,44 +1,39 @@
 #!/usr/bin/env python3
-"""Verify manifests/provenance.json matches the working tree.
+"""Verify the tracked working tree against the recorded inventory without rewriting it."""
+from provenance import ROOT, MANIFEST, load, snapshot
 
-Every tracked file except the manifest itself must have an entry whose
-sha256 and byte size match the current content. Run BEFORE committing
-(after regenerating the manifest). Exits 1 on drift.
 
-Regenerate: python3 scripts/regen_provenance.py
-"""
-import hashlib
-import json
-import subprocess
-import sys
-from pathlib import Path
-
-ROOT = Path(__file__).resolve().parent.parent
-
-def main():
-    manifest_path = ROOT / "manifests/provenance.json"
-    if not manifest_path.exists():
-        print("MISSING manifests/provenance.json")
-        return 1
-    entries = {e["path"]: e for e in json.loads(manifest_path.read_text())["files"]}
-    tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
-    failures = []
-    for rel in tracked:
-        if rel == "manifests/provenance.json":
+def check(root):
+    rows = load(root).get('files')
+    if not isinstance(rows, list):
+        raise ValueError('Missing files list in ' + MANIFEST)
+    errors, recorded = [], {}
+    for row in rows:
+        if not isinstance(row, dict) or not isinstance(row.get('path'), str):
+            errors.append('INVALID manifest entry')
             continue
-        data = (ROOT / rel).read_bytes()
-        entry = entries.get(rel)
-        if entry is None:
-            failures.append(f"UNRECORDED {rel}")
-        elif entry["sha256"] != hashlib.sha256(data).hexdigest() or entry["bytes"] != len(data):
-            failures.append(f"DRIFT {rel}")
-    for rel in entries:
-        if rel not in tracked:
-            failures.append(f"STALE ENTRY {rel}")
-    for f in failures:
-        print(f)
-    print(f"provenance: {len(tracked)} tracked files, {len(failures)} failures")
-    return 1 if failures else 0
+        key = row['path']
+        if key in recorded:
+            errors.append(f'DUPLICATE {key!r}')
+        recorded[key] = row
+    current = snapshot(root)
+    for row in current:
+        key = row['path']
+        old = recorded.pop(key, None)
+        if old is None:
+            errors.append(f'UNRECORDED {key!r}')
+        elif type(old.get('bytes')) is not int or any(old.get(k) != v for k, v in row.items()):
+            errors.append(f'DRIFT {key!r}')
+    errors.extend(f'STALE ENTRY {key!r}' for key in sorted(recorded))
+    return len(current), errors
 
-if __name__ == "__main__":
-    sys.exit(main())
+
+if __name__ == '__main__':
+    try:
+        count, failures = check(ROOT)
+    except (OSError, ValueError) as exc:
+        raise SystemExit(str(exc))
+    for failure in failures:
+        print(failure)
+    print(f'provenance: {count} tracked files excluding manifest, {len(failures)} failures')
+    raise SystemExit(int(bool(failures)))
