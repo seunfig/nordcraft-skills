@@ -17,6 +17,16 @@ Phase 2 and Phase 3 rows have landed (renames/splits effective; `WORKFLOW.md` up
 | — | `adapters/arc/`, `adapters/custom-css/`, `adapters/figma/` (new) | 3 |
 | — | `patterns/motion-interaction/`, `patterns/mobile-app-shell/`, `patterns/fintech/` (new, post-v1) | 4 |
 | — | `planning/decision-framing/` (new, post-v1, upstream only) | 4 |
+| — | `skills/component-concept-analysis/` (new: skill + 4 references) | 5 |
+| — | `skills/nordcraft-docs/` (new: skill + 2 references) | 5 |
+| — | `templates/nordkit-component-doc.md`, `examples/nordkit/nk-data-gauge.md` (new) | 5 |
+| — | `benchmarks/04-gauge.md`, `benchmarks/05-panel-slider.md`, their `benchmarks/results/` NOT RUN records | 5 |
+
+Phase 5 rows are additive (new skills/templates/benchmarks) and land on branch
+`skills/concept-first-pilots` (PR #1); existing paths are unchanged, so no renames are pending.
+`skills/component-concept-analysis/references/state-ownership.md` is the single reconciled source
+for component state ownership; older absolute wording in governance/Spark/native/composition
+references now points there.
 
 Done in Phase 1: `BUILD-PLAN.md` → `examples/build-plans/affectui-heroui-v1.md`;
 `docs/arc-to-nordcraft-plan.md` → `examples/build-plans/`;

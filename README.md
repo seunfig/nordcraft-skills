@@ -21,10 +21,14 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 | `adapters/arc` · `adapters/custom-css` · `adapters/figma` | Experimental adapter stubs (intake/planning-ready; implementation readiness not claimed). |
 | `design-source-to-nordcraft` | **Source-agnostic** porting methodology: profile any design source (licence, tokens, style system, behaviour base, API conventions), then run the invariant extract→map→generate→validate pipeline. Dedicated adapters above outrank it for their library; Arc profile included. |
 | `nordcraft-component-composition` | Recipe-driven fast composition mined from the SPARK CORE DEMO export: proven `so-*` wrapper chains (dialog/popover/select/tabs/toast/field/button…), provider composition, loading-overlay and context patterns — copy the chain, bind attrs, style at the recipe surface. |
+| `component-concept-analysis` | Concept-first component engineering (planning, read-only): framework-independent concept study, three implementation modes (faithful port, design-system adaptation, original implementation) with selection rules and clarification triggers, state-ownership reconciliation, native-first/Spark-when-needed implementation strategy, continuous-learning and Nordkit documentation standard references. Output: `templates/extraction-sheet.md`. |
+| `nordcraft-docs` | How to locate, interpret, verify and cite authoritative Nordcraft documentation: source trust order, category routing, formula/action/composition/package verification, conflicts and stale information, undocumented behaviour and limitation records, unavailable-documentation handling, and avoiding invented platform capability. |
 
 ## Workflow & templates
 
-**Start with [`WORKFLOW.md`](WORKFLOW.md)** — which skill/reference to load for each task (start a system, build native vs Spark components, audit, release, upgrade), plus the design-source options below. Canonical record shapes live in [`templates/`](templates/) (component manifest, verification report, release checklist, migration guide, source inventory).
+**Start with [`WORKFLOW.md`](WORKFLOW.md)** — the single router for what to load for each task: concept-first sequence and implementation modes, extraction/porting/adaptation/original/debugging/improvement tasks, documentation, benchmark execution, continuous learning, release and upgrade. Canonical record shapes live in [`templates/`](templates/) (component manifest, verification report, release checklist, migration guide, source inventory, extraction sheet, learning record, and the Nordkit component documentation standard `templates/nordkit-component-doc.md` with an evidence-limited example at `examples/nordkit/nk-data-gauge.md`).
+
+Phase 5 material: concept analysis in `skills/component-concept-analysis/SKILL.md` (references for state ownership, implementation strategy, continuous learning and documentation standard), platform documentation guidance in `skills/nordcraft-docs/SKILL.md`, and benchmark specs `benchmarks/04-gauge.md` + `benchmarks/05-panel-slider.md`. Runtime results for benchmarks 04/05 are **not run (blocked)** — see `benchmarks/results/04-gauge-not-run-2026-12-31.md` and `benchmarks/results/05-panel-slider-not-run-2026-12-31.md`.
 
 ## How the pieces fit
 
@@ -41,3 +45,6 @@ Connect this repository to your Nordcraft project agent (GitHub connection) so t
 4. Nordcraft truthiness: only `false`/`null`/`undefined` are falsy (`""`, `0`, `[]` are truthy).
 5. Spark event payloads are undocumented — inspect the installed component live, never guess payload keys.
 6. Project conventions (e.g. Rubies `so-*` wrappers) are labelled as such and are never presented as Spark Core / Nordcraft APIs.
+7. One writer per committed value; state ownership is chosen per value (`skills/component-concept-analysis/references/state-ownership.md`), with no mirrored controlled props.
+8. Native Nordcraft capabilities first; Spark only where an installed primitive provides the required interaction contract; custom JavaScript only with a recorded justification and teardown.
+9. Claims stay evidence-labelled (Verified / Documented / Repo-reported / Recommended / Unknown). Runtime checks that were not executed are `not run` or `blocked`, never passed.

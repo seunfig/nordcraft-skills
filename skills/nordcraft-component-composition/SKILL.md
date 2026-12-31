@@ -38,7 +38,7 @@ description: >-
 
 # Nordcraft Component Composition (recipe-driven)
 
-Speed rule: **never design a component's anatomy from memory when a proven recipe exists.** This skill owns the *decision* (native vs Spark, boundaries, dependency order). Mined wrapper recipes from one demo export live in `examples/spark-one/recipes/recipes.md` and Rubies-specific ones in `examples/rubies/recipes/rubies-recipes.md` — read an example family only when the approved profile selects that wrapper convention; Spark contracts always govern over any recipe.
+Speed rule: **never design a component's anatomy from memory when a proven recipe exists for the approved classification.** This skill owns the *decision* (native vs Spark, boundaries, dependency order) after `skills/component-concept-analysis/SKILL.md` has established the concept and mode. Mined wrapper recipes from one demo export live in `examples/spark-one/recipes/recipes.md` and Rubies-specific ones in `examples/rubies/recipes/rubies-recipes.md` — read an example family only when the approved profile selects that wrapper convention; Spark contracts always govern over any recipe.
 
 ## Example recipes — authority limits (read before copying any recipe)
 
@@ -57,7 +57,7 @@ Speed rule: **never design a component's anatomy from memory when a proven recip
 ## Core patterns (example wrapper shapes — apply only when the profile selects a wrapper convention; otherwise translate the intent to the approved native/spark classification)
 
 ### Thin pass-through wrapper (most `so-*` roots)
-Root = single `sc-*` component instance; wrapper attrs/events are the primitive's, forwarded bare. Slots: named (`trigger`, `content`) exactly as in the recipe; consumer children target them via their own `slot` property. No wrapper state when the primitive owns it (`so-dialog`, `so-select`, `so-separator` have zero variables). Add wrapper state only for wrapper-owned concerns (see Field).
+Root = single `sc-*` component instance; wrapper attrs/events are the primitive's, forwarded bare. Slots: named (`trigger`, `content`) exactly as in the recipe; consumer children target them via their own `slot` property. No wrapper state for the primitive's committed value (`so-dialog`, `so-select`, `so-separator` have zero variables). Wrapper-owned presentation/temporary state, or a documented wrapper-owned committed value, follows the per-value model in `skills/component-concept-analysis/references/state-ownership.md` (see Field).
 
 ### Content + context wrapper (dialog/sheet/popover/toast bodies)
 Content component holds id variables + exposed formulas, binds them to the primitive's aria attrs, and a default slot for children:
@@ -69,10 +69,10 @@ Content component holds id variables + exposed formulas, binds them to the primi
 Root = `sc-provider` instance; children: toast provider wrapping the default slot, plus global `<style>` element nodes (body/search global CSS as text children) and a scrollbar-styles component. Pattern: **one app-level provider component** owns global styles + toast region; pages compose content through its slot. Font `@font-face` declarations belong in this global-style layer (verify it applies app-wide in the editor).
 
 ### Button (loading overlay pattern)
-`so-button-primary`: root = `sc-button` (attrs `id/type/disabled/aria-label`, event `onClick`), children = default slot (label, with text fallback child) + an absolutely-positioned overlay `<div>` (class `overlay`) containing `so-spinner`, shown via `condition` on the `loading` attribute. Wrapper attrs: `id/type/loading/disabled/aria-label`, event `onClick` passthrough. This is the proven Spark-root button — use it as the default candidate; native-root only with a recorded ADR exception (see `spark-core-nordcraft` §2).
+`so-button-primary`: root = `sc-button` (attrs `id/type/disabled/aria-label`, event `onClick`), children = default slot (label, with text fallback child) + an absolutely-positioned overlay `<div>` (class `overlay`) containing `so-spinner`, shown via `condition` on the `loading` attribute. Wrapper attrs: `id/type/loading/disabled/aria-label`, event `onClick` passthrough. Within a profile that selects the Spark-root wrapper convention this is the proven candidate; a native-root button remains valid when the concept is classified native (see `skills/component-concept-analysis/references/implementation-strategy.md`).
 
 ### Field pattern (`so-field` family)
-`so-field` root is a plain `<div>` + default slot, owning context state internally: vars `value/inputId/isFocused/descriptionIds`, exposed formulas, workflows for focus/input handling, events `onChange/onInput`. Type variants (`so-field-email/text/number/password`, `so-field-label/icon/info/password-toggle`) compose around it. Lesson: form-field context is *wrapper-owned state* — the one justified exception to "no wrapper variables"; consumers subscribe by formula keys and must tolerate standalone use (null-safe reads + local fallbacks).
+`so-field` root is a plain `<div>` + default slot, owning context state internally: vars `value/inputId/isFocused/descriptionIds`, exposed formulas, workflows for focus/input handling, events `onChange/onInput`. Type variants (`so-field-email/text/number/password`, `so-field-label/icon/info/password-toggle`) compose around it. Lesson: form-field context is *wrapper-owned state* — one valid instance of the component-owned/compound model in `skills/component-concept-analysis/references/state-ownership.md`, not a unique exception; consumers subscribe by formula keys and must tolerate standalone use (null-safe reads + local fallbacks).
 
 ### Toast pattern
 `so-toast-provider`: `sc-toast-provider` (attrs `duration/swipe-directions`) → default slot + `sc-toast-portal` → `sc-toast-region` (`spacing`, `aria-label`) → `so-toast` template consuming `sc-toast-data`. Trigger anywhere via the provider's `showToast` context workflow (Spark skill §9 Toast); never hand-roll toast state.
@@ -86,7 +86,7 @@ Demo pages compose via `example-container` → `showcase` (title + content) bloc
 ## Speed rules
 
 - **Copy chains, not screenshots.** If a part name/package/slot isn't in the recipe or Spark docs for that version, it doesn't exist — verify in the installed package before inventing (drift examples: `sc-switch-container` in package vs `sc-switch-content` in older docs).
-- **Controlled XOR uncontrolled, decided once per wrapper:** pass through `open`+`onOpenChange` *or* `default-open`, per the primitive's documented pair (`spark-core-nordcraft` §4). Never mirror primitive state into wrapper variables unless the wrapper owns the API (Field pattern excepted, documented).
+- **Controlled XOR uncontrolled, decided per value:** pass through `open`+`onOpenChange` *or* `default-open`, per the primitive's documented pair (`spark-core-nordcraft` §4). Never mirror a controlled primitive prop into wrapper variables; a wrapper owns the committed value only when its documented API is wrapper-owned (`skills/component-concept-analysis/references/state-ownership.md`).
 - **Slots are contracts:** named slots (`trigger`, `content`, `trigger-list`, indeterminate) must match consumer `slot` properties exactly; fallback children inside slots prevent blank renders.
 - **Styles live where the recipe puts them:** instance `style` for layout, `variants` for state/transition classes, `customProperties` for values that must pierce into the primitive. Don't sprinkle styles on intermediate context nodes.
 - **Dependencies first:** tokens → provider → atoms (`so-button-*`, icons, spinner) → compounds (`so-dialog`…) → compositions. A paste whose dependencies aren't installed is a broken install (see `nordcraft-registry` manifests).

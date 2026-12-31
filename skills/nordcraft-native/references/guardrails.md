@@ -55,9 +55,9 @@ tip = {
 }
 ```
 
-### Guardrail 3: Controlled + Uncontrolled State Sync (`@ lifecycle`)
-When an interactive component (`Checkbox`, `Radio`, `Switch`, `Accordion`, `BottomSheet`, `Popup`, `FloatingActionButton`) declares both an external `@ attributes` prop (`checked`, `selected`, `on`, `open`, `expanded`) and internal `@ variables` state (`isChecked`, `isSelected`, `isOn`, `isOpen`, `isExpanded`):
-- **Always synchronize them in `@ lifecycle`** so attribute test values and parent prop updates work immediately:
+### Guardrail 3: Attribute ↔ Internal-variable sync (`@ lifecycle`) — only when the component owns the value
+When an interactive component (`Checkbox`, `Radio`, `Switch`, `Accordion`, `BottomSheet`, `Popup`, `FloatingActionButton`) declares both an external `@ attributes` prop (`checked`, `selected`, `on`, `open`, `expanded`) and internal `@ variables` state (`isChecked`, `isSelected`, `isOn`, `isOpen`, `isExpanded`), decide the owner first (`skills/component-concept-analysis/references/state-ownership.md`):
+- **Component-owned / uncontrolled API** (the attribute is an initial value or the component is the documented owner): initialise/sync the variable in `@ lifecycle` so attribute test values and initial parent input work immediately:
 ```nc
 @ attributes
 checked: boolean = false
@@ -74,6 +74,7 @@ onAttributeChange {
   isChecked = Attributes.checked
 }
 ```
+- **Parent-controlled API** (the attribute is a controlled prop): render `Attributes.*` directly and emit proposed changes through events; do **not** mirror the controlled prop into a variable in `onLoad`/`onAttributeChange` (that double-controls the value and fights the parent). Record the owner model in the extraction sheet.
 - **Never** leave debug text nodes (e.g., `debugText = { content = Variables.isChecked }`) in `root.children`.
 
 ### Guardrail 4: Strict MingCute Vector Icon Usage (`components/Icon`)
