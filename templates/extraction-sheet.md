@@ -1,42 +1,41 @@
-# Extraction Sheet — <component> (<source>)
+# Extraction sheet — component / profile revision
 
-Copy per component. Mark unavailable evidence `not available` — never guess.
+Study via skills/component-concept-analysis/SKILL.md. Mark unknowns explicitly; no silent defaults. Link the execution agreement.
 
-## Identity, version, licence
-- Source library / slug / edition-variant (adapter-specific restrictions from the selected adapter only):
-- Tier verified: free/open-source (evidence + date):
-- Licence at pinned revision: <verified licence + evidence location>:
-- Version pin: package version · commit SHA/tag · docs version:
-- Source files read (component + CSS/theme/utils):
+## Identity and provenance
 
-## Public API target
-| Source prop | Nordcraft attribute | Type / default | Required? | Controlled? | Deviation |
+- Job / when not to use / existing alternatives and consumers:
+- Intent: faithful port / design-system adaptation / original. Delivery: A / B.
+- Source library, slug, edition, tier, version, pinned URL, date, files inspected (including CSS, theme and utilities):
+- Licence evidence, notices, adaptation rights and separate redistribution scope:
+- Profile authorities for visual identity, API, motion and behavior; deviations needing approval:
+
+## Component contract
+
+| Source input | Public attribute | Type / required | Runtime fallback | Editor example | Owner / reset | Difference |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+- Variants, sizes, unknown values, omitted inputs vs zero/false/empty:
+- Public anatomy, slots, context, repeat identity, private parts:
+- Events: trigger, live vs commit, exact consumer payload, observed or intended:
+- Keyboard, pointer, touch, focus, semantics, form submission and disabled state:
+
+## Engineering decision
+
+- Reuse / configure / compose / sibling and reason:
+- Behavior: native / spark / spark-composite / custom / deferred. Rationale, installed Spark parts, provider, portal, state owner, dropped behavior:
+- Rendering and geometry; formula responsibilities; actions and teardown; dependency order:
+- Node → source selector → resolved utility and evidence → destination style and state:
+- Tokens added/reused; fill/text, border/page, thumb/track, focus contrast by theme (measured vs estimated); exceptions:
+
+| Trigger | Change | Duration/easing and source | Interruption | Reduced motion | Approximation |
 |---|---|---|---|---|---|
-| … | … (preserve source names exactly) | … | … | … | … |
+| | | | | | |
 
-- Events + exact consumer payload · Variants/sizes/states + unknown-value fallback · Composition/slots · Keyboard + ARIA:
+## Verification and handoff
 
-## Behaviour mapping
-- Class A/B/C/D + reason · Native or Spark + why · Spark parts + `package:"sparkcore"` · Controlled pair · Portal position/classes · Dropped behaviours + reason:
-
-## Styling / utility resolution
-- Node-by-node DOM map (node → source selector/`data-*` → Nordcraft style/class):
-- Utility resolution table (Tailwind/utility → resolved CSS value + evidence):
-- Shared utilities resolved (`status-*` etc.):
-
-## Tokens and contrast
-- Token delta (one batch paste): · Reused: · Fill/foreground pairs: · Border/page + thumb/track pairs:
-- Contrast ratios per profile theme (measured vs estimated labelled): · Deliberate deviations + why:
-
-## Motion and states
-| State/trigger | Change | Duration/easing | Reduced-motion | Approximation |
-|---|---|---|---|---|
-| … | … | … (only as read from source) | … | … |
-
-## Deviations and verification
-- API deviations: · Accessibility trade-offs: · Test scenarios (`testValue`s):
-- Static gates: · Live checks required: · Golden files to copy back:
-
-## Batch context for audit
-- Changed components + superseded drafts that must NOT be pasted:
-- Tokens added + confirmation state: · Documented keeps: · Expected verdict:
+- Setup → action → expected visual and accessible result → evidence needed. Include minimal parent, edge scenarios, theme and width bounds.
+- Static checks vs live checks, accessibility trade-offs, unresolved deviations:
+- A: saved export and golden diff. B: saved reread and scope diff. Link verification report.
+- Changed assets, superseded drafts not to paste, token confirmation, documented keeps, expected verdict:
