@@ -105,6 +105,16 @@
       "bytes": 1720
     },
     {
+      "path": "benchmarks/04-gauge.md",
+      "sha256": "b246528a4125598295d73a28110549801e8819082bd4267e50dc64fba06a2e51",
+      "bytes": 1462
+    },
+    {
+      "path": "benchmarks/05-panel-slider.md",
+      "sha256": "1c2f4201e898f9611e5f90a6ce5ff98d8310a3fc8cea60b4bf16dcfd94a11c3f",
+      "bytes": 1745
+    },
+    {
       "path": "benchmarks/results/.gitkeep",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0
@@ -258,6 +268,11 @@
       "path": "fixtures/clipboard/README.md",
       "sha256": "f84ee2deeb6cd9150bab5d44324efb00b189f01c84882b391780a698ae1dc0f0",
       "bytes": 717
+    },
+    {
+      "path": "lessons/component-pilots.md",
+      "sha256": "8ad8a66063b301685ba6a0bbf740abbc0f3c2a234d2d5cca301d795ac714f13f",
+      "bytes": 1379
     },
     {
       "path": "patterns/fintech/SKILL.md",
@@ -478,6 +493,11 @@
       "path": "scripts/regen_provenance.py",
       "sha256": "cb10d81f69b55bfaa4b6573b33b797f9ec0f62bd49b2e0b1dd9ea18b97db8581",
       "bytes": 1075
+    },
+    {
+      "path": "skills/component-concept-analysis/SKILL.md",
+      "sha256": "6d7b1c68bb5c4afcdfac1c42f64065ae7efb94612617a3d6caf494a937eecee8",
+      "bytes": 3483
     },
     {
       "path": "skills/design-source-to-nordcraft/SKILL.md",
@@ -896,8 +916,13 @@
     },
     {
       "path": "templates/extraction-sheet.md",
-      "sha256": "e6245bb9d8562617d348412a1cac3f3fbc7e0b4464707377f43cdc23d5e662b4",
-      "bytes": 2046
+      "sha256": "ca32fb552c9e188d73f9cce2ac9acdd8df38cd0644c1e171db05f48b963262fc",
+      "bytes": 2274
+    },
+    {
+      "path": "templates/learning-record.md",
+      "sha256": "84eed7e754f9f4ca3f46ab3f4c981cd8a56cf535bf9a5beb08c239b9dd9d71e9",
+      "bytes": 684
     },
     {
       "path": "templates/migration-guide.md",
