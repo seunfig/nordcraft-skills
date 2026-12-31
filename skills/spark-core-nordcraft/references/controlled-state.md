@@ -18,8 +18,11 @@ Use exactly the pair the component documents. Controlled ⇒ must wire the chang
 ² Bottom Sheet docs list root `default-open` as type `string` and `open` boolean default `false` —
 a docs inconsistency; verify in the editor, don't assume symmetry.
 
-Wrapper warning: if you build a wrapper component with its own internal state, syncing
-`Attributes.open/value/checked` → internal variable in `onAttributeChange`/`onLoad` is the
-*wrapper's* job (Appendix A). Don't double-control: either pass the attribute straight through to
-the `sc-*` root and handle its change event, or own the state in the wrapper — not both blindly.
+Wrapper warning: choose the owner per committed value — the reconciled model is
+`skills/component-concept-analysis/references/state-ownership.md`. A parent-controlled attribute
+passes straight through to the `sc-*` root and its change event is handled; do not mirror it into
+a wrapper variable. If the wrapper is deliberately the documented owner (component-owned /
+uncontrolled public API), it controls the primitive or gives it its default once from that single
+wrapper value (guard omitted attributes — `null` at runtime); never let both the attribute and a
+local copy claim the same value.
 
