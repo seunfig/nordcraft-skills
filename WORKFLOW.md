@@ -59,12 +59,12 @@ Intended behaviour (Spark reference) ≠ installed capability. A mismatch is inv
 
 `WORKFLOW.md` → resolve SHA → capability preflight → profile → `skills/nordcraft-governance/SKILL.md` + `skills/design-source-to-nordcraft/SKILL.md` (+ its `references/source-profile.md`) → the one primary adapter skill → inspect target project and pinned source → **classify behaviour** (`native` / `spark` / `spark-composite` / `custom` / `deferred` — descriptive names, never letters, to avoid colliding with workflow A/B) → `skills/spark-core-nordcraft/SKILL.md` + only the needed `skills/nordcraft-component-composition/` references → **confirmation gate** → wait → implementation branch → `skills/nordcraft-verification/SKILL.md` → registry/distribution only if approved.
 
-Adapter paths: `adapters/affectui/SKILL.md`, `adapters/heroui/SKILL.md`, `adapters/arc/SKILL.md`, `adapters/custom-css/SKILL.md`, `adapters/figma/SKILL.md` (maturity per each skill's frontmatter `status`).
+Adapter paths: `adapters/affectui/SKILL.md`, `adapters/heroui/SKILL.md`, `adapters/arc/SKILL.md`, `adapters/coss/SKILL.md`, `adapters/custom-css/SKILL.md`, `adapters/figma/SKILL.md` (maturity per each skill's frontmatter `status`).
 
 ## 4b. Optional packs (profile opt-in only — never default-loaded)
 
 - `patterns/motion-interaction/SKILL.md` — motion values; the pinned source's motion contract wins unless the profile authorises enhancement.
-- `patterns/mobile-app-shell/SKILL.md` — mobile shell behaviour; all dimensions/values from the profile.
+- `patterns/mobile-app-shell/SKILL.md` — mobile shell behaviour; all dimensions/values from the profile, never hardcoded.
 - `patterns/fintech/SKILL.md` — money UI representation only; never claims transaction/settlement correctness.
 - `planning/decision-framing/SKILL.md` — upstream only (`workflows: []`): runs before a profile exists; builders consume its outputs (profile fields, model/flow decisions, sitemap), not the methodology.
 
@@ -96,7 +96,7 @@ Re-approval is required for: profile/source change, workflow switch, added compo
 
 ## 8. Evidence discipline
 
-Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**. Claim L1–L5 levels only with their evidence path (`skills/nordcraft-verification/SKILL.md`, `templates/verification-report.md`). Screenshots are visual evidence, not interaction proof. Never state a payload key or part you have not observed.
+Label claims **Verified / Documented / Repo-reported / Recommended / Unknown**. Claim L1–L5 levels only with their evidence path (`skills/nordcraft-verification/SKILL.md`, `templates/verification-report.md`). Screenshots are visual evidence, not interaction proof. Never state a payload key or part you have not observed. Anything under `examples/` is a stop-and-opt-in point, never a default.
 
 ## 9. Stop conditions
 
