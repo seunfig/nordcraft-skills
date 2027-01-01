@@ -7,7 +7,7 @@ authority: design-source-adapter
 workflows: [A, B]
 use_when:
   - The approved primary source is coss ui from cosscom/ui
- do_not_use_when:
+do_not_use_when:
   - Another adapter is primary or the input is only a Radix, Origin or Base UI example
 requires:
   - skills/nordcraft-governance/SKILL.md
