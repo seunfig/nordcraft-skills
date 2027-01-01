@@ -31,8 +31,8 @@
     },
     {
       "path": "WORKFLOW.md",
-      "sha256": "26e36362d52b6cb2b4c00f46c89bcfac6dd5653186152f3a9c8d90dd724490e6",
-      "bytes": 9274
+      "sha256": "36d6b706360258ccd2c5e29dda2aa26c8a5f8cf41b1390659c321850249948ea",
+      "bytes": 9389
     },
     {
       "path": "adapters/affectui/SKILL.md",
@@ -53,6 +53,16 @@
       "path": "adapters/arc/SKILL.md",
       "sha256": "e34017b2fca5bf0059b0a6287b242a88c714c119fdd2f2539beaa72277cd14e4",
       "bytes": 2088
+    },
+    {
+      "path": "adapters/coss/SKILL.md",
+      "sha256": "a849e678419215c3ab446b5cb43a82726e2f7471927e957f7802ae3ade3a9ed0",
+      "bytes": 4757
+    },
+    {
+      "path": "adapters/coss/references/extraction.md",
+      "sha256": "22e99f35420cd086c78a7fbe9417501df0161fcf6279a76733e666272064a4c3",
+      "bytes": 3748
     },
     {
       "path": "adapters/custom-css/SKILL.md",
